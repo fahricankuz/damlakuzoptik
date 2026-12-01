@@ -502,7 +502,7 @@ S("""<div class="k">Öneriler · Meta reklamları</div>
 <tr><td>4</td><td>Remarketing'i katalog tabanlı dinamik reklamla yeniden kurmak; sıklık tavanı ve 2 haftalık kreatif döngüsü</td><td>Sıklık 12, yorgunluk</td><td><span class="tag t-amb">Yüksek</span></td></tr>
 <tr><td>5</td><td>Her ay en az 6 yeni kreatif: UGC ve ürün videoları (kanıtlanmış), miras, optisyen uzmanlığı, Kuz AI; tüm formatlarda</td><td>Satış getiren format video; çeşitlilik dar</td><td><span class="tag t-amb">Yüksek</span></td></tr>
 <tr><td>6</td><td>Katalog verisini zenginleştirmek: renk, cinsiyet, yaş grubu, gerçek barkod</td><td>Dinamik reklam eşleşmesi</td><td><span class="tag t-amb">Orta</span></td></tr>
-<tr><td>7</td><td>Haftalık Meta ile ikas karşılaştırması; ROAS hedefi brüt marja göre belirlenir (ör. %40 marjda başa baş ROAS 2,5)</td><td>Gerçek kârlılık yönetimi</td><td><span class="tag t-amb">Sürekli</span></td></tr>
+<tr><td>7</td><td>Haftalık Meta ile ikas karşılaştırması; başa baş ROAS 3,33 (brüt marj %30); hedef 4 ve üzeri</td><td>Gerçek kârlılık yönetimi</td><td><span class="tag t-amb">Sürekli</span></td></tr>
 <tr><td>8</td><td>İşletme doğrulaması; eski reklam hesabındaki ödenmemiş bakiyenin kapatılması</td><td>Hesap güvenilirliği</td><td><span class="tag t-grn">Bu ay</span></td></tr>
 </table>""")
 
@@ -785,7 +785,7 @@ S("""<div class="k">Devir sonrası · ilk 90 gün</div>
 <div class="phase"><div class="when">60–90 gün · Ölçekleme</div><ul><li>Kârlı kanallara bütçe artışı önerisi</li><li>İlkbahar ve yaz sezonu hazırlığı</li><li>Influencer ve iş birliği testleri</li><li>Aylık yönetim raporu: ROAS, satış başı maliyet, mağaza yönlendirmesi</li></ul></div>
 </div>
 <div class="grid g4" style="margin-top:26px">
-<div class="kpi"><div class="v">≥ 2,5</div><div class="l">Hedef ROAS (brüt marja göre güncellenecek)</div></div>
+<div class="kpi"><div class="v">≥ 3,3</div><div class="l">Başa baş getiri (brüt marj %30); hedef 4+</div></div>
 <div class="kpi"><div class="v">%3</div><div class="l">Hedef sepete ekleme oranı (şu an %1,5)</div></div>
 <div class="kpi"><div class="v">%1+</div><div class="l">Hedef Instagram etkileşim oranı</div></div>
 <div class="kpi"><div class="v">%60</div><div class="l">Reels oranı</div></div>
@@ -794,10 +794,10 @@ S("""<div class="k">Devir sonrası · ilk 90 gün</div>
 S("""<div class="k">Kararlar ve sonraki adımlar</div>
 <h2>Şirket tarafından verilecek kararlar</h2>
 <table><tr><th>#</th><th>Karar</th><th>Not</th></tr>
-<tr><td>1</td><td>Devir tarihi (T günü) ve fesih bildirim zamanı</td><td>Sözleşme süresine göre</td></tr>
+<tr><td>1</td><td>Devir tarihi: en erken 1 Ocak 2027</td><td>Fesih bildirimi sözleşme süresine göre</td></tr>
 <tr><td>2</td><td>Hesap envanteri e-postasının gönderilmesi</td><td>Taslak hazır; ajansla ilişkiyi bozmadan sahipliği güvenceye alır</td></tr>
 <tr><td>3</td><td>Google satın alma ölçümünün onarılması</td><td>47 bin TL'ye 3 kayıtlı satış; ölçüm olmadan Performance Max öğrenemez</td></tr>
-<tr><td>4</td><td>Brüt marj oranı</td><td>ikas'ta ürün alış fiyatları boş; başa baş hedef için gerekli</td></tr>
+<tr><td>4</td><td>Brüt marj: %30 (1 Aralık)</td><td>Başa baş getiri 3,33; Şubat–Temmuz 2026'da net ciro / Meta harcaması 3,74 idi, Google dahil edilince başa başa yakın</td></tr>
 <tr><td>5</td><td>Fiyat politikası (kalıcı %30) ve taksit sayısı</td><td>Dönüşüm ve marka algısı</td></tr>
 <tr><td>6</td><td>İşletme doğrulaması ve eski hesabın bakiyesi</td><td>Meta hesap sağlığı</td></tr>
 <tr><td>7</td><td>Mevcut kampanyalara müdahale zamanı</td><td>Şu an hiçbir şeye dokunulmuyor; yalnızca izleniyor</td></tr>

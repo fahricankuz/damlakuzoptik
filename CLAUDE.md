@@ -14,6 +14,16 @@ Bu repo Damla Kuz Optik'in (Ocak 2027 sonundan itibaren Kuz İstanbul) sosyal me
 7. **Distribütör kreatifleri** ilgili markanın kullanım kurallarına uygun kullanılır (logo, metin, süre kısıtları).
 8. **Paylaşım yapılmaz (19 Kasım 2026).** Organik paylaşımları ajans yapmaya devam ediyor. Claude içerik üretir ve takvim hazırlar ama kullanıcı açıkça söyleyene kadar Instagram veya Facebook'ta hiçbir paylaşım yayınlamaz.
 
+## Kararlar (1 Aralık 2026)
+
+- Ajanstan devir: **en erken 1 Ocak 2027**. O tarihe kadar yalnızca okuma; paylaşım yok.
+- Brüt kâr marjı: **%30** (başa baş ROAS ≈ 3,33).
+- Google Ads faturası şirkete ait.
+- Fiyat politikası (kalıcı %30 indirim, 3 taksit): şirket önerilere açık.
+- Kuz İstanbul: alan adı (ikas üzerinden) ve Instagram kullanıcı adı değişecek; tarih ≈ 1 Şubat 2027. Plan: `seo/03-alan-adi-gecis-plani.md`.
+- Drive'daki Fahri Kuz videoları kullanılabilir (şirket onayı).
+- Haftalık otomatik rapor: 1 Ocak sonrası kurulacak.
+
 ## Başvuru dosyaları
 
 - `YAPILACAKLAR.md`: şirket tarafının yapacakları
