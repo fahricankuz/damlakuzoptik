@@ -1,0 +1,20 @@
+[
+  {"kod": "00-yilbasi", "kareler": [
+    {"tip": "tipo", "koyu": true, "ust_sag": "2027", "y": 470, "baslik": "Net bir\n**yıl.**", "alt": "Yeni yılınız net, bakışınız berrak olsun."}
+  ]},
+  {"kod": "01-gozluk-yasi", "kareler": [
+    {"tip": "tipo", "ust_sag": "4 işaret", "y": 470, "baslik": "Gözlüğünüz\nkaç **yaşında?**"},
+    {"tip": "madde", "n": "01", "baslik": "Okurken kartı\n**uzaklaştırıyorsanız**"},
+    {"tip": "madde", "n": "02", "baslik": "Akşamları gözleriniz\n**çabuk yoruluyorsa**"},
+    {"tip": "madde", "n": "03", "baslik": "Camlardaki çizikler\n**kalıcıysa**"},
+    {"tip": "madde", "n": "04", "baslik": "Son ölçümünüz\n**2 yılı geçtiyse**", "alt": "Ataköy Atrium AVM, Zemin Kat.\nÖlçüm ve cam, ustasından."}
+  ]},
+  {"kod": "04-kis-gunesi", "kareler": [
+    {"tip": "tipo", "ust_sag": "Kış 2027", "y": 470, "baslik": "Kış güneşine\n**dört imza.**", "alt": "Güneş kışın daha alçaktan, daha keskin gelir."},
+    {"tip": "urun", "foto": "11", "marka": "Tom Ford", "model": "TF 1077 Alberto"},
+    {"tip": "urun", "foto": "16", "marka": "Persol", "model": "PER 649NE"},
+    {"tip": "urun", "foto": "14", "marka": "Prada", "model": "SPR A07"},
+    {"tip": "urun", "foto": "00", "marka": "Chopard", "model": "SCH A54D"},
+    {"tip": "kapanis", "baslik": "Orijinal.\n**2 yıl garantili.**", "alt": "Ücretsiz kargo · damlakuzoptik.com"}
+  ]}
+]
