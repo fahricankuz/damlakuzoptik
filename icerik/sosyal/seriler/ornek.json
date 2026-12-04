@@ -1,0 +1,18 @@
+[
+  {"kod": "A1", "kareler": [{"tip": "a_kapak", "no": "01", "baslik": "Doğru çerçevenin\n**3 kuralı**", "alt": "Fahri Kuz anlatıyor"}]},
+  {"kod": "A2", "kareler": [{"tip": "a_kapak", "no": "02", "baslik": "Yarım asırlık\n**bir bakış**", "alt": "Aksaray'dan bugüne"}]},
+  {"kod": "A3", "kareler": [{"tip": "a_kapak", "no": "03", "baslik": "Gözlük neden\n**iz bırakmamalı?**", "alt": "Fahri Kuz anlatıyor"}]},
+  {"kod": "B1", "kareler": [
+    {"tip": "b_kapak", "no": "01", "baslik": "Gözünüz\nkaç **yaşında?**"},
+    {"tip": "b_ic", "n": "1", "baslik": "Okurken telefonu\n**uzaklaştırıyorsanız**", "alt": "Yakını görmekte zorlanmak 40'lı yaşlarda sık görülür. Doğru camla kolayca düzelir."},
+    {"tip": "b_ic", "n": "2", "baslik": "Akşamları gözleriniz\n**çabuk yoruluyorsa**", "alt": "Uzun ekran saatleri ve eski bir reçete, günün sonunda yorgunluk olarak geri döner."},
+    {"tip": "b_ic", "n": "3", "baslik": "Uzak tabelalar\n**bulanıklaştıysa**", "alt": "Görme zamanla değişir. Reçeteniz de onunla birlikte güncellenmeli."},
+    {"tip": "b_ic", "n": "4", "baslik": "Son muayeneniz\n**2 yılı geçtiyse**", "alt": "Düzenli göz muayenesi, net bir yılın ilk adımı."},
+    {"tip": "b_son", "baslik": "Gözlüğünüzü\n**birlikte seçelim.**", "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM", "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."}
+  ]},
+  {"kod": "B2", "kareler": [{"tip": "b_kapak", "no": "02", "baslik": "Kar\ngözü **yorar mı?**"}]},
+  {"kod": "B3", "kareler": [{"tip": "b_kapak", "no": "03", "baslik": "Ekran başında\n**göz konforu**"}]},
+  {"kod": "C1", "kareler": [{"tip": "c_urun", "no": "01", "renk": "mercan", "foto": "11", "marka": "Tom Ford", "model": "TF 1077 Alberto"}]},
+  {"kod": "C2", "kareler": [{"tip": "c_urun", "no": "02", "renk": "gok", "foto": "14", "marka": "Prada", "model": "SPR A07", "aci": 3}]},
+  {"kod": "C3", "kareler": [{"tip": "c_urun", "no": "03", "renk": "adacayi", "foto": "13", "marka": "Persol", "model": "PER 3292-S"}]}
+]

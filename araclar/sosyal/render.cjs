@@ -9,6 +9,8 @@ const fs = require('fs'), path = require('path');
   for (const f of files) {
     await p.goto('file://' + path.join(dir, f));
     await p.evaluate(() => document.fonts.ready);
+    const [w, h] = await p.evaluate(() => [document.body.offsetWidth, document.body.offsetHeight]);
+    await p.setViewportSize({ width: w, height: h });
     await p.screenshot({ path: path.join(dir, f.replace('.html', '.png')) });
   }
   await b.close();
