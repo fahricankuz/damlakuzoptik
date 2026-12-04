@@ -11,7 +11,7 @@ Son güncelleme: 20 Kasım 2026
 
 - [x] **A.1 Test ürününü kaldırın.** ✅ 20 Kasım kontrolü: /deneme sayfası 404, Google ve Meta feed'lerinde yok.
 - [x] **A.2 "Kargo" ürününü feed'den çıkarın.** ✅ 20 Kasım kontrolü: /kargo 404, feed'lerde yok.
-- [ ] **A.3 Telefon tutarlılığı.** ikas → Mağaza ayarlarındaki iletişim telefonunu **0 212 529 33 33** yapın. Şu an sitenin arka planda Google'a gönderdiği kodda 0551 212 16 49 görünüyor.
+- [x] **A.3 Telefon tutarlılığı.** ✅ 4 Aralık: ikas'ta düzeltildi. ikas → Mağaza ayarlarındaki iletişim telefonunu **0 212 529 33 33** yapın. Şu an sitenin arka planda Google'a gönderdiği kodda 0551 212 16 49 görünüyor.
 
 ---
 
@@ -115,3 +115,15 @@ Bunları Google Drive'da bir klasöre koyup klasör bağlantısını iletin.
 - [ ] **5.1** Haftalık içerik planı **pazartesi** gönderilir. Onay için **salı 17:00**'ye kadar yanıt verilir.
 - [ ] **5.2** Reklam kampanyaları duraklatılmış kurulur, özet gönderilir. Onay mesajı ("onaylıyorum, yayına al") gelmeden açılmaz.
 - [ ] **5.3** Haftalık performans raporu her **pazartesi** sabah gönderilir. Aylık rapor her ayın ilk iş günü gönderilir.
+
+
+---
+
+## 4 Aralık durumu
+- [x] ikas telefon numarası düzeltildi
+- [x] Eski Meta reklam hesabının bakiyesi ödendi (API: bakiye 0, hesap kapanış durumunda)
+- [ ] Schema kodunun ikas'a eklenmesi: hazır kod `seo/schema/YAPISTIR-head-kodu.html`
+- [ ] Pixel'in `claude-ajans`'a atanması (yeni Meta arayüzü; Claude API ile de yapabilir, onay gerekir)
+- [ ] Meta işletme doğrulaması
+- [ ] Distribütörlerden EAN-13 barkod listesi (hatırlatma: 11 Aralık)
+- [ ] Ajans raporuyla ilgili sorular: `raporlar/2026-12-04-ajans-raporu-degerlendirmesi.md` bölüm 6
