@@ -96,12 +96,11 @@
   "kod": "C1",
   "kareler": [
    {
-    "tip": "c_urun",
+    "tip": "c_foto",
     "no": "01",
-    "renk": "mercan",
-    "foto": "11",
-    "marka": "Tom Ford",
-    "model": "TF 1077 Alberto"
+    "renk": "pembe",
+    "foto": "dede-gok.jpg",
+    "odak": "50% 30%"
    }
   ]
  },
@@ -123,12 +122,11 @@
   "kod": "C3",
   "kareler": [
    {
-    "tip": "c_urun",
+    "tip": "c_foto",
     "no": "03",
-    "renk": "adacayi",
-    "foto": "13",
-    "marka": "Persol",
-    "model": "PER 3292-S"
+    "renk": "mercan",
+    "foto": "yakin-deniz.jpg",
+    "odak": "50% 45%"
    }
   ]
  }

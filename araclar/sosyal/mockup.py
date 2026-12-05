@@ -145,7 +145,7 @@ EKRAN = {
     "4-akis-goz-notlari-2": akis("B1-02.png", cap("Yeni yıla eski bir reçeteyle girmeyin.") +
         ' <span class="mute">… daha fazla</span>', "214", 6, 2),
     "5-akis-sahne": akis("C1-01.png", cap(
-        "Kışın güneş alçaktan gelir; bakışınız net kalsın. Tom Ford TF 1077 Alberto. Orijinal, 2 yıl garantili, ücretsiz kargo.") +
+        "Güneş her yaşta aynı parlıyor; keyif de. Ataköy Atrium AVM'de yüzünüze en çok yakışanı birlikte seçelim. Ailenizin gözlükçüsü.") +
         ' <span class="mute">… daha fazla</span>', "167"),
 }
 
