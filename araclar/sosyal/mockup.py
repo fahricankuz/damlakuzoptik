@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Telefon ekranında gerçekçi Instagram önizlemeleri (profil ızgarası, akış, Reels).
+Yalnızca iç onay içindir; yayın değildir.
+Kullanım: python3 mockup.py <ornek_png_klasoru> <cikti_klasoru>
+"""
+import sys, pathlib, html
+
+KOK = pathlib.Path(__file__).resolve().parents[2]
+FONT = KOK / "araclar" / "fontlar"
+AVATAR = (KOK / "icerik" / "sosyal" / "varliklar" / "logo.png").as_uri()  # mevcut profil fotoğrafı
+SRC = pathlib.Path(sys.argv[1]).resolve()
+OUT = pathlib.Path(sys.argv[2]).resolve(); OUT.mkdir(parents=True, exist_ok=True)
+
+KULLANICI = "damlakuzoptik"
+W, H = 430, 932
+
+
+def u(name):
+    return (SRC / name).as_uri()
+
+
+def ff():
+    return "\n".join(
+        f"@font-face{{font-family:S;font-weight:{w};src:url('{(FONT/f'montserrat-{s}-{w}-normal.woff2').as_uri()}')}}"
+        for w in (400, 500, 600, 700) for s in ("latin", "latin-ext"))
+
+
+ICON = {
+    "kalp": '<path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.3 5 6.8 5c2 0 3.4 1.1 5.2 3 1.8-1.9 3.2-3 5.2-3 3.5 0 5.6 3.6 4.3 6.8C19.5 16.4 12 21 12 21z"/>',
+    "yorum": '<path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.5z"/>',
+    "gonder": '<path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/>',
+    "kaydet": '<path d="M6 3h12v18l-6-5-6 5z"/>',
+    "nokta": '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+}
+
+
+def ic(n, renk="#111", s=24):
+    return (f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="{renk}" stroke-width="1.8" '
+            f'stroke-linecap="round" stroke-linejoin="round">{ICON[n]}</svg>')
+
+
+CSS = """
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:%dpx;height:%dpx;background:#fff;font-family:-apple-system,"SF Pro Text",S,sans-serif;color:#111;overflow:hidden}
+.st{height:47px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-weight:600;font-size:16px}
+.bar{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 16px}
+.av{border-radius:50%%;background:#fff;object-fit:contain;border:1px solid #e5e5e5}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.gr div{aspect-ratio:3/4;background-size:cover;background-position:center}
+.cap{font-size:14px;line-height:1.42;padding:0 14px}
+.mute{color:#737373}
+.nav{position:absolute;left:0;right:0;bottom:0;height:82px;border-top:1px solid #efefef;background:#fff;display:flex;justify-content:space-around;padding-top:14px}
+.nav i{width:24px;height:24px;border:2px solid #111;border-radius:6px;display:block}
+""" % (W, H)
+
+
+def sayfa(govde, extra=""):
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{ff()}{CSS}{extra}</style></head><body>{govde}</body></html>'
+
+
+def durum(renk="#111"):
+    return f'<div class="st" style="color:{renk}"><span>20:30</span><span style="letter-spacing:2px">▮▮▮ ◔</span></div>'
+
+
+def nav():
+    return '<div class="nav"><i></i><i></i><i></i><i></i><i style="border-radius:50%"></i></div>'
+
+
+def profil(grid):
+    hl = "".join(
+        f'<div style="text-align:center;width:72px"><div style="width:64px;height:64px;border-radius:50%;margin:0 auto 6px;'
+        f'border:1px solid #ddd;padding:3px"><div style="width:100%;height:100%;border-radius:50%;background:{c}"></div></div>'
+        f'<div style="font-size:12px">{t}</div></div>'
+        for c, t in [("#141312", "Fahri Kuz"), ("#F2C200", "Göz Notları"), ("#E8624A", "Sahne"), ("#8FB8D6", "Mağaza")])
+    tiles = "".join(f'<div style="background-image:url({u(g)})"></div>' for g in grid)
+    g = f"""{durum()}
+    <div class="bar"><b style="font-size:22px;font-weight:700">{KULLANICI}</b><span>{ic('nokta')}</span></div>
+    <div style="display:flex;align-items:center;padding:8px 16px 0;gap:26px">
+      <img class="av" src="{AVATAR}" style="width:86px;height:86px">
+      <div style="display:flex;gap:26px;text-align:center;font-size:14px">
+        <div><b style="font-size:17px">574</b><br>gönderi</div><div><b style="font-size:17px">5.713</b><br>takipçi</div><div><b style="font-size:17px">136</b><br>takip</div></div></div>
+    <div style="padding:10px 16px 0;font-size:14px;line-height:1.4"><b>DamlaKuzOptik</b><br>Yarım asırdır Fahri Kuz ustalığıyla<br>📍 Ataköy Atrium AVM · ☎ 0212 529 33 33<br>🛒 Online alışveriş · Ücretsiz kargo</div>
+    <div style="display:flex;gap:6px;padding:12px 16px">
+      <div style="flex:1;background:#efefef;border-radius:8px;text-align:center;padding:8px;font-weight:600;font-size:14px">Takip et</div>
+      <div style="flex:1;background:#efefef;border-radius:8px;text-align:center;padding:8px;font-weight:600;font-size:14px">Mesaj</div></div>
+    <div style="display:flex;gap:10px;padding:4px 12px 12px">{hl}</div>
+    <div style="display:flex;border-top:1px solid #efefef"><div style="flex:1;text-align:center;padding:10px;border-bottom:1.5px solid #111">▦</div><div style="flex:1;text-align:center;padding:10px" class="mute">▷</div><div style="flex:1;text-align:center;padding:10px" class="mute">◫</div></div>
+    <div class="gr">{tiles}</div>{nav()}"""
+    return sayfa(g)
+
+
+def akis(img, caption, begeni, sayfa_sayisi=1, aktif=1, konum="Ataköy Atrium AVM"):
+    dots = ""
+    if sayfa_sayisi > 1:
+        dots = '<div style="display:flex;justify-content:center;gap:4px;margin-top:-26px;width:100%;position:absolute">' + "".join(
+            f'<span style="width:6px;height:6px;border-radius:50%;background:{"#0095f6" if i == aktif else "#c7c7c7"}"></span>'
+            for i in range(1, sayfa_sayisi + 1)) + "</div>"
+        badge = f'<div style="position:absolute;right:12px;top:12px;background:rgba(0,0,0,.6);color:#fff;border-radius:12px;padding:3px 9px;font-size:12px">{aktif}/{sayfa_sayisi}</div>'
+    else:
+        badge = ""
+    g = f"""{durum()}
+    <div class="bar" style="border-bottom:1px solid #efefef"><b style="font-size:20px">Gönderiler</b><span></span></div>
+    <div style="display:flex;align-items:center;gap:10px;padding:10px 12px">
+      <img class="av" src="{AVATAR}" style="width:34px;height:34px">
+      <div style="flex:1;font-size:13.5px;line-height:1.25"><b>{KULLANICI}</b><br><span style="font-size:12px">{konum}</span></div>{ic('nokta')}</div>
+    <div style="position:relative"><img src="{u(img)}" style="width:{W}px;height:{int(W*1.25)}px;object-fit:cover;display:block">{badge}</div>
+    <div style="position:relative;height:30px">{dots}</div>
+    <div style="display:flex;justify-content:space-between;padding:0 14px 8px;margin-top:-22px">
+      <div style="display:flex;gap:16px">{ic('kalp')}{ic('yorum')}{ic('gonder')}</div>{ic('kaydet')}</div>
+    <div class="cap"><b>{begeni} beğenme</b></div>
+    <div class="cap" style="margin-top:4px"><b>{KULLANICI}</b> {caption}</div>
+    <div class="cap mute" style="margin-top:6px;font-size:12px">2 saat önce</div>{nav()}"""
+    return sayfa(g)
+
+
+def reels(img, caption):
+    g = f"""<div style="position:absolute;inset:0;background:#000 url({u(img)}) center 0/100% auto no-repeat"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 15%,rgba(0,0,0,0) 65%,rgba(0,0,0,.55))"></div>
+    <div style="position:relative">{durum('#fff')}<div class="bar"><b style="font-size:22px;color:#fff">Reels</b></div></div>
+    <div style="position:absolute;right:12px;bottom:120px;display:flex;flex-direction:column;gap:22px;align-items:center;color:#fff;font-size:12px">
+      <div style="text-align:center">{ic('kalp','#fff',28)}<br>482</div><div style="text-align:center">{ic('yorum','#fff',28)}<br>36</div>
+      <div>{ic('gonder','#fff',28)}</div><div>{ic('nokta','#fff',28)}</div></div>
+    <div style="position:absolute;left:14px;right:70px;bottom:104px;color:#fff;font-size:14px;line-height:1.4">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><img class="av" src="{AVATAR}" style="width:32px;height:32px">
+        <b>{KULLANICI}</b><span style="border:1px solid #fff;border-radius:8px;padding:2px 10px;font-size:13px">Takip et</span></div>
+      {caption}<div style="margin-top:8px;font-size:13px">♫ Orijinal ses · Fahri Kuz</div></div>
+    <div class="nav" style="background:#000;border-color:#222"></div>"""
+    return sayfa(g)
+
+
+def cap(s):
+    s = html.escape(s).replace("\n", "<br>")
+    return s
+
+
+EKRAN = {
+    "1-profil": profil(["C3-01.png", "B3-01.png", "A3-01.png", "C2-01.png", "B2-01.png", "A2-01.png",
+                        "C1-01.png", "B1-01.png", "A1-01.png"]),
+    "2-reels-vazgecilmez-dost": reels("A1-01.png", cap(
+        "Yarım asırdır aynı ölçüyle çalışıyoruz: sizin yüzünüz. Doğru çerçevenin 3 kuralını Fahri Kuz anlatıyor…") +
+        ' <span style="opacity:.75">daha fazla</span>'),
+    "3-akis-goz-notlari": akis("B1-01.png", cap(
+        "Yeni yıla eski bir reçeteyle girmeyin. Bu dört işaretten biri size tanıdık geliyorsa gözlüğünüzü birlikte yenileyelim.") +
+        ' <span class="mute">… daha fazla</span>', "214", 6, 1),
+    "4-akis-goz-notlari-2": akis("B1-02.png", cap("Yeni yıla eski bir reçeteyle girmeyin.") +
+        ' <span class="mute">… daha fazla</span>', "214", 6, 2),
+    "5-akis-sahne": akis("C1-01.png", cap(
+        "Kışın güneş alçaktan gelir; bakışınız net kalsın. Tom Ford TF 1077 Alberto. Orijinal, 2 yıl garantili, ücretsiz kargo.") +
+        ' <span class="mute">… daha fazla</span>', "167"),
+}
+
+for k, v in EKRAN.items():
+    (OUT / f"{k}.html").write_text(v, encoding="utf-8")
+print(len(EKRAN), "ekran")

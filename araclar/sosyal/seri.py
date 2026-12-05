@@ -53,8 +53,14 @@ html,body{{width:{w}px;height:{h}px;background:{bg}}}{css}</style></head><body>{
 
 
 def logo(tur, left, bottom):
-    f = {"acik": "logo-acik.png", "siyah": "logo-siyah.png", "renkli": "logo.png"}[tur]
-    return f'<img class="logo" src="{(V/"varliklar"/f).as_uri()}" style="left:{left}px;bottom:{bottom}px">'
+    # Kuz İstanbul geçişi nedeniyle tasarımlarda logo kullanılmıyor (5 Aralık kararı).
+    return ""
+
+
+def imza(renk, left, bottom):
+    """Bir isim vurgulanacaksa: Fahri Kuz."""
+    return (f'<div style="position:absolute;left:{left}px;bottom:{bottom}px;color:{renk};font-weight:500;'
+            f'font-size:22px;letter-spacing:.32em">FAHRİ KUZ</div>')
 
 
 # --- A: Reels kapağı (1080x1920; ızgarada ortadaki 1080x1440 görünür) ---
@@ -63,9 +69,9 @@ def a_kapak(k):
     ic = f"""
     <div class="etiket" style="position:absolute;left:96px;top:330px;color:#a19c94">Gözlerinizin vazgeçilmez dostu</div>
     <div class="etiket" style="position:absolute;right:96px;top:330px;color:#F2C200">{k['no']}</div>
-    <div style="position:absolute;left:96px;right:96px;top:{k.get('y',820)}px;color:#F6F4EF;font-weight:200;font-size:118px;line-height:1.02;letter-spacing:-.03em">{e(k['baslik'])}</div>
-    <div style="position:absolute;left:96px;top:1430px;color:#a19c94;font-size:28px;font-weight:400">{e(k.get('alt',''))}</div>
-    {logo('acik', 96, 250)}"""
+    <div style="position:absolute;left:96px;right:96px;top:{k.get('y',640)}px;color:#F6F4EF;font-weight:200;font-size:118px;line-height:1.02;letter-spacing:-.03em">{e(k['baslik'])}</div>
+    <div style="position:absolute;left:96px;top:1080px;color:#a19c94;font-size:30px;font-weight:400">{e(k.get('alt',''))}</div>
+    {imza('#F6F4EF', 96, 700)}"""
     return sayfa(1080, 1920, RENK["siyah"], ic)
 
 
@@ -116,7 +122,7 @@ def c_urun(k):
       filter:drop-shadow(0 30px 30px rgba(0,0,0,.18))">
     <div class="etiket" style="position:absolute;left:96px;top:96px;color:{yazi}">Sahne</div>
     <div style="position:absolute;right:96px;top:96px;font-size:20px;letter-spacing:.2em;color:{yazi}">{k['no']}</div>
-    <div style="position:absolute;left:96px;bottom:200px;color:{yazi}">
+    <div style="position:absolute;left:96px;bottom:110px;color:{yazi}">
       <div class="etiket" style="font-size:18px">{e(k['marka'])}</div>
       <div style="font-weight:300;font-size:46px;margin-top:10px;letter-spacing:-.01em">{e(k['model'])}</div></div>
     {logo('siyah', 96, 72)}"""
