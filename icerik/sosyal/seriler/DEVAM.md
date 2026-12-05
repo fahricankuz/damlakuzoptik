@@ -17,6 +17,9 @@
 
 **Sıradaki adımlar**
 1. ElevenLabs ile Sahne serisi için 2–3 yaşam karesi üret. Örnek: deniz kenarında pembe tişörtlü, güneş gözlüklü amca. Palet: mercan, gök mavisi, adaçayı, kum, pembe. Kişiler hayali olsun, Fahri Kuz asla üretilmez. Yaşam karelerinde marka adı yazılmaz.
+   - **5 Aralık kararı:** Kullanıcı ElevenLabs ile **2 kare** onayladı (generations_count 1, tekrar deneme yok). ElevenLabs araçları o oturumda yüklenemediği için üretilemedi; bir sonraki oturumda ilk iş:
+     - Kare 1: Deniz kenarında pembe tişörtlü, güneş gözlüklü, gülümseyen hayali bir amca; gök mavisi ve kum tonları, doğal gün ışığı, 4:5 dikey, yazı/logo yok.
+     - Kare 2: Mercan rengi duvar önünde numaralı gözlük takmış, kitap okuyan hayali orta yaşlı bir kadın; mercan ve adaçayı tonları, 4:5 dikey, yazı/logo yok.
 2. Görselleri `c_foto` şablonuyla ızgaraya ve telefon önizlemesine ekle, kullanıcıya göster.
 3. A serisi kapağına Fahri Kuz'un Drive'daki videosundan bir kare koy (hangi video olacağını kullanıcı söyleyecek).
 4. Format onaylanınca Ocak'ın 21 paylaşımını üret ve `takvim/2027-01-ocak.md` dosyasını seri düzenine göre güncelle.
