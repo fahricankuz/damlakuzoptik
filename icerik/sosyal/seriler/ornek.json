@@ -108,13 +108,14 @@
   "kod": "C2",
   "kareler": [
    {
-    "tip": "c_urun",
+    "tip": "c_foto",
     "no": "02",
-    "renk": "gok",
-    "foto": "14",
-    "marka": "Prada",
-    "model": "SPR A07",
-    "aci": 3
+    "renk": "kum",
+    "foto": "dede-salon.jpg",
+    "odak": "50% 35%",
+    "atif": true,
+    "marka": "Persol",
+    "model": "PER 649NE"
    }
   ]
  },

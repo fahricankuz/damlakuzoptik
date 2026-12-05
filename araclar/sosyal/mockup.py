@@ -144,8 +144,8 @@ EKRAN = {
         ' <span class="mute">… daha fazla</span>', "214", 6, 1),
     "4-akis-goz-notlari-2": akis("B1-02.png", cap("Yeni yıla eski bir reçeteyle girmeyin.") +
         ' <span class="mute">… daha fazla</span>', "214", 6, 2),
-    "5-akis-sahne": akis("C1-01.png", cap(
-        "Güneş her yaşta aynı parlıyor; keyif de. Ataköy Atrium AVM'de yüzünüze en çok yakışanı birlikte seçelim. Ailenizin gözlükçüsü.") +
+    "5-akis-sahne": akis("C2-01.png", cap(
+        "Bazı klasikler hiç eskimez: o koltuk, o bakış, bir de Persol 649. Yarım asırdır doğru gözlüğü doğru yüzle buluşturuyoruz. Ataköy Atrium AVM. Gözlüklerinizin sihirli eli.") +
         ' <span class="mute">… daha fazla</span>', "167"),
 }
 

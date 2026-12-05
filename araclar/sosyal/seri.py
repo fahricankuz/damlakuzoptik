@@ -142,8 +142,20 @@ def c_foto(k):
     <div style="position:absolute;left:0;right:0;bottom:0;height:18px;background:{bg}"></div>
     <div class="etiket" style="position:absolute;left:96px;top:96px;color:{yazi}">Sahne</div>
     <div style="position:absolute;right:96px;top:96px;font-size:20px;letter-spacing:.2em;color:{yazi}">{k['no']}</div>
-    {alt}"""
+    {alt}{atif(k, yazi)}"""
     return sayfa(1080, 1350, bg, ic)
+
+
+def atif(k, renk):
+    """İsteğe bağlı atıf: sağ altta gözlük modeli, sol altta FAHRİ KUZ · Ataköy Atrium AVM."""
+    if not k.get("atif"):
+        return ""
+    model = (f'<div style="position:absolute;right:96px;bottom:84px;text-align:right;color:{renk};'
+             f'text-shadow:0 1px 14px rgba(0,0,0,.35)"><div class="etiket" style="font-size:16px">{e(k["marka"])}</div>'
+             f'<div style="font-weight:300;font-size:30px;margin-top:6px">{e(k["model"])}</div></div>') if k.get("model") else ""
+    return (f'<div style="position:absolute;left:96px;bottom:84px;color:{renk};text-shadow:0 1px 14px rgba(0,0,0,.35)">'
+            f'<div style="font-weight:500;font-size:22px;letter-spacing:.32em">FAHRİ KUZ</div>'
+            f'<div style="font-weight:400;font-size:17px;letter-spacing:.14em;margin-top:10px;opacity:.9">ATAKÖY ATRIUM AVM</div></div>{model}')
 
 
 def c_yer_tutucu(k):
