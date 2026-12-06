@@ -96,12 +96,14 @@
   "kod": "C1",
   "kareler": [
    {
-    "tip": "c_urun",
+    "tip": "c_kampanya",
     "no": "01",
-    "renk": "mercan",
-    "foto": "11",
-    "marka": "Tom Ford",
-    "model": "TF 1077 Alberto"
+    "renk": "kum",
+    "klasor": "derigo-2027",
+    "foto": "chopard-schm93s.jpg",
+    "marka": "Chopard",
+    "model": "SCHM93S",
+    "not": "2027"
    }
   ]
  },
@@ -109,13 +111,14 @@
   "kod": "C2",
   "kareler": [
    {
-    "tip": "c_urun",
+    "tip": "c_kampanya",
     "no": "02",
     "renk": "gok",
-    "foto": "14",
-    "marka": "Prada",
-    "model": "SPR A07",
-    "aci": 3
+    "klasor": "derigo-2027",
+    "foto": "police-uplv68.jpg",
+    "marka": "Police",
+    "model": "UPLV68",
+    "not": "2027"
    }
   ]
  },
@@ -123,12 +126,27 @@
   "kod": "C3",
   "kareler": [
    {
-    "tip": "c_urun",
+    "tip": "c_kampanya",
     "no": "03",
     "renk": "adacayi",
-    "foto": "13",
-    "marka": "Persol",
-    "model": "PER 3292-S"
+    "klasor": "derigo-2027",
+    "foto": "furla-sfub49.jpg",
+    "marka": "Furla",
+    "model": "SFUB49",
+    "not": "2027"
+   }
+  ]
+ },
+ {
+  "kod": "D1",
+  "kareler": [
+   {
+    "tip": "c_urun",
+    "no": "01",
+    "renk": "mercan",
+    "foto": "11",
+    "marka": "Tom Ford",
+    "model": "TF 1077 Alberto"
    }
   ]
  }

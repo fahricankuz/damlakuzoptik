@@ -129,6 +129,23 @@ def c_urun(k):
     return sayfa(1080, 1350, bg, ic)
 
 
+def c_kampanya(k):
+    """Distribütör kampanya görseli, dokunulmadan, renkli 'galeri' çerçevesi içinde.
+    Görsel (2:3) kırpılmaz; markanın logosu ve metni olduğu gibi kalır."""
+    bg = RENK[k["renk"]]
+    img = (V / "marka" / k["klasor"] / k["foto"]).as_uri()
+    ph = 1062; pw = round(ph * 2 / 3); left = (1080 - pw) // 2; top = 132
+    ic = f"""
+    <div class="etiket" style="position:absolute;left:{left}px;top:64px;color:#141312">Sahne</div>
+    <div style="position:absolute;right:{left}px;top:64px;font-size:20px;letter-spacing:.2em;color:#141312">{k['no']}</div>
+    <img src="{img}" style="position:absolute;left:{left}px;top:{top}px;width:{pw}px;height:{ph}px;object-fit:cover;
+      box-shadow:0 24px 50px rgba(0,0,0,.18), 0 4px 10px rgba(0,0,0,.08)">
+    <div style="position:absolute;left:{left}px;right:{left}px;top:{top+ph+34}px;display:flex;justify-content:space-between;align-items:baseline;color:#141312">
+      <span style="font-weight:400;font-size:24px;letter-spacing:.06em">{e(k['model'])}</span>
+      <span class="etiket" style="font-size:17px">{e(k.get('not',''))}</span></div>"""
+    return sayfa(1080, 1350, bg, ic)
+
+
 def c_yer_tutucu(k):
     bg = RENK[k["renk"]]
     ic = f"""<div style="position:absolute;inset:60px;border:3px dashed rgba(20,19,18,.35);display:flex;align-items:center;justify-content:center;
@@ -150,6 +167,7 @@ def main():
             elif t == "b_son": h = b_son(k)
             elif t == "c_urun": h = c_urun(k)
             elif t == "c_yer": h = c_yer_tutucu(k)
+            elif t == "c_kampanya": h = c_kampanya(k)
             (out / f"{g['kod']}-{i:02d}.html").write_text(h, encoding="utf-8")
     print("tamam")
 
