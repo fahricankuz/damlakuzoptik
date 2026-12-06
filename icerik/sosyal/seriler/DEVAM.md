@@ -34,5 +34,5 @@
 - Kullanıcı: A1 Fahri Kuz görüntüsü kurgusu değil; Apple dinamiğinde geçişli, ElevenLabs seslendirmeli Reels olmalı.
 - `a1/A1-tek-kural.mp4` (24,5 sn). Animasyon: `araclar/sosyal/apple/a1-tek-kural.html` (window.render(t)), kareler: `render-kare.cjs`, ses miksi ffmpeg (komut sohbette; ses dosyaları ElevenLabs akışında "Kuz – Reels A1 deneme").
 - Ses: ElevenLabs "Saadet - Warm & Sophisticated" (EaGhLW8G52a4yYz9ESds), eleven_v4, 2. çekim. Fahri Kuz'un sesi kullanılmadı/klonlanmadı. Müzik: eleven_music_v2_5, 32 sn enstrümantal.
-- Sahneler: siyah ürün açılışı (Persol dekupe) → beyaz teknik çizim (ölçü, cam, göz bebeği merkezi) → Chopard kampanya karesi açılır ("estetik olarak da doğrudur") → "Yarım asırdır, Fahri Kuz'un ilkesi" → "Optisyeninizi dinleyin" → kapanış.
+- Sahneler (7 Aralık revizyonu): siyah tipografik açılış (ürün yok) → beyaz teknik çizim, optik çerçeve Arra Blue Protection `urun/optik-arra.jpg`, artı işaretleri cam merkezlerinde (ölçü, cam, göz bebeği merkezi) → Chopard kampanya karesi açılır ("estetik olarak da doğrudur") → "Yarım asırdır, Fahri Kuz'un ilkesi" (altında ışık kurdelesi, çizgiye dönüşür) → "Optisyeninizi dinleyin" → kapanış.
 - Kredi: bu oturumda ~1.600 harcandı; kalan ~3.900 (yenileme 19 Aralık).

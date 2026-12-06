@@ -23,14 +23,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 
 <!-- S1: siyah, ürün ışıkta belirir -->
 <div id="s1" class="sc">
-  <div id="s1glow" class="abs" style="left:-200px;right:-200px;top:520px;height:1000px;background:radial-gradient(closest-side,rgba(255,236,210,.20),rgba(0,0,0,0))"></div>
-  <div id="s1urun" class="abs" style="left:70px;top:900px;width:940px;height:480px;perspective:1600px">
-    <img id="s1img" src="../../../icerik/sosyal/urun/dekupe/13.png" style="width:940px;display:block;filter:drop-shadow(0 40px 50px rgba(0,0,0,.6))">
-    <div id="s1parla" class="abs" style="inset:0;-webkit-mask:url('../../../icerik/sosyal/urun/dekupe/13.png') 0 0/940px auto no-repeat;
-      background:linear-gradient(105deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 60%);background-size:300% 100%;mix-blend-mode:screen"></div>
-  </div>
-  <div class="satir" style="top:470px;color:#f5f5f7;font-weight:300;font-size:112px;letter-spacing:-.04em" id="s1a"><span class="k" data-t="0.66">Gözlük</span> <span class="k" data-t="1.06">alırken</span></div>
-  <div class="satir" style="top:600px;color:#f5f5f7;font-weight:600;font-size:112px;letter-spacing:-.045em" id="s1b"><span class="k" data-t="2.02">tek</span> <span class="k" data-t="2.34">bir</span> <span class="k" data-t="2.48">kural.</span></div>
+  <div class="satir" style="top:760px;color:#f5f5f7;font-weight:300;font-size:120px;letter-spacing:-.04em" id="s1a"><span class="k" data-t="0.66">Gözlük</span> <span class="k" data-t="1.06">alırken</span></div>
+  <div class="satir" style="top:900px;color:#f5f5f7;font-weight:600;font-size:120px;letter-spacing:-.045em" id="s1b"><span class="k" data-t="2.02">tek</span> <span class="k" data-t="2.34">bir</span> <span class="k" data-t="2.48">kural.</span></div>
 </div>
 
 <!-- S2: beyaz, teknik çizim -->
@@ -41,7 +35,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
   <div id="s2t2" class="satir" style="top:490px;color:#1d1d1f;font-weight:600;font-size:128px;letter-spacing:-.045em;opacity:0">Doğru cam.</div>
   <div id="s2t3" class="satir" style="top:490px;color:#1d1d1f;font-weight:600;font-size:112px;line-height:1.02;letter-spacing:-.045em;opacity:0">Göz bebeği,<br><span style="font-weight:300">tam merkezde.</span></div>
   <div id="s2urun" class="abs" style="left:90px;top:980px;width:900px">
-    <img id="s2img" src="../../../icerik/sosyal/urun/dekupe/02.png" style="width:900px;display:block">
+    <div style="width:900px;height:348px;overflow:hidden;position:relative">
+      <img id="s2img" src="../../../icerik/sosyal/urun/optik-arra.jpg" style="position:absolute;left:-102.3px;top:-388.6px;width:1104.5px;mix-blend-mode:multiply"></div>
     <svg id="s2svg" class="abs" style="left:0;top:0;overflow:visible" width="900" height="400"></svg>
   </div>
 </div>
@@ -64,20 +59,29 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
   <div id="s4g" class="abs" style="inset:0">
     <div class="satir" style="top:720px;color:#f5f5f7;font-weight:200;font-size:124px;letter-spacing:-.045em"><span class="k" data-t="14.84">Yarım</span> <span class="k" data-t="15.16">asırdır,</span></div>
     <div class="satir" style="top:860px;color:#f5f5f7;font-weight:600;font-size:96px;letter-spacing:-.04em"><span class="k" data-t="15.76">Fahri Kuz'un</span> <span class="k" data-t="16.40">ilkesi.</span></div>
-    <div id="s4cizgi" class="abs" style="left:96px;top:1030px;height:3px;width:0;background:#F2C200"></div>
+    <svg id="kurdele" class="abs" style="left:0;top:0;overflow:visible" width="1080" height="1920">
+      <defs>
+        <linearGradient id="kg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8a6a10" stop-opacity="0"/><stop offset=".25" stop-color="#F2C200"/>
+          <stop offset=".75" stop-color="#FFE9A3"/><stop offset="1" stop-color="#fff8e1"/></linearGradient>
+        <filter id="kb" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="10"/></filter>
+      </defs>
+      <polygon id="kpar" fill="url(#kg)" opacity=".55" filter="url(#kb)"/>
+      <polygon id="kpol" fill="url(#kg)"/>
+      <circle id="kbas" r="9" fill="#fffbe8" filter="url(#kb)"/>
+    </svg>
   </div>
 </div>
 
 <!-- S5: beyaz, çağrı -->
 <div id="s5" class="sc">
   <div class="satir" style="top:700px;color:#1d1d1f;font-weight:600;font-size:116px;line-height:1.02;letter-spacing:-.045em;white-space:normal">
-    <span class="k" data-t="17.70">Optisyeninizi</span><br><span class="k" data-t="18.50" style="font-weight:300">dinleyin.</span></div>
+    <span class="k" data-t="18.30">Optisyeninizi</span><br><span class="k" data-t="19.10" style="font-weight:300">dinleyin.</span></div>
 </div>
 
 <!-- Son kart -->
 <div id="s6" class="sc">
   <div class="satir" style="top:640px;color:#f5f5f7;font-weight:200;font-size:116px;line-height:1.04;letter-spacing:-.045em;white-space:normal">
-    <span class="k" data-t="19.30">Gözlerinizin</span><br><span class="k" data-t="20.10">vazgeçilmez</span><br><span class="k" data-t="20.90" style="font-weight:600">dostu.</span></div>
+    <span class="k" data-t="19.90">Gözlerinizin</span><br><span class="k" data-t="20.70">vazgeçilmez</span><br><span class="k" data-t="21.50" style="font-weight:600">dostu.</span></div>
   <div id="s6alt" class="abs" style="left:96px;top:1060px;opacity:0">
     <div style="color:#a1a1a6;font-size:32px;font-weight:300">Ataköy Atrium AVM</div>
     <div class="etk" style="color:#f5f5f7;margin-top:40px">Fahri Kuz</div>
@@ -93,21 +97,21 @@ const r = (t, a, d, e = expo) => e(cl((t - a) / d));
 const lerp = (a, b, k) => a + (b - a) * k;
 
 // sahne aralıkları [giriş, çıkış]
-const SAHNE = { s1: [0, 3.86], s2: [3.86, 9.62], s3: [9.62, 14.36], s4: [14.36, 17.5], s5: [17.5, 19.2], s6: [19.2, 99] };
-const BG = [[0, '#000'], [3.86, '#fff'], [14.36, '#000'], [17.5, '#fff'], [19.2, '#000']];
+const SAHNE = { s1: [0, 3.86], s2: [3.86, 9.62], s3: [9.62, 14.36], s4: [14.36, 18.1], s5: [18.1, 19.8], s6: [19.8, 99] };
+const BG = [[0, '#000'], [3.86, '#fff'], [14.36, '#000'], [18.1, '#fff'], [19.8, '#000']];
 
 // SVG ölçü çizimi (02.png 900px genişlikte: cam merkezleri)
-const L = { x: 232, y: 180 }, R = { x: 668, y: 180 }, RAD = 150;
+const L = { x: 238.8, y: 170.8 }, R = { x: 657.1, y: 170.3 }, RX = 150, RY = 132;
 $('s2svg').innerHTML = `
   <line id="olc" x1="${L.x}" y1="420" x2="${R.x}" y2="420" stroke="#1d1d1f" stroke-width="2"/>
   <line id="olcL" x1="${L.x}" y1="400" x2="${L.x}" y2="440" stroke="#1d1d1f" stroke-width="2"/>
   <line id="olcR" x1="${R.x}" y1="400" x2="${R.x}" y2="440" stroke="#1d1d1f" stroke-width="2"/>
   <line id="dikL" x1="${L.x}" y1="${L.y}" x2="${L.x}" y2="400" stroke="#1d1d1f" stroke-width="1.5" stroke-dasharray="6 8"/>
   <line id="dikR" x1="${R.x}" y1="${R.y}" x2="${R.x}" y2="400" stroke="#1d1d1f" stroke-width="1.5" stroke-dasharray="6 8"/>
-  <circle id="camL" cx="${L.x}" cy="${L.y}" r="${RAD}" fill="none" stroke="#F2C200" stroke-width="4"/>
-  <circle id="camR" cx="${R.x}" cy="${R.y}" r="${RAD}" fill="none" stroke="#F2C200" stroke-width="4"/>
-  <g id="artL"><line x1="${L.x - 60}" y1="${L.y}" x2="${L.x + 60}" y2="${L.y}" stroke="#fff" stroke-width="3"/><line x1="${L.x}" y1="${L.y - 60}" x2="${L.x}" y2="${L.y + 60}" stroke="#fff" stroke-width="3"/><circle cx="${L.x}" cy="${L.y}" r="14" fill="#F2C200"/></g>
-  <g id="artR"><line x1="${R.x - 60}" y1="${R.y}" x2="${R.x + 60}" y2="${R.y}" stroke="#fff" stroke-width="3"/><line x1="${R.x}" y1="${R.y - 60}" x2="${R.x}" y2="${R.y + 60}" stroke="#fff" stroke-width="3"/><circle cx="${R.x}" cy="${R.y}" r="14" fill="#F2C200"/></g>`;
+  <ellipse id="camL" cx="${L.x}" cy="${L.y}" rx="${RX}" ry="${RY}" fill="none" stroke="#F2C200" stroke-width="4"/>
+  <ellipse id="camR" cx="${R.x}" cy="${R.y}" rx="${RX}" ry="${RY}" fill="none" stroke="#F2C200" stroke-width="4"/>
+  <g id="artL"><line x1="${L.x - 60}" y1="${L.y}" x2="${L.x + 60}" y2="${L.y}" stroke="#1d1d1f" stroke-width="2.5"/><line x1="${L.x}" y1="${L.y - 60}" x2="${L.x}" y2="${L.y + 60}" stroke="#1d1d1f" stroke-width="2.5"/><circle cx="${L.x}" cy="${L.y}" r="14" fill="#F2C200"/></g>
+  <g id="artR"><line x1="${R.x - 60}" y1="${R.y}" x2="${R.x + 60}" y2="${R.y}" stroke="#1d1d1f" stroke-width="2.5"/><line x1="${R.x}" y1="${R.y - 60}" x2="${R.x}" y2="${R.y + 60}" stroke="#1d1d1f" stroke-width="2.5"/><circle cx="${R.x}" cy="${R.y}" r="14" fill="#F2C200"/></g>`;
 
 function kelimeler(t) {
   document.querySelectorAll('.k').forEach(el => {
@@ -125,6 +129,29 @@ function degistir(el, a, b, t) { // a'da girer, b'de çıkar
   el.style.filter = `blur(${(1 - gir) * 8 + cik * 6}px)`;
 }
 
+// Işık kurdelesi: soldan dalgalanarak geçer, sonra yazının altında ince bir çizgiye dönüşür.
+function kurdele(t) {
+  const A0 = 15.95, DA = 0.75, DB = 0.85, Y = 1032, N = 90;
+  if (t < A0) { $('kpol').setAttribute('points', ''); $('kpar').setAttribute('points', ''); $('kbas').style.opacity = 0; return; }
+  const a = io(cl((t - A0) / DA)), b = io(cl((t - A0 - DA) / DB));
+  // A: kurdele ekranı soldan sağa geçer. B: geri çekilip 96..456 arasında düzleşir.
+  let xe = lerp(-120, 1180, a), xs = xe - 780;
+  xs = lerp(xs, 96, b); xe = lerp(xe, 456, b);
+  const amp = lerp(70, 0, b), gen = lerp(16, 1.6, b), faz = (t - A0) * 7;
+  const ust = [], alt = [];
+  for (let i = 0; i <= N; i++) {
+    const u = i / N, x = lerp(xs, xe, u), zarf = Math.sin(Math.PI * Math.min(1, u * 1.15));
+    const y = Y + amp * Math.sin(u * 2 * Math.PI * 1.2 - faz) * zarf;
+    const w = gen * (0.25 + 0.75 * Math.abs(Math.cos(u * 2 * Math.PI * 0.9 - faz * 0.8))) * (b > 0.98 ? 1 : zarf) + 1.2;
+    ust.push(`${x.toFixed(1)},${(y - w).toFixed(1)}`); alt.unshift(`${x.toFixed(1)},${(y + w).toFixed(1)}`);
+  }
+  const pts = ust.concat(alt).join(' ');
+  $('kpol').setAttribute('points', pts); $('kpar').setAttribute('points', pts);
+  $('kpar').style.opacity = lerp(0.6, 0.25, b);
+  const hx = xe, hy = Y + amp * Math.sin(2 * Math.PI * 1.2 - faz) * Math.sin(Math.PI * Math.min(1, 1.15));
+  $('kbas').setAttribute('cx', hx); $('kbas').setAttribute('cy', hy); $('kbas').style.opacity = 1 - b;
+}
+
 window.render = function (t) {
   let bg = BG[0][1]; for (const [a, c] of BG) if (t >= a) bg = c; $('bg').style.background = bg;
   for (const [id, [a, b]] of Object.entries(SAHNE)) {
@@ -135,13 +162,6 @@ window.render = function (t) {
 
   // S1: ürün karanlıktan belirir, yavaşça döner, ışık geçer
   if (t < 3.86) {
-    const k = r(t, 0, 1.8);
-    $('s1urun').style.opacity = k;
-    $('s1img').style.transform = `rotateY(${lerp(-22, 4, io(cl(t / 3.86)))}deg) scale(${lerp(1.22, 1, k)})`;
-    $('s1parla').style.transform = $('s1img').style.transform;
-    $('s1img').style.filter = `blur(${(1 - k) * 14}px) drop-shadow(0 40px 50px rgba(0,0,0,.6))`;
-    $('s1parla').style.backgroundPosition = `${lerp(120, -40, io(cl((t - 1.2) / 1.8)))}% 0`;
-    $('s1glow').style.opacity = lerp(0.2, 1, k);
     const cik = r(t, 3.62, 0.24, x => x);
     $('s1').style.transform = `scale(${1 - cik * 0.04})`;
     $('s1').style.opacity = 1 - cik;
@@ -166,7 +186,7 @@ window.render = function (t) {
     for (const id of ['camL', 'camR']) {
       const c = r(t, id === 'camL' ? 6.40 : 6.55, 0.6);
       $(id).style.opacity = c * (1 - r(t, 7.42, 0.3, x => x) * 0.6);
-      $(id).setAttribute('r', lerp(RAD * 0.6, RAD, c));
+      $(id).setAttribute('rx', lerp(RX * 0.6, RX, c)); $(id).setAttribute('ry', lerp(RY * 0.6, RY, c));
     }
     // göz bebeği artı işaretleri (7.74 / 8.74)
     for (const [id, a] of [['artL', 7.70], ['artR', 8.10]]) {
@@ -194,15 +214,15 @@ window.render = function (t) {
   if (t >= 14.36 && t < 17.5) {
     $('s4g').style.transform = `scale(${lerp(1, 1.035, cl((t - 14.36) / 3.1))})`;
     $('s4g').style.transformOrigin = '96px 900px';
-    $('s4cizgi').style.width = `${r(t, 16.5, 0.8, io) * 360}px`;
-    $('s4').style.opacity = 1 - r(t, 17.34, 0.16, x => x);
+    kurdele(t);
+    $('s4').style.opacity = 1 - r(t, 17.94, 0.16, x => x);
   }
-  if (t >= 17.5 && t < 19.2) $('s5').style.opacity = 1 - r(t, 19.04, 0.16, x => x);
+  if (t >= 18.1 && t < 19.8) $('s5').style.opacity = 1 - r(t, 19.64, 0.16, x => x);
 
   // Son kart
-  if (t >= 19.2) {
-    $('s6alt').style.opacity = r(t, 21.7, 0.6, x => x);
-    $('s6alt').style.transform = `translateY(${(1 - r(t, 21.7, 0.8)) * 30}px)`;
+  if (t >= 19.8) {
+    $('s6alt').style.opacity = r(t, 22.3, 0.6, x => x);
+    $('s6alt').style.transform = `translateY(${(1 - r(t, 22.3, 0.8)) * 30}px)`;
   }
 };
 window.render(0);
