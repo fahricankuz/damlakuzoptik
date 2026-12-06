@@ -61,7 +61,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
     <div class="satir" style="top:860px;color:#f5f5f7;font-weight:600;font-size:96px;letter-spacing:-.04em"><span class="k" data-t="15.76">Fahri Kuz'un</span> <span class="k" data-t="16.40">ilkesi.</span></div>
     <svg id="kurdele" class="abs" style="left:0;top:0;overflow:visible" width="1080" height="1920">
       <defs>
-        <linearGradient id="kg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8a6a10" stop-opacity="0"/><stop offset=".25" stop-color="#F2C200"/>
+        <linearGradient id="kg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#c99a00" stop-opacity=".75"/><stop offset=".25" stop-color="#F2C200"/>
           <stop offset=".75" stop-color="#FFE9A3"/><stop offset="1" stop-color="#fff8e1"/></linearGradient>
         <filter id="kb" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="10"/></filter>
       </defs>
@@ -129,27 +129,29 @@ function degistir(el, a, b, t) { // a'da girer, b'de çıkar
   el.style.filter = `blur(${(1 - gir) * 8 + cik * 6}px)`;
 }
 
-// Işık kurdelesi: soldan dalgalanarak geçer, sonra yazının altında ince bir çizgiye dönüşür.
+// Işık kurdelesi: cümlenin başından sonuna dalgalanarak akar, sonra aynı uzunlukta düz bir çizgiye dönüşür.
 function kurdele(t) {
-  const A0 = 15.95, DA = 0.75, DB = 0.85, Y = 1032, N = 90;
+  const A0 = 15.90, DA = 1.05, DB = 0.8, Y = 1032, N = 110, X0 = 96, X1 = 935;
   if (t < A0) { $('kpol').setAttribute('points', ''); $('kpar').setAttribute('points', ''); $('kbas').style.opacity = 0; return; }
   const a = io(cl((t - A0) / DA)), b = io(cl((t - A0 - DA) / DB));
-  // A: kurdele ekranı soldan sağa geçer. B: geri çekilip 96..456 arasında düzleşir.
-  let xe = lerp(-120, 1180, a), xs = xe - 780;
-  xs = lerp(xs, 96, b); xe = lerp(xe, 456, b);
-  const amp = lerp(70, 0, b), gen = lerp(16, 1.6, b), faz = (t - A0) * 7;
-  const ust = [], alt = [];
+  const xs = X0, xe = lerp(X0 + 2, X1, a);
+  const amp = 46 * (1 - b), gen = lerp(13, 1.6, b), faz = (t - A0) * 6;
+  const dalga = (u, uz) => Math.sin(u * uz / 260 * 2 * Math.PI - faz);
+  const ust = [], alt = [], uz = xe - xs;
+  let hy = Y;
   for (let i = 0; i <= N; i++) {
-    const u = i / N, x = lerp(xs, xe, u), zarf = Math.sin(Math.PI * Math.min(1, u * 1.15));
-    const y = Y + amp * Math.sin(u * 2 * Math.PI * 1.2 - faz) * zarf;
-    const w = gen * (0.25 + 0.75 * Math.abs(Math.cos(u * 2 * Math.PI * 0.9 - faz * 0.8))) * (b > 0.98 ? 1 : zarf) + 1.2;
+    const u = i / N, x = lerp(xs, xe, u);
+    const uc = Math.min(1, u * 6, (1 - u) * 6);          // iki uçta incelme
+    const zarf = lerp(uc, 1, b);
+    const y = Y + amp * dalga(u, uz) * Math.min(1, (1 - u) * 3 + 0.25);
+    const w = (gen * (0.3 + 0.7 * Math.abs(Math.cos(u * uz / 330 * 2 * Math.PI - faz * 0.7))) * lerp(1, 0.35, b) + lerp(0.6, 1.0, b)) * zarf;
     ust.push(`${x.toFixed(1)},${(y - w).toFixed(1)}`); alt.unshift(`${x.toFixed(1)},${(y + w).toFixed(1)}`);
+    if (i === N) hy = y;
   }
   const pts = ust.concat(alt).join(' ');
   $('kpol').setAttribute('points', pts); $('kpar').setAttribute('points', pts);
   $('kpar').style.opacity = lerp(0.6, 0.25, b);
-  const hx = xe, hy = Y + amp * Math.sin(2 * Math.PI * 1.2 - faz) * Math.sin(Math.PI * Math.min(1, 1.15));
-  $('kbas').setAttribute('cx', hx); $('kbas').setAttribute('cy', hy); $('kbas').style.opacity = 1 - b;
+  $('kbas').setAttribute('cx', xe); $('kbas').setAttribute('cy', hy); $('kbas').style.opacity = (1 - b) * Math.min(1, a * 8);
 }
 
 window.render = function (t) {
@@ -211,8 +213,8 @@ window.render = function (t) {
   }
 
   // S4: yavaş yakınlaşma ve sarı çizgi
-  if (t >= 14.36 && t < 17.5) {
-    $('s4g').style.transform = `scale(${lerp(1, 1.035, cl((t - 14.36) / 3.1))})`;
+  if (t >= 14.36 && t < 18.1) {
+    $('s4g').style.transform = `scale(${lerp(1, 1.035, cl((t - 14.36) / 3.7))})`;
     $('s4g').style.transformOrigin = '96px 900px';
     kurdele(t);
     $('s4').style.opacity = 1 - r(t, 17.94, 0.16, x => x);
