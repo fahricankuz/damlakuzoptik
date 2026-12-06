@@ -75,6 +75,19 @@ def a_kapak(k):
     return sayfa(1080, 1920, RENK["siyah"], ic)
 
 
+def a_kapak_foto(k):
+    """Reels kapağı, Fahri Kuz'un kendi çekiminden bir kare ile (yapay zekâ yok).
+    Izgarada görünen orta 3:4 alan: y 240..1680."""
+    img = (V / "seriler" / k["foto"]).as_uri()
+    ic = f"""
+    <div class="etiket" style="position:absolute;left:60px;top:300px;color:#a19c94">Gözlerinizin vazgeçilmez dostu</div>
+    <div class="etiket" style="position:absolute;right:60px;top:300px;color:#F2C200">{k['no']}</div>
+    <img src="{img}" style="position:absolute;left:60px;top:360px;width:960px;height:878px;object-fit:cover">
+    <div style="position:absolute;left:60px;right:60px;top:1290px;color:#F6F4EF;font-weight:200;font-size:104px;line-height:1.0;letter-spacing:-.03em">{e(k['baslik'])}</div>
+    {imza('#a19c94', 60, 300)}"""
+    return sayfa(1080, 1920, RENK["siyah"], ic)
+
+
 # --- B: Göz Notları carousel (1080x1350) ---
 def b_kapak(k):
     ic = f"""
@@ -90,11 +103,12 @@ def b_ic(k, no, top):
     ic = f"""
     <div class="etiket" style="position:absolute;left:96px;top:96px;color:#8a857d">Göz Notları</div>
     <div style="position:absolute;right:96px;top:96px;font-size:20px;letter-spacing:.2em;color:#8a857d">{no:02d} / {top:02d}</div>
-    <div style="position:absolute;left:96px;top:300px;width:150px;height:150px;border-radius:50%;background:#F2C200;
+    <div style="position:absolute;left:96px;top:360px;width:150px;height:150px;border-radius:50%;background:#F2C200;
       display:flex;align-items:center;justify-content:center;font-weight:500;font-size:56px;color:#141312">{k['n']}</div>
-    <div style="position:absolute;left:96px;right:96px;top:560px;color:#141312;font-weight:300;font-size:76px;line-height:1.08;letter-spacing:-.02em">{e(k['baslik'])}</div>
-    <div style="position:absolute;left:96px;right:120px;top:{k.get('alt_y',860)}px;color:#6f6b65;font-weight:400;font-size:32px;line-height:1.5">{e(k.get('alt',''))}</div>
-    {logo('renkli', 96, 80)}"""
+    <div style="position:absolute;left:96px;right:96px;top:600px;color:#141312;font-weight:300;font-size:76px;line-height:1.08;letter-spacing:-.02em">{e(k['baslik'])}</div>
+    <div style="position:absolute;left:96px;right:120px;top:{k.get('alt_y',900)}px;color:#6f6b65;font-weight:400;font-size:32px;line-height:1.5">{e(k.get('alt',''))}</div>
+    <div style="position:absolute;left:96px;right:96px;bottom:150px;height:1px;background:#dedad3"></div>
+    {imza('#8a857d', 96, 90).replace('font-size:22px','font-size:18px')}"""
     return sayfa(1080, 1350, RENK["kirik"], ic)
 
 
@@ -133,13 +147,13 @@ def c_kampanya(k):
     """Distribütör kampanya görseli, dokunulmadan, renkli 'galeri' çerçevesi içinde.
     Görsel (2:3) kırpılmaz; markanın logosu ve metni olduğu gibi kalır."""
     bg = RENK[k["renk"]]
-    img = (V / "marka" / k["klasor"] / k["foto"]).as_uri()
+    img = "" if k.get("bos") else (V / "marka" / k["klasor"] / k["foto"]).as_uri()
     ph = 1062; pw = round(ph * 2 / 3); left = (1080 - pw) // 2; top = 132
     ic = f"""
     <div class="etiket" style="position:absolute;left:{left}px;top:64px;color:#141312">Sahne</div>
     <div style="position:absolute;right:{left}px;top:64px;font-size:20px;letter-spacing:.2em;color:#141312">{k['no']}</div>
-    <img src="{img}" style="position:absolute;left:{left}px;top:{top}px;width:{pw}px;height:{ph}px;object-fit:cover;
-      box-shadow:0 24px 50px rgba(0,0,0,.18), 0 4px 10px rgba(0,0,0,.08)">
+    <{"div" if k.get("bos") else "img"} src="{img}" style="position:absolute;left:{left}px;top:{top}px;width:{pw}px;height:{ph}px;object-fit:cover;background:#000;
+      box-shadow:0 24px 50px rgba(0,0,0,.18), 0 4px 10px rgba(0,0,0,.08)">{"</div>" if k.get("bos") else ""}
     <div style="position:absolute;left:{left}px;right:{left}px;top:{top+ph+34}px;display:flex;justify-content:space-between;align-items:baseline;color:#141312">
       <span style="font-weight:400;font-size:24px;letter-spacing:.06em">{e(k['model'])}</span>
       <span class="etiket" style="font-size:17px">{e(k.get('not',''))}</span></div>"""
@@ -162,6 +176,7 @@ def main():
         for i, k in enumerate(ks, 1):
             t = k["tip"]
             if t == "a_kapak": h = a_kapak(k)
+            elif t == "a_kapak_foto": h = a_kapak_foto(k)
             elif t == "b_kapak": h = b_kapak(k)
             elif t == "b_ic": h = b_ic(k, i, n)
             elif t == "b_son": h = b_son(k)

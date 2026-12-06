@@ -136,14 +136,17 @@ def cap(s):
 EKRAN = {
     "1-profil": profil(["C3-01.png", "B3-01.png", "A3-01.png", "C2-01.png", "B2-01.png", "A2-01.png",
                         "C1-01.png", "B1-01.png", "A1-01.png"]),
-    "2-reels-vazgecilmez-dost": reels("A1-01.png", cap(
-        "Yarım asırdır aynı ölçüyle çalışıyoruz: sizin yüzünüz. Doğru çerçevenin 3 kuralını Fahri Kuz anlatıyor…") +
+    "2-reels-vazgecilmez-dost": reels("A1-kare.png", cap(
+        "Gözlük alırken tek kural: optisyeninizi dinleyin. Fahri Kuz anlatıyor…") +
         ' <span style="opacity:.75">daha fazla</span>'),
     "3-akis-goz-notlari": akis("B1-01.png", cap(
         "Yeni yıla eski bir reçeteyle girmeyin. Bu dört işaretten biri size tanıdık geliyorsa gözlüğünüzü birlikte yenileyelim.") +
         ' <span class="mute">… daha fazla</span>', "214", 6, 1),
     "4-akis-goz-notlari-2": akis("B1-02.png", cap("Yeni yıla eski bir reçeteyle girmeyin.") +
         ' <span class="mute">… daha fazla</span>', "214", 6, 2),
+    "6-akis-sahne-tiffany": akis("C4-kare.png", cap(
+        "Tiffany & Co. optik koleksiyonu. Zarif metal detaylar, zamansız bir bakış. Gözlüklerinizin sihirli eli.") +
+        ' <span class="mute">… daha fazla</span>', "189"),
     "5-akis-sahne": akis("C1-01.png", cap(
         "İnceliğin yeni hali: Chopard 2027. Çiçek detaylı çerçevesiz form, ışığı yakalayan zarif bir imza. Gözlüklerinizin sihirli eli.") +
         ' <span class="mute">… daha fazla</span>', "167"),

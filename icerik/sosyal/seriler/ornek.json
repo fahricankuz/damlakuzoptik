@@ -3,10 +3,10 @@
   "kod": "A1",
   "kareler": [
    {
-    "tip": "a_kapak",
+    "tip": "a_kapak_foto",
     "no": "01",
-    "baslik": "Doğru çerçevenin\n**3 kuralı**",
-    "alt": "Yarım asırlık ustalıkla"
+    "foto": "a1/kapak-kare.jpg",
+    "baslik": "Gözlük alırken\n**tek kural**"
    }
   ]
  },
@@ -14,10 +14,10 @@
   "kod": "A2",
   "kareler": [
    {
-    "tip": "a_kapak",
+    "tip": "a_kapak_foto",
     "no": "02",
-    "baslik": "Yarım asırlık\n**bir bakış**",
-    "alt": "Aksaray'dan bugüne"
+    "foto": "a1/a2-kare.jpg",
+    "baslik": "Yarım asırlık\n**bir bakış**"
    }
   ]
  },
@@ -25,10 +25,10 @@
   "kod": "A3",
   "kareler": [
    {
-    "tip": "a_kapak",
+    "tip": "a_kapak_foto",
     "no": "03",
-    "baslik": "Gözlük neden\n**iz bırakmamalı?**",
-    "alt": "Yarım asırlık ustalıkla"
+    "foto": "a1/a3-kare.jpg",
+    "baslik": "Gözlük neden\n**iz bırakmamalı?**"
    }
   ]
  },
@@ -147,6 +147,22 @@
     "foto": "11",
     "marka": "Tom Ford",
     "model": "TF 1077 Alberto"
+   }
+  ]
+ },
+ {
+  "kod": "C4",
+  "kareler": [
+   {
+    "tip": "c_kampanya",
+    "no": "04",
+    "renk": "adacayi",
+    "klasor": "",
+    "foto": "",
+    "bos": true,
+    "marka": "Tiffany & Co.",
+    "model": "Tiffany & Co. · Optik",
+    "not": "2026"
    }
   ]
  }

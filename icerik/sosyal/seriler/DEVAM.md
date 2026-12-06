@@ -22,3 +22,10 @@
 4. Format onaylanınca Ocak'ın 21 paylaşımını üret ve `takvim/2027-01-ocak.md` dosyasını seri düzenine göre güncelle.
 
 **Kural:** Hiçbir şey paylaşılmaz, reklam kurulmaz. 1 Ocak sonrası "ajansla ilişki bitti mi?" diye sor; onay gelmeden yayın yok.
+
+## 6 Aralık: 3 deneme (onay bekliyor)
+- **A1 Reels** `a1/A1-reels.mp4` (34 sn): Fahri Kuz'un kendi sesi ve çekimi (Drive "videoplayback (2).mp4", 58.5–90 sn: "Gözlük alırken dikkat edilecek tek konu…"). Kelime zamanlı altyazı ElevenLabs Scribe ile çıkarıldı (`a1/a1.json`). Kurgu: `araclar/sosyal/reels.py` + `katman-render.cjs`. Kapak: `a_kapak_foto` (videodan gerçek kare, yapay zekâ yok).
+- Kaynak kalitesi: elimizdeki en iyi Fahri Kuz videosu 640x360. Diğer iki video 384x288 arşiv derlemesi ve "avs4you" filigranlı. HD orijinal (çekimi yapan ajanstan) bulunursa netlik çok artar.
+- **B1** Göz Notları carousel: 6 kare, iç sayfalar dengelendi, altta küçük "FAHRİ KUZ".
+- **C1** Chopard kampanya karesi (onaylı) + **C4** Tiffany & Co. hareketli Sahne `c4-tiffany.mp4` (Luxottica videosu çerçevede, dokunulmadan).
+- Luxottica klasörü (Drive "41a3bc1d… 2"): Tiffany & Co. (TF_ = Tiffany, Tom Ford değil) optik ve mixed, Dolce & Gabbana sun ve mixed, Jimmy Choo optik, Swarovski sun. Hepsi 15 sn, 1080x1920. İndirme: drive.usercontent.google.com doğrudan bağlantı çalışıyor (Drive bağlayıcısı 10 MB üstünü indirmiyor).

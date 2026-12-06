@@ -1,0 +1,24 @@
+{
+  "kaynak": "Drive / Fahri Kuz / videoplayback (2).mp4 (640x360, 98 sn)",
+  "bas": 58.55,
+  "son": 90.1,
+  "kirp": "288:360:64:0",
+  "baslik": "Gözlük alırken\n**tek kural**",
+  "isim_alt": "Optisyen · yarım asırdır",
+  "kapanis": ["Gözlerinizin", "vazgeçilmez dostu."],
+  "kapanis_alt": "Ataköy Atrium AVM",
+  "vurgu": ["optisyenin", "tavsiyesini", "teknik", "estetik", "optisyeniz,", "danışmanız,", "estetisyeniz.", "sanatçı", "ruhuyla", "yaşam", "tarzına"],
+  "kelimeler": [
+    ["Gözlük", 58.76, 58.82], ["alırken", 58.88, 59.26], ["dikkat", 59.3, 59.56], ["edilecek", 59.62, 59.88], ["tek", 59.96, 60.16], ["konu", 60.2, 60.48],
+    ["optisyenin", 60.96, 61.46], ["tavsiyesini", 61.92, 62.46], ["dikkate", 62.5, 62.84], ["etsinler.", 62.88, 63.26],
+    ["Çünkü", 63.54, 63.82], ["bir", 63.88, 64.04], ["optisyen", 64.16, 64.739],
+    ["teknik", 65.379, 65.76], ["yönünden", 65.82, 66.16], ["uygun", 66.22, 66.46], ["olan", 66.52, 66.7], ["gözlüğün", 66.76, 67.24], ["nasıl", 67.52, 67.8], ["olacağını", 67.86, 68.34], ["bilir.", 68.38, 68.66],
+    ["Teknik", 69.42, 69.82], ["yönünden", 69.86, 70.24], ["uygun", 70.38, 70.66], ["olan", 70.68, 70.86], ["gözlük", 70.9, 71.24], ["estetik", 71.32, 71.72], ["yönünden", 71.78, 72.1], ["de", 72.14, 72.22], ["uygun", 72.28, 72.56], ["olur.", 72.6, 72.8],
+    ["Biz", 73.4, 73.58], ["önce", 73.7, 73.9], ["bir", 73.96, 74.12], ["optisyeniz,", 74.2, 74.86],
+    ["sonra", 75.38, 75.64], ["gözlük", 75.68, 75.96], ["konusunda", 76.0, 76.38], ["bir", 76.42, 76.52], ["danışmanız,", 76.58, 77.14],
+    ["ne", 77.68, 77.78], ["tip", 77.88, 78.04], ["yüze", 78.1, 78.32], ["ne", 78.36, 78.46], ["tip", 78.52, 78.68], ["gözlük", 78.74, 79.08], ["uyacağı", 79.14, 79.5], ["konusunda", 79.56, 79.96], ["bir", 80.0, 80.1], ["estetisyeniz.", 80.26, 81.0],
+    ["Bir", 81.5, 81.64], ["sanatçı", 81.84, 82.36], ["ruhuyla", 82.42, 82.78], ["yaklaşır,", 82.84, 83.32],
+    ["müşterimizin", 83.72, 84.58], ["yaşam", 84.66, 84.96], ["tarzına", 85.04, 85.38], ["uygun", 85.44, 85.84], ["olan", 85.92, 86.12], ["gözlüğü", 86.18, 86.54], ["çıkarır.", 86.92, 87.28],
+    ["Müşteriye", 87.32, 87.72], ["verebilecek", 87.8, 88.38], ["bilgiye", 88.8, 89.16], ["sahibiz.", 89.24, 89.68]
+  ]
+}
