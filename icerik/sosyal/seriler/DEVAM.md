@@ -29,3 +29,10 @@
 - **B1** Göz Notları carousel: 6 kare, iç sayfalar dengelendi, altta küçük "FAHRİ KUZ".
 - **C1** Chopard kampanya karesi (onaylı) + **C4** Tiffany & Co. hareketli Sahne `c4-tiffany.mp4` (Luxottica videosu çerçevede, dokunulmadan).
 - Luxottica klasörü (Drive "41a3bc1d… 2"): Tiffany & Co. (TF_ = Tiffany, Tom Ford değil) optik ve mixed, Dolce & Gabbana sun ve mixed, Jimmy Choo optik, Swarovski sun. Hepsi 15 sn, 1080x1920. İndirme: drive.usercontent.google.com doğrudan bağlantı çalışıyor (Drive bağlayıcısı 10 MB üstünü indirmiyor).
+
+## 6 Aralık (2): A1 yeni yön: Apple tarzı anlatımlı Reels
+- Kullanıcı: A1 Fahri Kuz görüntüsü kurgusu değil; Apple dinamiğinde geçişli, ElevenLabs seslendirmeli Reels olmalı.
+- `a1/A1-tek-kural.mp4` (24,5 sn). Animasyon: `araclar/sosyal/apple/a1-tek-kural.html` (window.render(t)), kareler: `render-kare.cjs`, ses miksi ffmpeg (komut sohbette; ses dosyaları ElevenLabs akışında "Kuz – Reels A1 deneme").
+- Ses: ElevenLabs "Saadet - Warm & Sophisticated" (EaGhLW8G52a4yYz9ESds), eleven_v4, 2. çekim. Fahri Kuz'un sesi kullanılmadı/klonlanmadı. Müzik: eleven_music_v2_5, 32 sn enstrümantal.
+- Sahneler: siyah ürün açılışı (Persol dekupe) → beyaz teknik çizim (ölçü, cam, göz bebeği merkezi) → Chopard kampanya karesi açılır ("estetik olarak da doğrudur") → "Yarım asırdır, Fahri Kuz'un ilkesi" → "Optisyeninizi dinleyin" → kapanış.
+- Kredi: bu oturumda ~1.600 harcandı; kalan ~3.900 (yenileme 19 Aralık).
