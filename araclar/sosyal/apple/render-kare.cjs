@@ -8,7 +8,8 @@ const fs = require('fs'), path = require('path');
   fs.mkdirSync(out, { recursive: true });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
-  await p.goto('file://' + path.resolve(html));
+  const [hp, q] = html.split('?');
+  await p.goto('file://' + path.resolve(hp) + (q ? '?' + q : ''));
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(300);
   const zamanlar = tekArg ? tekArg.split(',').map(Number)

@@ -46,6 +46,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
   <div id="s3txt" class="satir" style="top:620px;color:#1d1d1f;font-weight:300;font-size:96px;line-height:1.08;letter-spacing:-.035em;white-space:normal">
     <span class="k" data-t="10.02" style="font-weight:600">Teknik</span> <span class="k" data-t="10.34">olarak</span><br>
     <span class="k" data-t="10.62">doğru</span> <span class="k" data-t="10.98">olan</span><br><span class="k" data-t="11.30">gözlük…</span></div>
+  <div id="s3cerceve" class="abs" style="left:240px;top:1100px;width:600px;height:232px;overflow:hidden;opacity:0">
+    <img src="../../../icerik/sosyal/urun/optik-arra.jpg" style="position:absolute;left:-68.2px;top:-259.1px;width:736.3px;mix-blend-mode:multiply"></div>
   <div id="s3foto" class="abs" style="inset:0;overflow:hidden">
     <img id="s3img" src="../../../icerik/sosyal/marka/derigo-2027/chopard-schm93s.jpg" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px;object-fit:cover">
     <div class="abs" style="left:0;right:0;top:900px;bottom:0;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.5) 45%,rgba(0,0,0,.25))"></div>
@@ -201,14 +203,44 @@ window.render = function (t) {
     $('s2').style.opacity = 1 - cik;
   }
 
-  // S3: metin, sonra fotoğraf yuvarlak köşeli pencereden tam ekrana açılır
+  // S3: metin, sonra kampanya görseli. Varyant: ?v=1 lensten geçiş, 2 sinematik belirme, 3 perde/parallax
   if (t >= 9.62 && t < 14.36) {
-    const a = r(t, 12.25, 0.75, io);
-    const ix = lerp(300, 0, a), iy = lerp(760, 0, a), rad = lerp(60, 0, a);
-    $('s3foto').style.clipPath = `inset(${iy}px ${ix}px ${iy}px ${ix}px round ${rad}px)`;
-    $('s3foto').style.opacity = r(t, 12.1, 0.15, x => x);
-    $('s3img').style.transform = `scale(${lerp(1.18, 1.0, r(t, 12.1, 2.2, io))})`;
+    const V = window.VARYANT || '1';
+    const f = $('s3foto'), im = $('s3img'), cr = $('s3cerceve');
     $('s3txt').style.opacity = 1 - r(t, 12.25, 0.3, x => x);
+    cr.style.opacity = 0;
+    if (V === '1') {
+      // Çerçeve metnin altında belirir; "estetik"te kamera sol camın içine dalar.
+      // Camın içinde önce modelin yüzü görünür, kamera yaklaştıkça fotoğraf tüm ekranı doldurur.
+      const g = r(t, 10.0, 0.8);
+      const k = r(t, 12.15, 1.05, io), Z = Math.exp(Math.log(18) * k);
+      const cx = 399.2, cy = 1213.9, LR = 94;
+      cr.style.opacity = g * (1 - cl((Z - 4) / 4));
+      cr.style.transformOrigin = `${cx - 240}px ${cy - 1100}px`;
+      cr.style.transform = `translateY(${(1 - g) * 60}px) scale(${Z})`;
+      f.style.opacity = t >= 12.15 ? 1 : 0;
+      f.style.clipPath = `circle(${LR * Z}px at ${cx}px ${cy}px)`;
+      // fotoğraf daima camı doldurur: ölçek kamera yakınlaşmasıyla birlikte büyür, 1'e ulaşınca yerine oturur
+      const sc = Math.min(1, Math.max(0.40, 0.235 * Z)), kk = (sc - 0.40) / 0.60;
+      const px = lerp(cx, 330, kk), py = lerp(cy, 520, kk);     // modelin gözü: öğe içinde (430, 520)
+      im.style.transformOrigin = '0 0';
+      im.style.transform = `translate(${px + 100 - sc * 430}px, ${py - sc * 520}px) scale(${sc})`;
+    } else if (V === '2') {
+      // Beyazdan yavaş, sinematik belirme: bulanıktan nete, hafif geri çekilme
+      const k = r(t, 12.20, 1.1, io);
+      f.style.clipPath = 'none'; f.style.opacity = k;
+      im.style.transformOrigin = '50% 40%';
+      im.style.transform = `scale(${lerp(1.10, 1.0, r(t, 12.2, 2.1, io))})`;
+      im.style.filter = `blur(${(1 - k) * 14}px)`;
+    } else {
+      // Perde: görsel alttan yukarı kayan bir panelle gelir, içindeki fotoğraf daha yavaş hareket eder (parallax)
+      const k = r(t, 12.20, 0.8, io);
+      f.style.opacity = t >= 12.2 ? 1 : 0;
+      f.style.clipPath = `inset(${lerp(1920, 0, k)}px 0 0 0)`;
+      im.style.transformOrigin = '50% 50%';
+      im.style.transform = `translateY(${lerp(-380, 0, k)}px) scale(${lerp(1.08, 1.0, r(t, 12.2, 2.1, io))})`;
+      $('s3txt').style.transform = `translateY(${-k * 220}px)`;
+    }
     $('s3').style.opacity = 1 - r(t, 14.2, 0.16, x => x);
   }
 
@@ -227,6 +259,7 @@ window.render = function (t) {
     $('s6alt').style.transform = `translateY(${(1 - r(t, 22.3, 0.8)) * 30}px)`;
   }
 };
+window.VARYANT = new URLSearchParams(location.search).get('v') || '1';
 window.render(0);
 </script>
 </body></html>
