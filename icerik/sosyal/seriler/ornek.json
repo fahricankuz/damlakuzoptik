@@ -131,5 +131,31 @@
     "model": "PER 3292-S"
    }
   ]
+ },
+ {
+  "kod": "C4",
+  "kareler": [
+   {
+    "tip": "c_foto",
+    "no": "04",
+    "renk": "gok",
+    "foto": "01-deniz-amca.png",
+    "odak": "30% 50%",
+    "alt": "Güneşe gülümseyen bakışlar"
+   }
+  ]
+ },
+ {
+  "kod": "C5",
+  "kareler": [
+   {
+    "tip": "c_foto",
+    "no": "05",
+    "renk": "adacayi",
+    "foto": "02-kafe-okuyan.png",
+    "odak": "36% 50%",
+    "alt": "Her satır net"
+   }
+  ]
  }
 ]

@@ -134,7 +134,7 @@ def cap(s):
 
 
 EKRAN = {
-    "1-profil": profil(["C3-01.png", "B3-01.png", "A3-01.png", "C2-01.png", "B2-01.png", "A2-01.png",
+    "1-profil": profil(["C5-01.png", "B3-01.png", "A3-01.png", "C4-01.png", "B2-01.png", "A2-01.png",
                         "C1-01.png", "B1-01.png", "A1-01.png"]),
     "2-reels-vazgecilmez-dost": reels("A1-01.png", cap(
         "Yarım asırdır aynı ölçüyle çalışıyoruz: sizin yüzünüz. Doğru çerçevenin 3 kuralını Fahri Kuz anlatıyor…") +
@@ -147,6 +147,9 @@ EKRAN = {
     "5-akis-sahne": akis("C1-01.png", cap(
         "Kışın güneş alçaktan gelir; bakışınız net kalsın. Tom Ford TF 1077 Alberto. Orijinal, 2 yıl garantili, ücretsiz kargo.") +
         ' <span class="mute">… daha fazla</span>', "167"),
+    "6-akis-sahne-yasam": akis("C4-01.png", cap(
+        "Ege'de bir akşamüstü, güneşe karşı rahat bir bakış. Gözlerinizin vazgeçilmez dostu, Ataköy Atrium AVM.") +
+        ' <span class="mute">… daha fazla</span>', "189"),
 }
 
 for k, v in EKRAN.items():

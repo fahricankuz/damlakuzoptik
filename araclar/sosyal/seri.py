@@ -129,6 +129,22 @@ def c_urun(k):
     return sayfa(1080, 1350, bg, ic)
 
 
+def c_foto(k):
+    """Yaşam karesi: renkli zemin çerçevesi içinde fotoğraf. Görselde marka adı yazılmaz."""
+    bg = RENK[k["renk"]]
+    img = (V / "seriler" / "sahne" / k["foto"]).as_uri()
+    yazi = "#141312"
+    alt = f'<div style="font-weight:300;font-size:40px;letter-spacing:-.01em">{e(k["alt"])}</div>' if k.get("alt") else ""
+    ic = f"""
+    <div style="position:absolute;left:64px;right:64px;top:180px;height:952px;border-radius:6px;overflow:hidden;
+      box-shadow:0 24px 50px rgba(0,0,0,.14)">
+      <img src="{img}" style="width:100%;height:100%;object-fit:cover;object-position:{k.get('odak','50% 50%')}"></div>
+    <div class="etiket" style="position:absolute;left:96px;top:96px;color:{yazi}">Sahne</div>
+    <div style="position:absolute;right:96px;top:96px;font-size:20px;letter-spacing:.2em;color:{yazi}">{k['no']}</div>
+    <div style="position:absolute;left:96px;right:96px;bottom:96px;color:{yazi}">{alt}</div>"""
+    return sayfa(1080, 1350, bg, ic)
+
+
 def c_yer_tutucu(k):
     bg = RENK[k["renk"]]
     ic = f"""<div style="position:absolute;inset:60px;border:3px dashed rgba(20,19,18,.35);display:flex;align-items:center;justify-content:center;
@@ -149,6 +165,7 @@ def main():
             elif t == "b_ic": h = b_ic(k, i, n)
             elif t == "b_son": h = b_son(k)
             elif t == "c_urun": h = c_urun(k)
+            elif t == "c_foto": h = c_foto(k)
             elif t == "c_yer": h = c_yer_tutucu(k)
             (out / f"{g['kod']}-{i:02d}.html").write_text(h, encoding="utf-8")
     print("tamam")

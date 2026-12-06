@@ -16,8 +16,8 @@
 - `dekupe.py` (beyaz fonu kaldırma)
 
 **Sıradaki adımlar**
-1. ElevenLabs ile Sahne serisi için 2–3 yaşam karesi üret. Örnek: deniz kenarında pembe tişörtlü, güneş gözlüklü amca. Palet: mercan, gök mavisi, adaçayı, kum, pembe. Kişiler hayali olsun, Fahri Kuz asla üretilmez. Yaşam karelerinde marka adı yazılmaz.
-2. Görselleri `c_foto` şablonuyla ızgaraya ve telefon önizlemesine ekle, kullanıcıya göster.
+1. ✅ (6 Aralık) İki yaşam karesi üretildi: `sahne/01-deniz-amca.png`, `sahne/02-kafe-okuyan.png` (ElevenLabs, gpt-image-2.5-sunburst, ≈380 kredi; kalan ≈5.570). Model 16:9 veriyor; `c_foto` kırpıyor (`odak` alanı).
+2. ✅ `c_foto` şablonu eklendi; C4 (gök) ve C5 (adaçayı) ızgarada ve `telefon/6-akis-sahne-yasam.png`'de. Kullanıcı onayı bekleniyor.
 3. A serisi kapağına Fahri Kuz'un Drive'daki videosundan bir kare koy (hangi video olacağını kullanıcı söyleyecek).
 4. Format onaylanınca Ocak'ın 21 paylaşımını üret ve `takvim/2027-01-ocak.md` dosyasını seri düzenine göre güncelle.
 
