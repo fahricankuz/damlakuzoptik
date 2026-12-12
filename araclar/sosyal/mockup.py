@@ -154,14 +154,14 @@ EKRAN = {
 
 # İlk hafta (1-9 Ocak 2027) önizlemeleri
 EKRAN.update({
-    "h1-0-profil": profil(["C4-kare.png", "B2-01.png", "A2-01.png", "C1-01.png", "B1-01.png", "A1-kapak.png"]),
+    "h1-0-profil": profil(["C4-kare.png", "B2-01.png", "A2-kapak.png", "C1-01.png", "B1-01.png", "A1-kapak.png"]),
     "h1-1-a1-reels": reels("A1-kapak.png", cap("Yeni yıla net bakın. Gözlük alırken tek bir kural var…") +
         ' <span style="opacity:.75">daha fazla</span>'),
     "h1-2-b1-carousel": akis("B1-01.png", cap("Gözünüz kaç yaşında? Yeni yıla eski bir reçeteyle girmeyin.") +
         ' <span class="mute">… daha fazla</span>', "214", 6, 1),
     "h1-3-c1-chopard": akis("C1-01.png", cap("İnceliğin yeni hali: Chopard SCHM93S. Çiçek detaylı çerçevesiz form…") +
         ' <span class="mute">… daha fazla</span>', "167"),
-    "h1-4-a2-reels": reels("A2-01.png", cap("Yarım asırlık bir bakış. Modalar değişti, özen değişmedi…") +
+    "h1-4-a2-reels": reels("A2-kapak.png", cap("Yarım asırlık bir bakış. Modalar değişti, özen değişmedi…") +
         ' <span style="opacity:.75">daha fazla</span>'),
     "h1-5-b2-carousel": akis("B2-01.png", cap("Kar gözü yorar mı? Kışın da güneş gözlüğü için 4 not.") +
         ' <span class="mute">… daha fazla</span>', "198", 6, 1),

@@ -36,3 +36,10 @@
 - Ses: ElevenLabs "Saadet - Warm & Sophisticated" (EaGhLW8G52a4yYz9ESds), eleven_v4, 2. çekim. Fahri Kuz'un sesi kullanılmadı/klonlanmadı. Müzik: eleven_music_v2_5, 32 sn enstrümantal.
 - Sahneler (7 Aralık revizyonu): siyah tipografik açılış (ürün yok) → beyaz teknik çizim, optik çerçeve Arra Blue Protection `urun/optik-arra.jpg`, artı işaretleri cam merkezlerinde (ölçü, cam, göz bebeği merkezi) → Chopard kampanya karesi açılır ("estetik olarak da doğrudur") → "Yarım asırdır, Fahri Kuz'un ilkesi" (altında ışık kurdelesi, çizgiye dönüşür) → "Optisyeninizi dinleyin" → kapanış.
 - Kredi: bu oturumda ~1.600 harcandı; kalan ~3.900 (yenileme 19 Aralık).
+
+## 12 Aralık
+- İlk hafta planı (1–9 Ocak) tamam, 6/6 paylaşım hazır. Sayfa: `hafta1/plan.html` (yayında: claude.ai artifact "Ocak ilk hafta planı").
+- B2 "Kar gözü yorar mı?" 6 kare (`ornek/B2-0*.png`). A1 yeni kapak `a1/A1-kapak-v2.jpg` (videonun açılış karesi).
+- A2 "Yarım asırlık bir bakış" `a2/A2-yarim-asir.mp4` (25,5 sn). Kaynak: `araclar/sosyal/apple/a2-yarim-asir.html` (?kare=<klasör> ile k1/k2/k3 görüntü kareleri). k1 = v0 63–67,4 sn (kırpma 304x228+80+0), k2 = v0 97,5–101,9 sn (276x207+8+30), k3 = v2 86,6 sn 3,45 sn, %78 hız (480x360+80+0). v0/v1 = Drive arşiv derlemeleri (avs4you filigranı aralıklı; seçilen aralıklar temiz).
+- Ses: ElevenLabs Saadet, tek take 77 kredi (`a2/a2-seslendirme.mp3`), müzik A1 ile aynı (`muzik.mp3`, seri ses imzası). Ses iki adımda karıştırılır (önce vo-yer.wav, sonra müzik + sidechain); tek komutta apad sonsuz akış ffmpeg'i kilitliyor.
+- ElevenLabs: 12 Aralık sonu ≈100 kredi kaldı; yenileme 19 Aralık.
