@@ -1,0 +1,183 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- A6 "Çocuğun ilk gözlüğü" Reels: window.render(t), render-kare.cjs ile videoya çevrilir. 22 sn.
+     Seslendirme cümleleri: 0.6 / 4.2 / 8.4 / 12.8 sn. Kelime zamanları seslendirme gelince ses zamanlarına göre ince ayarlanır. -->
+<style>
+@font-face{font-family:M;font-weight:200;src:url('../../fontlar/montserrat-latin-200-normal.woff2')}
+@font-face{font-family:M;font-weight:200;src:url('../../fontlar/montserrat-latin-ext-200-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:300;src:url('../../fontlar/montserrat-latin-300-normal.woff2')}
+@font-face{font-family:M;font-weight:300;src:url('../../fontlar/montserrat-latin-ext-300-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:500;src:url('../../fontlar/montserrat-latin-500-normal.woff2')}
+@font-face{font-family:M;font-weight:500;src:url('../../fontlar/montserrat-latin-ext-500-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:600;src:url('../../fontlar/montserrat-latin-600-normal.woff2')}
+@font-face{font-family:M;font-weight:600;src:url('../../fontlar/montserrat-latin-ext-600-normal.woff2');unicode-range:U+0100-02AF}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:M,sans-serif;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.sc{position:absolute;inset:0;opacity:0}
+.satir{position:absolute;left:96px;right:96px;white-space:nowrap}
+.k{display:inline-block;opacity:0;will-change:transform}
+.etk{font-weight:500;font-size:22px;letter-spacing:.28em;text-transform:uppercase}
+.bas{position:absolute;left:96px;top:470px;color:#1d1d1f;font-weight:600;font-size:100px;line-height:1.04;letter-spacing:-.045em;white-space:nowrap;opacity:0}
+.bas span{font-weight:300}
+</style></head>
+<body>
+<div id="bg" class="abs" style="inset:0;background:#000"></div>
+
+<div id="s1" class="sc">
+  <div class="satir" style="top:800px;color:#f5f5f7;font-weight:200;font-size:120px;letter-spacing:-.045em"><span class="k" data-t="0.60">Küçük</span> <span class="k" data-t="0.95">bir</span> <span class="k" data-t="1.20">yetişkin</span></div>
+  <div class="satir" style="top:940px;color:#f5f5f7;font-weight:600;font-size:120px;letter-spacing:-.045em"><span class="k" data-t="1.85">gözlüğü</span> <span class="k" data-t="2.35">değil.</span></div>
+</div>
+
+<div id="sp" class="sc">
+  <div id="etk" class="etk abs" style="left:96px;top:400px;color:#86868b">Çocuğun ilk gözlüğü</div>
+  <div id="b1" class="bas">Oyuna dayanıklı,<br><span>güne uygun.</span></div>
+  <div id="b2" class="bas">Küçük yüze,<br><span>doğru oturuş.</span></div>
+  <svg id="ciz" class="abs" style="left:0;top:0" width="1080" height="1920" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path id="camL" stroke="#1d1d1f" stroke-width="8"/>
+    <path id="camR" stroke="#1d1d1f" stroke-width="8"/>
+    <path d="M478 1118 Q540 1078 602 1118" stroke="#1d1d1f" stroke-width="8"/>
+    <g id="sapL"><path d="M182 1100 L120 1094" stroke="#1d1d1f" stroke-width="8"/></g>
+    <g id="sapR"><path d="M898 1100 L960 1094" stroke="#1d1d1f" stroke-width="8"/></g>
+    <ellipse cx="500" cy="1196" rx="14" ry="24" stroke="#1d1d1f" stroke-width="5" transform="rotate(20 500 1196)"/>
+    <ellipse cx="580" cy="1196" rx="14" ry="24" stroke="#1d1d1f" stroke-width="5" transform="rotate(-20 580 1196)"/>
+    <circle id="hM1" cx="182" cy="1100" r="46" stroke="#F2C200" stroke-width="7"/>
+    <circle id="hM2" cx="898" cy="1100" r="46" stroke="#F2C200" stroke-width="7"/>
+    <circle id="hP" cx="540" cy="1190" r="78" stroke="#F2C200" stroke-width="7"/>
+  </svg>
+  <div class="abs" style="left:96px;top:1430px">
+    <div class="etk" style="color:#86868b;font-size:20px">Detay</div>
+    <div id="ort" style="color:#1d1d1f;font-weight:200;font-size:110px;letter-spacing:-.04em;line-height:1.1;white-space:nowrap">Esnek menteşe</div>
+  </div>
+</div>
+
+<div id="s3" class="sc">
+  <div id="s3g" class="abs" style="inset:0">
+    <div class="satir" style="top:740px;color:#f5f5f7;font-weight:200;font-size:120px;letter-spacing:-.045em"><span class="k" data-t="12.80">İlk</span> <span class="k" data-t="13.10">gözlüğünü,</span></div>
+    <div class="satir" style="top:880px;color:#f5f5f7;font-weight:600;font-size:104px;letter-spacing:-.04em"><span class="k" data-t="13.90">birlikte</span> <span class="k" data-t="14.30">seçelim.</span></div>
+    <svg class="abs" style="left:0;top:0;overflow:visible" width="1080" height="1920">
+      <defs>
+        <linearGradient id="kg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#c99a00" stop-opacity=".75"/><stop offset=".25" stop-color="#F2C200"/>
+          <stop offset=".75" stop-color="#FFE9A3"/><stop offset="1" stop-color="#fff8e1"/></linearGradient>
+        <filter id="kb" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="10"/></filter>
+      </defs>
+      <polygon id="kpar" fill="url(#kg)" opacity=".55" filter="url(#kb)"/>
+      <polygon id="kpol" fill="url(#kg)"/>
+      <circle id="kbas" r="9" fill="#fffbe8" filter="url(#kb)"/>
+    </svg>
+  </div>
+</div>
+
+<div id="s4" class="sc">
+  <div class="satir" style="top:700px;color:#f5f5f7;font-weight:200;font-size:116px;line-height:1.04;letter-spacing:-.045em;white-space:normal">
+    <span class="k" data-t="17.10">Ailenizin</span><br><span class="k" data-t="17.70" style="font-weight:600">gözlükçüsü.</span></div>
+  <div id="s4alt" class="abs" style="left:96px;top:1020px;opacity:0">
+    <div style="color:#a1a1a6;font-size:32px;font-weight:300">Ataköy Atrium AVM</div>
+    <div class="etk" style="color:#f5f5f7;margin-top:40px">Fahri Kuz</div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const expo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const r = (t, a, d, e = expo) => e(cl((t - a) / d));
+const lerp = (a, b, k) => a + (b - a) * k;
+
+const SAHNE = { s1: [0, 3.6], sp: [3.6, 12.4], s3: [12.4, 16.6], s4: [16.6, 99] };
+const BG = [[0, '#000'], [3.6, '#fff'], [12.4, '#000']];
+// iki cam: süperelips, merkezler 312 ve 768
+function cam(cx, cy) {
+  const A = 150, B = 132, N = 2.3; let d = '';
+  for (let i = 0; i <= 96; i++) {
+    const a = i / 96 * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a);
+    let x = A * Math.sign(c) * Math.pow(Math.abs(c), 2 / N), y = B * Math.sign(s) * Math.pow(Math.abs(s), 2 / N);
+    if (y > 0) x *= 1 - 0.12 * (y / B);
+    d += (i ? 'L' : 'M') + (cx + x).toFixed(1) + ' ' + (cy + y).toFixed(1);
+  }
+  return d + 'Z';
+}
+// detaylar: [zaman, ad]
+const DET = [[5.0, 'Esnek menteşe'], [6.4, 'Dayanıklı cam'], [7.8, 'Yumuşak ped'], [8.7, 'Doğru ölçü']];
+function kelimeler(t) {
+  document.querySelectorAll('.k').forEach(el => {
+    const a = parseFloat(el.dataset.t), k = r(t, a, 0.55);
+    el.style.opacity = r(t, a, 0.3, x => x);
+    el.style.transform = `translateY(${(1 - k) * 46}px)`;
+    el.style.filter = `blur(${(1 - k) * 8}px)`;
+  });
+}
+function degistir(el, a, b, t) {
+  const gir = r(t, a, 0.45), cik = r(t, b - 0.18, 0.18, x => x);
+  el.style.opacity = Math.min(r(t, a, 0.25, x => x), 1 - cik);
+  el.style.transform = `translateY(${(1 - gir) * 50 - cik * 30}px)`;
+  el.style.filter = `blur(${(1 - gir) * 8 + cik * 6}px)`;
+}
+function kurdele(t) {
+  const A0 = 14.7, DA = 1.05, DB = 0.8, Y = 1050, N = 110, X0 = 96, X1 = 900;
+  if (t < A0) { $('kpol').setAttribute('points', ''); $('kpar').setAttribute('points', ''); $('kbas').style.opacity = 0; return; }
+  const a = io(cl((t - A0) / DA)), b = io(cl((t - A0 - DA) / DB));
+  const xs = X0, xe = lerp(X0 + 2, X1, a);
+  const amp = 46 * (1 - b), gen = lerp(13, 1.6, b), faz = (t - A0) * 6;
+  const dalga = (u, uz) => Math.sin(u * uz / 260 * 2 * Math.PI - faz);
+  const ust = [], alt = [], uz = xe - xs;
+  let hy = Y;
+  for (let i = 0; i <= N; i++) {
+    const u = i / N, x = lerp(xs, xe, u);
+    const uc = Math.min(1, u * 6, (1 - u) * 6), zarf = lerp(uc, 1, b);
+    const y = Y + amp * dalga(u, uz) * Math.min(1, (1 - u) * 3 + 0.25);
+    const w = (gen * (0.3 + 0.7 * Math.abs(Math.cos(u * uz / 330 * 2 * Math.PI - faz * 0.7))) * lerp(1, 0.35, b) + lerp(0.6, 1.0, b)) * zarf;
+    ust.push(`${x.toFixed(1)},${(y - w).toFixed(1)}`); alt.unshift(`${x.toFixed(1)},${(y + w).toFixed(1)}`);
+    if (i === N) hy = y;
+  }
+  const pts = ust.concat(alt).join(' ');
+  $('kpol').setAttribute('points', pts); $('kpar').setAttribute('points', pts);
+  $('kpar').style.opacity = lerp(0.6, 0.25, b);
+  $('kbas').setAttribute('cx', xe); $('kbas').setAttribute('cy', hy); $('kbas').style.opacity = (1 - b) * Math.min(1, a * 8);
+}
+
+window.render = function (t) {
+  let bg = BG[0][1]; for (const [a, c] of BG) if (t >= a) bg = c; $('bg').style.background = bg;
+  for (const [id, [a, b]] of Object.entries(SAHNE)) $(id).style.opacity = (t >= a && t < b) ? 1 : 0;
+  kelimeler(t);
+  if (t < 3.6) { const c = r(t, 3.38, 0.22, x => x); $('s1').style.opacity = 1 - c; $('s1').style.transform = `scale(${1 - c * 0.04})`; }
+
+  if (t >= 3.6 && t < 12.4) {
+    $('camL').setAttribute('d', cam(330, 1130)); $('camR').setAttribute('d', cam(750, 1130));
+    const g = r(t, 3.6, 0.9);
+    $('ciz').style.opacity = g; $('ciz').style.transform = `translateY(${(1 - g) * 40}px)`;
+    let i = -1; for (let j = 0; j < DET.length; j++) if (t >= DET[j][0]) i = j;
+    // 1: menteşe esner (sap dışa açılıp geri gelir)
+    const es = t >= 5.0 ? Math.sin(cl((t - 5.0) / 1.2) * Math.PI) * 14 : 0;
+    $('sapL').setAttribute('transform', `rotate(${-es} 182 1100)`); $('sapR').setAttribute('transform', `rotate(${es} 898 1100)`);
+    const h1 = r(t, 5.0, 0.4, x => x), h3 = r(t, 7.8, 0.4, x => x);
+    $('hM1').style.opacity = $('hM2').style.opacity = h1 * (i === 0 || t > 8.4 ? 1 : 0.35);
+    $('hP').style.opacity = h3;
+    // 2: dayanıklı cam, camlar sarıyla nabız atar
+    const p = t >= 6.4 ? Math.sin(cl((t - 6.4) / 1.2) * Math.PI) : 0;
+    const fill = `rgba(242,194,0,${(0.05 + 0.28 * p + (t > 8.4 ? 0.08 : 0)).toFixed(3)})`;
+    $('camL').setAttribute('fill', fill); $('camR').setAttribute('fill', fill);
+    $('ort').textContent = i < 0 ? DET[0][1] : DET[i][1];
+    const sy = i < 0 ? 0 : r(t, DET[i][0], 0.45);
+    $('ort').style.opacity = i < 0 ? 0 : lerp(0.2, 1, sy);
+    $('ort').style.transform = `translateY(${(1 - sy) * 24}px)`;
+    $('ort').parentElement.style.opacity = r(t, 4.9, 0.4, x => x) * (1 - r(t, 8.6, 0.4, x => x) * 0.0);
+    degistir($('b1'), 4.15, 8.4, t); degistir($('b2'), 8.4, 12.6, t);
+    $('etk').style.opacity = r(t, 3.7, 0.4, x => x);
+    $('sp').style.opacity = 1 - r(t, 12.22, 0.18, x => x);
+  }
+  if (t >= 12.4 && t < 16.6) {
+    $('s3g').style.transformOrigin = '96px 900px';
+    $('s3g').style.transform = `scale(${lerp(1, 1.035, cl((t - 12.4) / 4.2))})`;
+    kurdele(t);
+    $('s3').style.opacity = 1 - r(t, 16.4, 0.2, x => x);
+  }
+  if (t >= 16.6) {
+    $('s4alt').style.opacity = r(t, 18.9, 0.6, x => x);
+    $('s4alt').style.transform = `translateY(${(1 - r(t, 18.9, 0.8)) * 30}px)`;
+  }
+};
+window.render(0);
+</script>
+</body></html>

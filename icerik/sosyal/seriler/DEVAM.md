@@ -63,3 +63,7 @@
 - Kullanıcı kararı (12 Aralık): Kuz İstanbul isim duyurusu Ocak takviminde olmayacak; planlaması Şubat'ta ayrıca konuşulacak. Progresif camda "ara mesafe" değil **"orta mesafe"** terimi kullanılır.
 - B7 malzeme, B8 güneş camı kategorileri; C7 Roberto Cavalli SRC189 (ornek C8, gök), C8 Swarovski `c8-swarovski.mp4` (ornek C9, pembe; Drive SK_SS2026_Sun 1080x1920).
 - Seri müziği artık repoda: `araclar/sosyal/apple/muzik-seri.mp3`. Yalnızca müzikli taslak: atrim, volume 0.55, afade in 0.4 / out 1.8, loudnorm I=-14.
+
+## 12 Aralık (A6 değişti)
+- A6 "Yakında" teaser'ı takvimden çıktı (Kuz İstanbul Şubat'ta ayrıca planlanacak). Taslak saklandı: `kuz-istanbul-subat/teaser.mp4`, kaynak `apple/kuz-istanbul-teaser.html`.
+- Yeni A6 `a6/A6-cocuk-taslak.mp4` "Çocuğun ilk gözlüğü" (22 sn, yalnızca müzik; `apple/a6-cocuk.html`). VO 19 Aralık: "Çocuk gözlüğü, küçük bir yetişkin gözlüğü değildir. Esnek menteşe, darbeye dayanıklı cam ve küçük buruna göre ped. Küçük yüze, doğru oturuş. İlk gözlüğünü, birlikte seçelim." cümle başları 0.6/4.2/8.4/12.8 sn.
