@@ -1,396 +1,505 @@
 [
- {
-  "kod": "A1",
-  "kareler": [
-   {
-    "tip": "a_kapak_foto",
-    "no": "01",
-    "foto": "a1/kapak-kare.jpg",
-    "baslik": "Gözlük alırken\n**tek kural**"
-   }
-  ]
- },
- {
-  "kod": "A2",
-  "kareler": [
-   {
-    "tip": "a_kapak_foto",
-    "no": "02",
-    "foto": "a1/a2-kare.jpg",
-    "baslik": "Yarım asırlık\n**bir bakış**"
-   }
-  ]
- },
- {
-  "kod": "A3",
-  "kareler": [
-   {
-    "tip": "a_kapak_foto",
-    "no": "03",
-    "foto": "a1/a3-kare.jpg",
-    "baslik": "Gözlük neden\n**iz bırakmamalı?**"
-   }
-  ]
- },
- {
-  "kod": "B1",
-  "kareler": [
-   {
-    "tip": "b_kapak",
-    "no": "01",
-    "baslik": "Gözünüz\nkaç **yaşında?**"
-   },
-   {
-    "tip": "b_ic",
-    "n": "1",
-    "baslik": "Okurken telefonu\n**uzaklaştırıyorsanız**",
-    "alt": "Yakını görmekte zorlanmak 40'lı yaşlarda sık görülür. Doğru camla kolayca düzelir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "2",
-    "baslik": "Akşamları gözleriniz\n**çabuk yoruluyorsa**",
-    "alt": "Uzun ekran saatleri ve eski bir reçete, günün sonunda yorgunluk olarak geri döner."
-   },
-   {
-    "tip": "b_ic",
-    "n": "3",
-    "baslik": "Uzak tabelalar\n**bulanıklaştıysa**",
-    "alt": "Görme zamanla değişir. Reçeteniz de onunla birlikte güncellenmeli."
-   },
-   {
-    "tip": "b_ic",
-    "n": "4",
-    "baslik": "Son muayeneniz\n**2 yılı geçtiyse**",
-    "alt": "Düzenli göz muayenesi, net bir yılın ilk adımı."
-   },
-   {
-    "tip": "b_son",
-    "baslik": "Gözlüğünüzü\n**birlikte seçelim.**",
-    "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
-    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
-   }
-  ]
- },
- {
-  "kod": "B2",
-  "kareler": [
-   {
-    "tip": "b_kapak",
-    "no": "02",
-    "baslik": "Kar\ngözü **yorar mı?**"
-   },
-   {
-    "tip": "b_ic",
-    "n": "1",
-    "baslik": "Kar, ışığı\n**geri yansıtır**",
-    "alt": "Taze kar, güneşin UV ışınlarının yüzde 80'e varan kısmını yansıtabilir. Işık hem yukarıdan hem aşağıdan gelir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "2",
-    "baslik": "Kışın da\n**UV vardır**",
-    "alt": "Hava soğuk ya da bulutlu olsa da UV ışınları gözlere ulaşır. Yükseldikçe etkisi artar."
-   },
-   {
-    "tip": "b_ic",
-    "n": "3",
-    "baslik": "Doğru cam:\n**UV400 ve polarize**",
-    "alt": "UV400 zararlı ışınları süzer. Polarize cam kardan gelen parlamayı keser, görüşü dinlendirir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "4",
-    "baslik": "Pistte:\n**yüzü saran form**",
-    "alt": "Yüzü saran çerçeve, yanlardan sızan ışığı da engeller."
-   },
-   {
-    "tip": "b_son",
-    "baslik": "Kışın da\n**güneş gözlüğü.**",
-    "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM",
-    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
-   }
-  ]
- },
- {
-  "kod": "B3",
-  "kareler": [
-   {
-    "tip": "b_kapak",
-    "no": "03",
-    "baslik": "Ekran başında\n**göz konforu**"
-   },
-   {
-    "tip": "b_ic",
-    "n": "1",
-    "baslik": "20-20-20\n**kuralı**",
-    "alt": "Her 20 dakikada bir, 20 saniye boyunca yaklaşık 6 metre uzağa bakın. Göz kasları dinlenir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "2",
-    "baslik": "Ekranı\n**bir kol boyu** uzağa",
-    "alt": "Ekranın üst kenarı göz hizasında ya da biraz altında olsun."
-   },
-   {
-    "tip": "b_ic",
-    "n": "3",
-    "baslik": "Göz kırpmayı\n**unutmayın**",
-    "alt": "Ekrana odaklanınca daha az göz kırparız. Kuruluk ve yanma bundan olabilir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "4",
-    "baslik": "Yansımasız cam\n**fark yaratır**",
-    "alt": "Antirefle kaplama ekran ve lamba parlamalarını azaltır. Görüntü daha net, göz daha rahat."
-   },
-   {
-    "tip": "b_son",
-    "baslik": "Ekran gözlüğünüzü\n**birlikte seçelim.**",
-    "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
-    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
-   }
-  ]
- },
- {
-  "kod": "B4",
-  "kareler": [
-   {
-    "tip": "b_kapak",
-    "no": "04",
-    "baslik": "Gözlük nasıl\n**temizlenir?**"
-   },
-   {
-    "tip": "b_ic",
-    "n": "1",
-    "baslik": "Önce\n**ılık su**",
-    "alt": "Camdaki tozu suyla akıtın. Kuru silmek tozu cama sürter ve çizer."
-   },
-   {
-    "tip": "b_ic",
-    "n": "2",
-    "baslik": "Bir damla\n**sıvı sabun**",
-    "alt": "Parmak uçlarınızla camın iki yüzünü nazikçe yıkayın, bol suyla durulayın."
-   },
-   {
-    "tip": "b_ic",
-    "n": "3",
-    "baslik": "Yalnızca\n**mikrofiber bez**",
-    "alt": "Peçete, kâğıt havlu ve giysi kenarı camı zamanla çizer."
-   },
-   {
-    "tip": "b_ic",
-    "n": "4",
-    "baslik": "Sıcağa\n**bırakmayın**",
-    "alt": "Kalorifer üstü ya da güneş altındaki araç, cam kaplamasına ve çerçeveye zarar verebilir."
-   },
-   {
-    "tip": "b_son",
-    "baslik": "Gözlüğünüz\n**uzun yıllar** sizinle.",
-    "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM",
-    "dip": ""
-   }
-  ]
- },
- {
-  "kod": "C1",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "01",
-    "renk": "kum",
-    "klasor": "derigo-2027",
-    "foto": "chopard-schm93s.jpg",
-    "marka": "Chopard",
-    "model": "SCHM93S",
-    "not": "2027"
-   }
-  ]
- },
- {
-  "kod": "C2",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "03",
-    "renk": "gok",
-    "klasor": "derigo-2027",
-    "foto": "police-uplv68.jpg",
-    "marka": "Police",
-    "model": "UPLV68",
-    "not": "2027"
-   }
-  ]
- },
- {
-  "kod": "C3",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "03",
-    "renk": "adacayi",
-    "klasor": "derigo-2027",
-    "foto": "furla-sfub49.jpg",
-    "marka": "Furla",
-    "model": "SFUB49",
-    "not": "2027"
-   }
-  ]
- },
- {
-  "kod": "D1",
-  "kareler": [
-   {
-    "tip": "c_urun",
-    "no": "01",
-    "renk": "mercan",
-    "foto": "11",
-    "marka": "Tom Ford",
-    "model": "TF 1077 Alberto"
-   }
-  ]
- },
- {
-  "kod": "C4",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "02",
-    "renk": "adacayi",
-    "klasor": "",
-    "foto": "",
-    "bos": true,
-    "marka": "Tiffany & Co.",
-    "model": "Tiffany & Co. · Optik",
-    "not": ""
-   }
-  ]
- },
- {
-  "kod": "C5",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "04",
-    "renk": "pembe",
-    "klasor": "",
-    "foto": "",
-    "bos": true,
-    "marka": "Jimmy Choo",
-    "model": "Jimmy Choo · Optik",
-    "not": ""
-   }
-  ]
- },
- {
-  "kod": "B5",
-  "kareler": [
-   {
-    "tip": "b_kapak",
-    "no": "05",
-    "baslik": "Orijinal gözlüğün\n**4 işareti**"
-   },
-   {
-    "tip": "b_ic",
-    "n": "1",
-    "baslik": "Sapın içinde\n**model kodu**",
-    "alt": "Model, renk kodu ve ölçüler (cam genişliği, köprü, sap boyu) net ve düzgün basılıdır."
-   },
-   {
-    "tip": "b_ic",
-    "n": "2",
-    "baslik": "Camda\n**ince marka işareti**",
-    "alt": "Pek çok marka, camın köşesine gözle zor seçilen bir logo işler."
-   },
-   {
-    "tip": "b_ic",
-    "n": "3",
-    "baslik": "Kılıf ve bez\n**markaya özel**",
-    "alt": "Orijinal ürün, markanın kılıfı, temizlik bezi ve kitapçığıyla gelir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "4",
-    "baslik": "Faturalı\n**satış**",
-    "alt": "Garantinin güvencesi, gözlüğü aldığınız yerden aldığınız faturadır."
-   },
-   {
-    "tip": "b_son",
-    "baslik": "Orijinali,\n**ustasından.**",
-    "alt": "Gözlüklerinizin sihirli eli · Ataköy Atrium AVM",
-    "dip": ""
-   }
-  ]
- },
- {
-  "kod": "B6",
-  "kareler": [
-   {
-    "tip": "b_kapak",
-    "no": "06",
-    "baslik": "Reçeteniz\nnasıl **okunur?**"
-   },
-   {
-    "tip": "b_ic",
-    "n": "1",
-    "baslik": "SPH\n**küre**",
-    "alt": "Eksi (−) değer miyopi, artı (+) değer hipermetropi demektir. Sayı büyüdükçe numara artar."
-   },
-   {
-    "tip": "b_ic",
-    "n": "2",
-    "baslik": "CYL\n**silindir**",
-    "alt": "Astigmatın derecesini gösterir. Bu alan boşsa astigmat yok demektir."
-   },
-   {
-    "tip": "b_ic",
-    "n": "3",
-    "baslik": "AKS\n**eksen**",
-    "alt": "Astigmatın yönüdür; 0 ile 180 derece arasında yazılır."
-   },
-   {
-    "tip": "b_ic",
-    "n": "4",
-    "baslik": "ADD\n**yakın ilavesi**",
-    "alt": "Yakını görmek için eklenen güçtür; çoğunlukla 40 yaşından sonra yazılır."
-   },
-   {
-    "tip": "b_son",
-    "baslik": "Reçetenizi getirin,\n**birlikte okuyalım.**",
-    "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
-    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
-   }
-  ]
- },
- {
-  "kod": "C6",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "05",
-    "renk": "mercan",
-    "klasor": "derigo-2027",
-    "foto": "furla-vfub64.jpg",
-    "marka": "Furla",
-    "model": "VFUB64",
-    "not": "2027"
-   }
-  ]
- },
- {
-  "kod": "C7",
-  "kareler": [
-   {
-    "tip": "c_kampanya",
-    "no": "06",
-    "renk": "kum",
-    "klasor": "",
-    "foto": "",
-    "bos": true,
-    "marka": "Dolce & Gabbana",
-    "model": "Dolce & Gabbana",
-    "not": ""
-   }
-  ]
- }
+  {
+    "kod": "A1",
+    "kareler": [
+      {
+        "tip": "a_kapak_foto",
+        "no": "01",
+        "foto": "a1/kapak-kare.jpg",
+        "baslik": "Gözlük alırken\n**tek kural**"
+      }
+    ]
+  },
+  {
+    "kod": "A2",
+    "kareler": [
+      {
+        "tip": "a_kapak_foto",
+        "no": "02",
+        "foto": "a1/a2-kare.jpg",
+        "baslik": "Yarım asırlık\n**bir bakış**"
+      }
+    ]
+  },
+  {
+    "kod": "A3",
+    "kareler": [
+      {
+        "tip": "a_kapak_foto",
+        "no": "03",
+        "foto": "a1/a3-kare.jpg",
+        "baslik": "Gözlük neden\n**iz bırakmamalı?**"
+      }
+    ]
+  },
+  {
+    "kod": "B1",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "01",
+        "baslik": "Gözünüz\nkaç **yaşında?**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "Okurken telefonu\n**uzaklaştırıyorsanız**",
+        "alt": "Yakını görmekte zorlanmak 40'lı yaşlarda sık görülür. Doğru camla kolayca düzelir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Akşamları gözleriniz\n**çabuk yoruluyorsa**",
+        "alt": "Uzun ekran saatleri ve eski bir reçete, günün sonunda yorgunluk olarak geri döner."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Uzak tabelalar\n**bulanıklaştıysa**",
+        "alt": "Görme zamanla değişir. Reçeteniz de onunla birlikte güncellenmeli."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Son muayeneniz\n**2 yılı geçtiyse**",
+        "alt": "Düzenli göz muayenesi, net bir yılın ilk adımı."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Gözlüğünüzü\n**birlikte seçelim.**",
+        "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
+        "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
+      }
+    ]
+  },
+  {
+    "kod": "B2",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "02",
+        "baslik": "Kar\ngözü **yorar mı?**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "Kar, ışığı\n**geri yansıtır**",
+        "alt": "Taze kar, güneşin UV ışınlarının yüzde 80'e varan kısmını yansıtabilir. Işık hem yukarıdan hem aşağıdan gelir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Kışın da\n**UV vardır**",
+        "alt": "Hava soğuk ya da bulutlu olsa da UV ışınları gözlere ulaşır. Yükseldikçe etkisi artar."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Doğru cam:\n**UV400 ve polarize**",
+        "alt": "UV400 zararlı ışınları süzer. Polarize cam kardan gelen parlamayı keser, görüşü dinlendirir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Pistte:\n**yüzü saran form**",
+        "alt": "Yüzü saran çerçeve, yanlardan sızan ışığı da engeller."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Kışın da\n**güneş gözlüğü.**",
+        "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM",
+        "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
+      }
+    ]
+  },
+  {
+    "kod": "B3",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "03",
+        "baslik": "Ekran başında\n**göz konforu**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "20-20-20\n**kuralı**",
+        "alt": "Her 20 dakikada bir, 20 saniye boyunca yaklaşık 6 metre uzağa bakın. Göz kasları dinlenir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Ekranı\n**bir kol boyu** uzağa",
+        "alt": "Ekranın üst kenarı göz hizasında ya da biraz altında olsun."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Göz kırpmayı\n**unutmayın**",
+        "alt": "Ekrana odaklanınca daha az göz kırparız. Kuruluk ve yanma bundan olabilir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Yansımasız cam\n**fark yaratır**",
+        "alt": "Antirefle kaplama ekran ve lamba parlamalarını azaltır. Görüntü daha net, göz daha rahat."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Ekran gözlüğünüzü\n**birlikte seçelim.**",
+        "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
+        "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
+      }
+    ]
+  },
+  {
+    "kod": "B4",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "04",
+        "baslik": "Gözlük nasıl\n**temizlenir?**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "Önce\n**ılık su**",
+        "alt": "Camdaki tozu suyla akıtın. Kuru silmek tozu cama sürter ve çizer."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Bir damla\n**sıvı sabun**",
+        "alt": "Parmak uçlarınızla camın iki yüzünü nazikçe yıkayın, bol suyla durulayın."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Yalnızca\n**mikrofiber bez**",
+        "alt": "Peçete, kâğıt havlu ve giysi kenarı camı zamanla çizer."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Sıcağa\n**bırakmayın**",
+        "alt": "Kalorifer üstü ya da güneş altındaki araç, cam kaplamasına ve çerçeveye zarar verebilir."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Gözlüğünüz\n**uzun yıllar** sizinle.",
+        "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM",
+        "dip": ""
+      }
+    ]
+  },
+  {
+    "kod": "C1",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "01",
+        "renk": "kum",
+        "klasor": "derigo-2027",
+        "foto": "chopard-schm93s.jpg",
+        "marka": "Chopard",
+        "model": "SCHM93S",
+        "not": "2027"
+      }
+    ]
+  },
+  {
+    "kod": "C2",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "03",
+        "renk": "gok",
+        "klasor": "derigo-2027",
+        "foto": "police-uplv68.jpg",
+        "marka": "Police",
+        "model": "UPLV68",
+        "not": "2027"
+      }
+    ]
+  },
+  {
+    "kod": "C3",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "03",
+        "renk": "adacayi",
+        "klasor": "derigo-2027",
+        "foto": "furla-sfub49.jpg",
+        "marka": "Furla",
+        "model": "SFUB49",
+        "not": "2027"
+      }
+    ]
+  },
+  {
+    "kod": "D1",
+    "kareler": [
+      {
+        "tip": "c_urun",
+        "no": "01",
+        "renk": "mercan",
+        "foto": "11",
+        "marka": "Tom Ford",
+        "model": "TF 1077 Alberto"
+      }
+    ]
+  },
+  {
+    "kod": "C4",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "02",
+        "renk": "adacayi",
+        "klasor": "",
+        "foto": "",
+        "bos": true,
+        "marka": "Tiffany & Co.",
+        "model": "Tiffany & Co. · Optik",
+        "not": ""
+      }
+    ]
+  },
+  {
+    "kod": "C5",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "04",
+        "renk": "pembe",
+        "klasor": "",
+        "foto": "",
+        "bos": true,
+        "marka": "Jimmy Choo",
+        "model": "Jimmy Choo · Optik",
+        "not": ""
+      }
+    ]
+  },
+  {
+    "kod": "B5",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "05",
+        "baslik": "Orijinal gözlüğün\n**4 işareti**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "Sapın içinde\n**model kodu**",
+        "alt": "Model, renk kodu ve ölçüler (cam genişliği, köprü, sap boyu) net ve düzgün basılıdır."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Camda\n**ince marka işareti**",
+        "alt": "Pek çok marka, camın köşesine gözle zor seçilen bir logo işler."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Kılıf ve bez\n**markaya özel**",
+        "alt": "Orijinal ürün, markanın kılıfı, temizlik bezi ve kitapçığıyla gelir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Faturalı\n**satış**",
+        "alt": "Garantinin güvencesi, gözlüğü aldığınız yerden aldığınız faturadır."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Orijinali,\n**ustasından.**",
+        "alt": "Gözlüklerinizin sihirli eli · Ataköy Atrium AVM",
+        "dip": ""
+      }
+    ]
+  },
+  {
+    "kod": "B6",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "06",
+        "baslik": "Reçeteniz\nnasıl **okunur?**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "SPH\n**küre**",
+        "alt": "Eksi (−) değer miyopi, artı (+) değer hipermetropi demektir. Sayı büyüdükçe numara artar."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "CYL\n**silindir**",
+        "alt": "Astigmatın derecesini gösterir. Bu alan boşsa astigmat yok demektir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "AKS\n**eksen**",
+        "alt": "Astigmatın yönüdür; 0 ile 180 derece arasında yazılır."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "ADD\n**yakın ilavesi**",
+        "alt": "Yakını görmek için eklenen güçtür; çoğunlukla 40 yaşından sonra yazılır."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Reçetenizi getirin,\n**birlikte okuyalım.**",
+        "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
+        "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
+      }
+    ]
+  },
+  {
+    "kod": "C6",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "05",
+        "renk": "mercan",
+        "klasor": "derigo-2027",
+        "foto": "furla-vfub64.jpg",
+        "marka": "Furla",
+        "model": "VFUB64",
+        "not": "2027"
+      }
+    ]
+  },
+  {
+    "kod": "C7",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "06",
+        "renk": "kum",
+        "klasor": "",
+        "foto": "",
+        "bos": true,
+        "marka": "Dolce & Gabbana",
+        "model": "Dolce & Gabbana",
+        "not": ""
+      }
+    ]
+  },
+  {
+    "kod": "B7",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "07",
+        "baslik": "Çerçeve hangi\n**malzemeden?**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "Asetat\n**sıcak ve renkli**",
+        "alt": "Katmanlı, bitkisel bazlı bir malzeme. Zengin renk ve desen sunar; ısıyla yüze göre ayarlanır."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Metal\n**ince ve zarif**",
+        "alt": "İnce hatlar, hafif bir görünüm. Burun pedleri sayesinde oturuşu ayrıca ayarlanabilir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Titanyum\n**hafif ve güçlü**",
+        "alt": "Çok hafiftir, paslanmaz ve cilde dosttur. Gözlüğünü bütün gün takanlar için idealdir."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Karma\n**ikisinin iyisi**",
+        "alt": "Asetat ön, metal sap gibi birleşimler: hem karakter hem hafiflik."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Size hangisi uygun,\n**birlikte bakalım.**",
+        "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM"
+      }
+    ]
+  },
+  {
+    "kod": "B8",
+    "kareler": [
+      {
+        "tip": "b_kapak",
+        "no": "08",
+        "baslik": "Güneş camında\n**0'dan 4'e**"
+      },
+      {
+        "tip": "b_ic",
+        "n": "1",
+        "baslik": "Kategori 0–1\n**açık ton**",
+        "alt": "Işığın büyük kısmını geçirir. Bulutlu günler ve şehir için; daha çok moda tercihi."
+      },
+      {
+        "tip": "b_ic",
+        "n": "2",
+        "baslik": "Kategori 2\n**günlük kullanım**",
+        "alt": "Orta koyuluk. Şehirde güneşli günler için en yaygın seçim."
+      },
+      {
+        "tip": "b_ic",
+        "n": "3",
+        "baslik": "Kategori 3\n**parlak güneş**",
+        "alt": "Koyu camlar; deniz, kar ve yaz güneşinde gözü dinlendirir. Çoğu güneş gözlüğü bu sınıftadır."
+      },
+      {
+        "tip": "b_ic",
+        "n": "4",
+        "baslik": "Kategori 4\n**yüksek dağ**",
+        "alt": "Çok koyu camlar; dağ ve buzul için. Araç kullanırken takılmaz."
+      },
+      {
+        "tip": "b_son",
+        "baslik": "Koyuluk ayrı,\n**UV koruması ayrı.**",
+        "alt": "Gözlüklerinizin sihirli eli · Ataköy Atrium AVM"
+      }
+    ]
+  },
+  {
+    "kod": "C8",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "07",
+        "renk": "gok",
+        "klasor": "derigo-2027",
+        "foto": "roberto-cavalli-src189.jpg",
+        "marka": "Roberto Cavalli",
+        "model": "SRC189",
+        "not": "2027"
+      }
+    ]
+  },
+  {
+    "kod": "C9",
+    "kareler": [
+      {
+        "tip": "c_kampanya",
+        "no": "08",
+        "renk": "pembe",
+        "klasor": "",
+        "foto": "",
+        "bos": true,
+        "marka": "Swarovski",
+        "model": "Swarovski",
+        "not": ""
+      }
+    ]
+  }
 ]

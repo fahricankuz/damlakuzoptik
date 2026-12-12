@@ -55,3 +55,10 @@
 - A6 `a6/A6-teaser.mp4` (18 sn, sessiz tipografi + müzik, `apple/a6-teaser.html`). Yeni isim gösterilmez; Kuz İstanbul tarihi kesinleşmeden yayınlanmaz.
 - B5/B6 carousel, C5 Furla (ornek C6, mercan), C6 Dolce & Gabbana `c6-dolcegabbana.mp4` (kum).
 - 19 Aralık: A4 (≈44) + A5 (≈55) seslendirme ≈100 kredi; yenileme sonrası yeterli.
+
+## 12 Aralık (4. hafta)
+- 4. hafta (25–31 Ocak) sayfası: `hafta4/plan.html`. 27 Ocak Çarşamba hikâye günü.
+- A7 `a7/A7-progresif-taslak.mp4` (22 sn, yalnızca müzik; `apple/a7-progresif.html`: süperelips cam, uzak/ara/yakın bölgeleri, bakış noktası 5 m → 70 cm → 40 cm). VO 19 Aralık: "Uzak. Ara. Yakın. Hepsi tek camda. Progresif camda geçiş görünmez; göz, doğru yeri kendiliğinden bulur. Sırrı, doğru ölçüde." cümle başları 0.6/4.2/8.4/12.8 sn.
+- A8 `a8/A8-yeni-isim.mp4` (18 sn, tipografi + müzik, `apple/a8-yeni-isim.html`): "Aynı usta. Aynı adres. Aynı özen. Yeni bir isim." → "Kuz İstanbul". Geçiş tarihi ve kullanıcı adı onaylanmadan yayınlanmaz; yeni logo gelirse kapanışa eklenir.
+- B7 malzeme, B8 güneş camı kategorileri; C7 Roberto Cavalli SRC189 (ornek C8, gök), C8 Swarovski `c8-swarovski.mp4` (ornek C9, pembe; Drive SK_SS2026_Sun 1080x1920).
+- Seri müziği artık repoda: `araclar/sosyal/apple/muzik-seri.mp3`. Yalnızca müzikli taslak: atrim, volume 0.55, afade in 0.4 / out 1.8, loudnorm I=-14.

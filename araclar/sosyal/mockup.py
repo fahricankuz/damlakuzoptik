@@ -199,6 +199,18 @@ EKRAN.update({
     "h3-6-c6-dolcegabbana": akis("C7-kare.png", cap("Dolce & Gabbana. Roma'dan, cesur hatlarla…") + ' <span class="mute">… daha fazla</span>', "194"),
 })
 
+# Dördüncü hafta (25-31 Ocak 2027)
+EKRAN.update({
+    "h4-0-profil": profil(["C9-kare.png", "B8-01.png", "A8-kapak.png", "C8-01.png", "B7-01.png", "A7-kapak.png",
+                           "C7-kare.png", "B6-01.png", "A6-kapak.png", "C6-01.png", "B5-01.png", "A5-kapak.png"]),
+    "h4-1-a7-reels": reels("A7-kapak.png", cap("Uzak, ara, yakın. Hepsi tek camda…") + ' <span style="opacity:.75">daha fazla</span>'),
+    "h4-2-b7-carousel": akis("B7-01.png", cap("Çerçeve hangi malzemeden? Asetat, metal, titanyum.") + ' <span class="mute">… daha fazla</span>', "238", 6, 1),
+    "h4-3-c7-robertocavalli": akis("C8-01.png", cap("Roberto Cavalli SRC189. Altıgen hatlar, metal zarafet…") + ' <span class="mute">… daha fazla</span>', "182"),
+    "h4-4-a8-yeniisim": reels("A8-kapak.png", cap("Aynı usta. Aynı adres. Aynı özen. Yeni bir isim…") + ' <span style="opacity:.75">daha fazla</span>'),
+    "h4-5-b8-carousel": akis("B8-01.png", cap("Güneş camında 0'dan 4'e kategoriler.") + ' <span class="mute">… daha fazla</span>', "251", 6, 1),
+    "h4-6-c8-swarovski": akis("C9-kare.png", cap("Swarovski. Işıltı, gözlüğün üzerinde…") + ' <span class="mute">… daha fazla</span>', "203"),
+})
+
 for k, v in EKRAN.items():
     (OUT / f"{k}.html").write_text(v, encoding="utf-8")
 print(len(EKRAN), "ekran")
