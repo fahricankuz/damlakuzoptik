@@ -1,0 +1,192 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- A4 "Yüzünüze hangi çerçeve?" Reels: kare kare çizilir (window.render(t)), render-kare.cjs ile videoya çevrilir.
+     Seslendirme cümleleri sahne başlarına yerleşir: 4.1 / 8.1 / 12.1 sn. -->
+<style>
+@font-face{font-family:M;font-weight:200;src:url('../../fontlar/montserrat-latin-200-normal.woff2')}
+@font-face{font-family:M;font-weight:200;src:url('../../fontlar/montserrat-latin-ext-200-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:300;src:url('../../fontlar/montserrat-latin-300-normal.woff2')}
+@font-face{font-family:M;font-weight:300;src:url('../../fontlar/montserrat-latin-ext-300-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:500;src:url('../../fontlar/montserrat-latin-500-normal.woff2')}
+@font-face{font-family:M;font-weight:500;src:url('../../fontlar/montserrat-latin-ext-500-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:600;src:url('../../fontlar/montserrat-latin-600-normal.woff2')}
+@font-face{font-family:M;font-weight:600;src:url('../../fontlar/montserrat-latin-ext-600-normal.woff2');unicode-range:U+0100-02AF}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:M,sans-serif;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.sc{position:absolute;inset:0;opacity:0}
+.satir{position:absolute;left:96px;right:96px;white-space:nowrap}
+.k{display:inline-block;opacity:0;will-change:transform}
+.etk{font-weight:500;font-size:22px;letter-spacing:.28em;text-transform:uppercase}
+.bas{position:absolute;left:96px;top:470px;color:#1d1d1f;font-weight:600;font-size:104px;line-height:1.04;letter-spacing:-.045em;white-space:nowrap;opacity:0}
+.bas span{font-weight:300}
+</style></head>
+<body>
+<div id="bg" class="abs" style="inset:0;background:#000"></div>
+
+<div id="s1" class="sc">
+  <div class="satir" style="top:780px;color:#f5f5f7;font-weight:300;font-size:120px;letter-spacing:-.04em"><span class="k" data-t="0.60">Yüzünüze</span></div>
+  <div class="satir" style="top:920px;color:#f5f5f7;font-weight:600;font-size:120px;letter-spacing:-.045em"><span class="k" data-t="1.25">hangi</span> <span class="k" data-t="1.70">çerçeve?</span></div>
+</div>
+
+<div id="sp" class="sc">
+  <div id="etk" class="etk abs" style="left:96px;top:400px;color:#86868b">Yüz şekli</div>
+  <div id="b1" class="bas">Yuvarlak yüze,<br><span>köşeli hatlar.</span></div>
+  <div id="b2" class="bas">Köşeli yüze,<br><span>yumuşak kavisler.</span></div>
+  <div id="b3" class="bas">Oval yüze,<br><span>neredeyse hepsi.</span></div>
+  <svg id="ciz" class="abs" style="left:0;top:0" width="1080" height="1920" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="yuz" stroke="#c7c7cc" stroke-width="4"/>
+    <path id="sapL" stroke="#1d1d1f" stroke-width="7"/><path id="sapR" stroke="#1d1d1f" stroke-width="7"/>
+    <path id="camL" stroke="#1d1d1f" stroke-width="8"/><path id="camR" stroke="#1d1d1f" stroke-width="8"/>
+    <path id="kopru" stroke="#1d1d1f" stroke-width="7"/>
+  </svg>
+  <div id="ad" class="etk abs" style="left:0;right:0;top:1560px;text-align:center;color:#86868b"></div>
+</div>
+
+<div id="s5" class="sc">
+  <div id="s5g" class="abs" style="inset:0">
+    <div class="satir" style="top:740px;color:#f5f5f7;font-weight:200;font-size:120px;letter-spacing:-.045em"><span class="k" data-t="16.10">Gerisini</span></div>
+    <div class="satir" style="top:880px;color:#f5f5f7;font-weight:600;font-size:104px;letter-spacing:-.04em"><span class="k" data-t="16.55">birlikte</span> <span class="k" data-t="16.95">deneyelim.</span></div>
+    <svg class="abs" style="left:0;top:0;overflow:visible" width="1080" height="1920">
+      <defs>
+        <linearGradient id="kg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#c99a00" stop-opacity=".75"/><stop offset=".25" stop-color="#F2C200"/>
+          <stop offset=".75" stop-color="#FFE9A3"/><stop offset="1" stop-color="#fff8e1"/></linearGradient>
+        <filter id="kb" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="10"/></filter>
+      </defs>
+      <polygon id="kpar" fill="url(#kg)" opacity=".55" filter="url(#kb)"/>
+      <polygon id="kpol" fill="url(#kg)"/>
+      <circle id="kbas" r="9" fill="#fffbe8" filter="url(#kb)"/>
+    </svg>
+  </div>
+</div>
+
+<div id="s6" class="sc">
+  <div class="satir" style="top:700px;color:#f5f5f7;font-weight:200;font-size:116px;line-height:1.04;letter-spacing:-.045em;white-space:normal">
+    <span class="k" data-t="20.10">Ailenizin</span><br><span class="k" data-t="20.70" style="font-weight:600">gözlükçüsü.</span></div>
+  <div id="s6alt" class="abs" style="left:96px;top:980px;opacity:0">
+    <div style="color:#a1a1a6;font-size:32px;font-weight:300">Ataköy Atrium AVM</div>
+    <div class="etk" style="color:#f5f5f7;margin-top:40px">Fahri Kuz</div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const expo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const r = (t, a, d, e = expo) => e(cl((t - a) / d));
+const lerp = (a, b, k) => a + (b - a) * k;
+
+const SAHNE = { s1: [0, 3.6], sp: [3.6, 15.6], s5: [15.6, 19.6], s6: [19.6, 99] };
+const BG = [[0, '#000'], [3.6, '#fff'], [15.6, '#000']];
+
+// süperelips: n=2 elips, n büyüdükçe köşeli
+function se(cx, cy, a, b, n, N = 120) {
+  let d = '';
+  for (let i = 0; i <= N; i++) {
+    const th = i / N * 2 * Math.PI, c = Math.cos(th), s = Math.sin(th);
+    const x = cx + a * Math.sign(c) * Math.pow(Math.abs(c), 2 / n), y = cy + b * Math.sign(s) * Math.pow(Math.abs(s), 2 / n);
+    d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+  }
+  return d + 'Z';
+}
+// yüz: [a, b, n]  çerçeve camı: [a, b, n]
+const YUZ = [[262, 262, 2], [250, 282, 4.6], [224, 300, 2]];
+const CAM = [[100, 62, 5.5], [84, 82, 2], [92, 70, 3.2]];
+const AD = ['Yuvarlak', 'Köşeli', 'Oval'];
+const T = [3.6, 7.6, 11.6];
+
+function durum(t) { // sahneler arası yumuşak geçiş
+  let i = 0; for (let j = 0; j < 3; j++) if (t >= T[j]) i = j;
+  const k = i === 0 ? 1 : r(t, T[i], 0.9, io), p = Math.max(0, i - 1);
+  const mix = (A, B) => A.map((v, z) => lerp(v, B[z], k));
+  let cam = mix(CAM[p], CAM[i]);
+  if (i === 2) { // ovalde çerçeve birkaç form dener
+    const f = cl((t - 12.9) / 2.4), seq = [[92, 70, 3.2], [100, 60, 5.5], [84, 82, 2], [96, 72, 3.4]];
+    const q = Math.min(2.999, f * 3), j = Math.floor(q), u = io(q - j);
+    if (t > 12.9) cam = seq[j].map((v, z) => lerp(v, seq[j + 1][z], u));
+  }
+  return { i, yuz: mix(YUZ[p], YUZ[i]), cam };
+}
+
+function kelimeler(t) {
+  document.querySelectorAll('.k').forEach(el => {
+    const a = parseFloat(el.dataset.t), k = r(t, a, 0.55);
+    el.style.opacity = r(t, a, 0.3, x => x);
+    el.style.transform = `translateY(${(1 - k) * 46}px)`;
+    el.style.filter = `blur(${(1 - k) * 8}px)`;
+  });
+}
+function degistir(el, a, b, t) {
+  const gir = r(t, a, 0.45), cik = r(t, b - 0.18, 0.18, x => x);
+  el.style.opacity = Math.min(r(t, a, 0.25, x => x), 1 - cik);
+  el.style.transform = `translateY(${(1 - gir) * 50 - cik * 30}px)`;
+  el.style.filter = `blur(${(1 - gir) * 8 + cik * 6}px)`;
+}
+function kurdele(t) {
+  const A0 = 17.2, DA = 1.05, DB = 0.8, Y = 1050, N = 110, X0 = 96, X1 = 940;
+  if (t < A0) { $('kpol').setAttribute('points', ''); $('kpar').setAttribute('points', ''); $('kbas').style.opacity = 0; return; }
+  const a = io(cl((t - A0) / DA)), b = io(cl((t - A0 - DA) / DB));
+  const xs = X0, xe = lerp(X0 + 2, X1, a);
+  const amp = 46 * (1 - b), gen = lerp(13, 1.6, b), faz = (t - A0) * 6;
+  const dalga = (u, uz) => Math.sin(u * uz / 260 * 2 * Math.PI - faz);
+  const ust = [], alt = [], uz = xe - xs;
+  let hy = Y;
+  for (let i = 0; i <= N; i++) {
+    const u = i / N, x = lerp(xs, xe, u);
+    const uc = Math.min(1, u * 6, (1 - u) * 6), zarf = lerp(uc, 1, b);
+    const y = Y + amp * dalga(u, uz) * Math.min(1, (1 - u) * 3 + 0.25);
+    const w = (gen * (0.3 + 0.7 * Math.abs(Math.cos(u * uz / 330 * 2 * Math.PI - faz * 0.7))) * lerp(1, 0.35, b) + lerp(0.6, 1.0, b)) * zarf;
+    ust.push(`${x.toFixed(1)},${(y - w).toFixed(1)}`); alt.unshift(`${x.toFixed(1)},${(y + w).toFixed(1)}`);
+    if (i === N) hy = y;
+  }
+  const pts = ust.concat(alt).join(' ');
+  $('kpol').setAttribute('points', pts); $('kpar').setAttribute('points', pts);
+  $('kpar').style.opacity = lerp(0.6, 0.25, b);
+  $('kbas').setAttribute('cx', xe); $('kbas').setAttribute('cy', hy); $('kbas').style.opacity = (1 - b) * Math.min(1, a * 8);
+}
+
+window.render = function (t) {
+  let bg = BG[0][1]; for (const [a, c] of BG) if (t >= a) bg = c; $('bg').style.background = bg;
+  for (const [id, [a, b]] of Object.entries(SAHNE)) $(id).style.opacity = (t >= a && t < b) ? 1 : 0;
+  kelimeler(t);
+  if (t < 3.6) { const c = r(t, 3.38, 0.22, x => x); $('s1').style.opacity = 1 - c; $('s1').style.transform = `scale(${1 - c * 0.04})`; }
+
+  if (t >= 3.6 && t < 15.6) {
+    const { i, yuz, cam } = durum(t);
+    const CX = 540, CY = 1180, EY = CY - 40, DX = 128;
+    $('yuz').setAttribute('d', se(CX, CY, ...yuz));
+    $('camL').setAttribute('d', se(CX - DX, EY, ...cam));
+    $('camR').setAttribute('d', se(CX + DX, EY, ...cam));
+    const ic = DX - cam[0], dis = DX + cam[0];
+    $('kopru').setAttribute('d', `M${CX - ic} ${EY - cam[1] * 0.35} Q${CX} ${EY - cam[1] * 0.6} ${CX + ic} ${EY - cam[1] * 0.35}`);
+    const yx = yuz[0] * Math.pow(1 - Math.pow(Math.abs((EY - cam[1] * 0.4 - CY) / yuz[1]), yuz[2]), 1 / yuz[2]);
+    $('sapL').setAttribute('d', `M${CX - dis} ${EY - cam[1] * 0.4} L${CX - yx} ${EY - cam[1] * 0.4}`);
+    $('sapR').setAttribute('d', `M${CX + dis} ${EY - cam[1] * 0.4} L${CX + yx} ${EY - cam[1] * 0.4}`);
+    // ilk giriş: yüz çizilir, çerçeve yukarıdan iner
+    const g = r(t, 3.6, 0.9), f = r(t, 4.3, 0.8);
+    $('yuz').style.opacity = g;
+    for (const id of ['camL', 'camR', 'kopru', 'sapL', 'sapR']) {
+      $(id).style.opacity = f; $(id).style.transform = `translateY(${(1 - f) * -60}px)`;
+    }
+    $('ciz').style.transform = `translateY(${(1 - g) * 40}px)`;
+    degistir($('b1'), 3.95, 7.7, t); degistir($('b2'), 7.95, 11.7, t); degistir($('b3'), 11.95, 15.8, t);
+    $('etk').style.opacity = r(t, 3.7, 0.4, x => x);
+    $('ad').textContent = AD[i];
+    $('ad').style.opacity = r(t, T[i] + 0.3, 0.4, x => x) * (1 - r(t, (T[i + 1] || 15.6) - 0.3, 0.25, x => x));
+    $('sp').style.opacity = 1 - r(t, 15.42, 0.18, x => x);
+  }
+  if (t >= 15.6 && t < 19.6) {
+    $('s5g').style.transformOrigin = '96px 900px';
+    $('s5g').style.transform = `scale(${lerp(1, 1.035, cl((t - 15.6) / 4))})`;
+    kurdele(t);
+    $('s5').style.opacity = 1 - r(t, 19.4, 0.2, x => x);
+  }
+  if (t >= 19.6) {
+    $('s6alt').style.opacity = r(t, 21.6, 0.6, x => x);
+    $('s6alt').style.transform = `translateY(${(1 - r(t, 21.6, 0.8)) * 30}px)`;
+  }
+};
+window.render(0);
+</script>
+</body></html>

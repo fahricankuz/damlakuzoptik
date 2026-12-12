@@ -119,6 +119,76 @@
     "tip": "b_kapak",
     "no": "03",
     "baslik": "Ekran başında\n**göz konforu**"
+   },
+   {
+    "tip": "b_ic",
+    "n": "1",
+    "baslik": "20-20-20\n**kuralı**",
+    "alt": "Her 20 dakikada bir, 20 saniye boyunca yaklaşık 6 metre uzağa bakın. Göz kasları dinlenir."
+   },
+   {
+    "tip": "b_ic",
+    "n": "2",
+    "baslik": "Ekranı\n**bir kol boyu** uzağa",
+    "alt": "Ekranın üst kenarı göz hizasında ya da biraz altında olsun."
+   },
+   {
+    "tip": "b_ic",
+    "n": "3",
+    "baslik": "Göz kırpmayı\n**unutmayın**",
+    "alt": "Ekrana odaklanınca daha az göz kırparız. Kuruluk ve yanma bundan olabilir."
+   },
+   {
+    "tip": "b_ic",
+    "n": "4",
+    "baslik": "Yansımasız cam\n**fark yaratır**",
+    "alt": "Antirefle kaplama ekran ve lamba parlamalarını azaltır. Görüntü daha net, göz daha rahat."
+   },
+   {
+    "tip": "b_son",
+    "baslik": "Ekran gözlüğünüzü\n**birlikte seçelim.**",
+    "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
+    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
+   }
+  ]
+ },
+ {
+  "kod": "B4",
+  "kareler": [
+   {
+    "tip": "b_kapak",
+    "no": "04",
+    "baslik": "Gözlük nasıl\n**temizlenir?**"
+   },
+   {
+    "tip": "b_ic",
+    "n": "1",
+    "baslik": "Önce\n**ılık su**",
+    "alt": "Camdaki tozu suyla akıtın. Kuru silmek tozu cama sürter ve çizer."
+   },
+   {
+    "tip": "b_ic",
+    "n": "2",
+    "baslik": "Bir damla\n**sıvı sabun**",
+    "alt": "Parmak uçlarınızla camın iki yüzünü nazikçe yıkayın, bol suyla durulayın."
+   },
+   {
+    "tip": "b_ic",
+    "n": "3",
+    "baslik": "Yalnızca\n**mikrofiber bez**",
+    "alt": "Peçete, kâğıt havlu ve giysi kenarı camı zamanla çizer."
+   },
+   {
+    "tip": "b_ic",
+    "n": "4",
+    "baslik": "Sıcağa\n**bırakmayın**",
+    "alt": "Kalorifer üstü ya da güneş altındaki araç, cam kaplamasına ve çerçeveye zarar verebilir."
+   },
+   {
+    "tip": "b_son",
+    "baslik": "Gözlüğünüz\n**uzun yıllar** sizinle.",
+    "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM",
+    "dip": ""
    }
   ]
  },
@@ -142,7 +212,7 @@
   "kareler": [
    {
     "tip": "c_kampanya",
-    "no": "02",
+    "no": "03",
     "renk": "gok",
     "klasor": "derigo-2027",
     "foto": "police-uplv68.jpg",
@@ -185,14 +255,30 @@
   "kareler": [
    {
     "tip": "c_kampanya",
-    "no": "04",
+    "no": "02",
     "renk": "adacayi",
     "klasor": "",
     "foto": "",
     "bos": true,
     "marka": "Tiffany & Co.",
     "model": "Tiffany & Co. · Optik",
-    "not": "2026"
+    "not": ""
+   }
+  ]
+ },
+ {
+  "kod": "C5",
+  "kareler": [
+   {
+    "tip": "c_kampanya",
+    "no": "04",
+    "renk": "pembe",
+    "klasor": "",
+    "foto": "",
+    "bos": true,
+    "marka": "Jimmy Choo",
+    "model": "Jimmy Choo · Optik",
+    "not": ""
    }
   ]
  }

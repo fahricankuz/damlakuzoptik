@@ -43,3 +43,8 @@
 - A2 "Yarım asırlık bir bakış" `a2/A2-yarim-asir.mp4` (25,5 sn). Kaynak: `araclar/sosyal/apple/a2-yarim-asir.html` (?kare=<klasör> ile k1/k2/k3 görüntü kareleri). k1 = v0 63–67,4 sn (kırpma 304x228+80+0), k2 = v0 97,5–101,9 sn (276x207+8+30), k3 = v2 86,6 sn 3,45 sn, %78 hız (480x360+80+0). v0/v1 = Drive arşiv derlemeleri (avs4you filigranı aralıklı; seçilen aralıklar temiz).
 - Ses: ElevenLabs Saadet, tek take 77 kredi (`a2/a2-seslendirme.mp3`), müzik A1 ile aynı (`muzik.mp3`, seri ses imzası). Ses iki adımda karıştırılır (önce vo-yer.wav, sonra müzik + sidechain); tek komutta apad sonsuz akış ffmpeg'i kilitliyor.
 - ElevenLabs: 12 Aralık sonu ≈100 kredi kaldı; yenileme 19 Aralık.
+
+## 12 Aralık (2. hafta)
+- 2. hafta (11–17 Ocak) sayfası: `hafta2/plan.html`. A3 `a3/A3-iz.mp4` (çizim, `apple/a3-iz.html`, VO 62 kredi), A4 `a4/A4-yuz-taslak.mp4` (`apple/a4-yuz.html`, süperelips yüz/çerçeve; VO 19 Aralık'ta, cümleler 4.1/8.1/12.1 sn), B3/B4 carousel, C3 Police (ornek C2), C4 Jimmy Choo `c4-jimmychoo.mp4`.
+- Sahne videosu: `araclar/sosyal/sahne-video.sh <cerceve.png> <video> <cikti>` (çerçeve iç alanı 708x1062, 186,132). Tiffany yeniden üretildi: `c2-tiffany.mp4` (Sahne 02).
+- ElevenLabs: 42 kredi kaldı; 19 Aralık 11:00 UTC'ye A4 seslendirme hatırlatması kuruldu.

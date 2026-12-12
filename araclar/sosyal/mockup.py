@@ -169,6 +169,24 @@ EKRAN.update({
         ' <span class="mute">… daha fazla</span>', "189"),
 })
 
+# İkinci hafta (11-17 Ocak 2027)
+EKRAN.update({
+    "h2-0-profil": profil(["C5-kare.png", "B4-01.png", "A4-kapak.png", "C2-01.png", "B3-01.png", "A3-kapak.png",
+                           "C4-kare.png", "B2-01.png", "A2-kapak.png", "C1-01.png", "B1-01.png", "A1-kapak.png"]),
+    "h2-1-a3-reels": reels("A3-kapak.png", cap("Gözlüğünüz iz bırakıyorsa, sorun yüzünüzde değil; ayarda…") +
+        ' <span style="opacity:.75">daha fazla</span>'),
+    "h2-2-b3-carousel": akis("B3-01.png", cap("Ekran başında göz konforu için 4 not.") +
+        ' <span class="mute">… daha fazla</span>', "231", 6, 1),
+    "h2-3-c3-police": akis("C2-01.png", cap("Police UPLV68. Net hatlar, güçlü bir duruş…") +
+        ' <span class="mute">… daha fazla</span>', "158"),
+    "h2-4-a4-reels": reels("A4-kapak.png", cap("Yüzünüze hangi çerçeve yakışır?") +
+        ' <span style="opacity:.75">daha fazla</span>'),
+    "h2-5-b4-carousel": akis("B4-01.png", cap("Gözlük nasıl temizlenir? Kaydedin.") +
+        ' <span class="mute">… daha fazla</span>', "205", 6, 1),
+    "h2-6-c4-jimmychoo": akis("C5-kare.png", cap("Jimmy Choo optik koleksiyonu. İnce metal pilot formu…") +
+        ' <span class="mute">… daha fazla</span>', "176"),
+})
+
 for k, v in EKRAN.items():
     (OUT / f"{k}.html").write_text(v, encoding="utf-8")
 print(len(EKRAN), "ekran")
