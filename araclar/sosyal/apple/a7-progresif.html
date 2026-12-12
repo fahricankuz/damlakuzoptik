@@ -26,7 +26,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 
 <div id="s1" class="sc">
   <div class="satir" style="top:700px;color:#f5f5f7;font-weight:200;font-size:140px;letter-spacing:-.045em"><span class="k" data-t="0.60">Uzak.</span></div>
-  <div class="satir" style="top:860px;color:#f5f5f7;font-weight:300;font-size:140px;letter-spacing:-.045em"><span class="k" data-t="1.35">Ara.</span></div>
+  <div class="satir" style="top:860px;color:#f5f5f7;font-weight:300;font-size:140px;letter-spacing:-.045em"><span class="k" data-t="1.35">Orta.</span></div>
   <div class="satir" style="top:1020px;color:#f5f5f7;font-weight:600;font-size:140px;letter-spacing:-.045em"><span class="k" data-t="2.10">Yakın.</span></div>
 </div>
 
@@ -44,14 +44,14 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
         <ellipse id="lobR" cx="780" cy="1330" rx="150" ry="120" fill="#d9dde2"/>
       </g>
       <rect id="zUzak" x="0" y="0" width="1080" height="1150" fill="#FFE9A3"/>
-      <path id="zAra" d="M470 1148 C 505 1180, 512 1215, 515 1250 L 555 1250 C 558 1215, 565 1180, 600 1148 Z" fill="#FFE9A3"/>
+      <path id="zOrta" d="M470 1148 C 505 1180, 512 1215, 515 1250 L 555 1250 C 558 1215, 565 1180, 600 1148 Z" fill="#FFE9A3"/>
       <ellipse id="zYak" cx="530" cy="1320" rx="118" ry="78" fill="#FFE9A3"/>
     </g>
     <path id="lens" stroke="#1d1d1f" stroke-width="5"/>
     <g id="goz"><circle r="22" stroke="#1d1d1f" stroke-width="4"/><line x1="-38" x2="38" stroke="#1d1d1f" stroke-width="3"/><line y1="-38" y2="38" stroke="#1d1d1f" stroke-width="3"/></g>
   </svg>
   <div id="eU" class="etk abs" style="left:0;width:1080px;text-align:center;top:1040px;color:#8a6d00;font-size:20px">Uzak</div>
-  <div id="eA" class="etk abs" style="left:600px;top:1188px;color:#8a6d00;font-size:20px">Ara</div>
+  <div id="eA" class="etk abs" style="left:600px;top:1188px;color:#8a6d00;font-size:20px">Orta</div>
   <div id="eY" class="etk abs" style="left:0;width:1060px;text-align:center;top:1356px;color:#8a6d00;font-size:20px">Yakın</div>
   <div class="abs" style="left:96px;top:1480px">
     <div class="etk" style="color:#86868b;font-size:20px">Bakış mesafesi</div>
@@ -159,7 +159,7 @@ window.render = function (t) {
     const g = r(t, 3.6, 0.9);
     $('ciz').style.transform = `translateY(${(1 - g) * 40}px)`;
     const zU = r(t, 5.0, 0.6, x => x), zA = r(t, 5.8, 0.6, x => x), zY = r(t, 6.6, 0.6, x => x);
-    $('zUzak').style.opacity = zU * 0.9; $('zAra').style.opacity = zA * 0.9; $('zYak').style.opacity = zY * 0.9;
+    $('zUzak').style.opacity = zU * 0.9; $('zOrta').style.opacity = zA * 0.9; $('zYak').style.opacity = zY * 0.9;
     $('lobL').style.opacity = $('lobR').style.opacity = r(t, 7.2, 0.8, x => x) * 0.9;
     $('eU').style.opacity = zU; $('eA').style.opacity = zA; $('eY').style.opacity = zY;
     let x = YOL[0][1], y = YOL[0][2], m = YOL[0][3];
