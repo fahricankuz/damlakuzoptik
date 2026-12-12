@@ -79,6 +79,36 @@
     "tip": "b_kapak",
     "no": "02",
     "baslik": "Kar\ngözü **yorar mı?**"
+   },
+   {
+    "tip": "b_ic",
+    "n": "1",
+    "baslik": "Kar, ışığı\n**geri yansıtır**",
+    "alt": "Taze kar, güneşin UV ışınlarının yüzde 80'e varan kısmını yansıtabilir. Işık hem yukarıdan hem aşağıdan gelir."
+   },
+   {
+    "tip": "b_ic",
+    "n": "2",
+    "baslik": "Kışın da\n**UV vardır**",
+    "alt": "Hava soğuk ya da bulutlu olsa da UV ışınları gözlere ulaşır. Yükseldikçe etkisi artar."
+   },
+   {
+    "tip": "b_ic",
+    "n": "3",
+    "baslik": "Doğru cam:\n**UV400 ve polarize**",
+    "alt": "UV400 zararlı ışınları süzer. Polarize cam kardan gelen parlamayı keser, görüşü dinlendirir."
+   },
+   {
+    "tip": "b_ic",
+    "n": "4",
+    "baslik": "Pistte:\n**yüzü saran form**",
+    "alt": "Yüzü saran çerçeve, yanlardan sızan ışığı da engeller."
+   },
+   {
+    "tip": "b_son",
+    "baslik": "Kışın da\n**güneş gözlüğü.**",
+    "alt": "Gözlerinizin vazgeçilmez dostu · Ataköy Atrium AVM",
+    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
    }
   ]
  },

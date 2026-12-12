@@ -123,7 +123,7 @@ def reels(img, caption):
     <div style="position:absolute;left:14px;right:70px;bottom:104px;color:#fff;font-size:14px;line-height:1.4">
       <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><img class="av" src="{AVATAR}" style="width:32px;height:32px">
         <b>{KULLANICI}</b><span style="border:1px solid #fff;border-radius:8px;padding:2px 10px;font-size:13px">Takip et</span></div>
-      {caption}<div style="margin-top:8px;font-size:13px">♫ Orijinal ses · Fahri Kuz</div></div>
+      {caption}<div style="margin-top:8px;font-size:13px">♫ Kuz · Orijinal ses</div></div>
     <div class="nav" style="background:#000;border-color:#222"></div>"""
     return sayfa(g)
 
@@ -151,6 +151,23 @@ EKRAN = {
         "İnceliğin yeni hali: Chopard 2027. Çiçek detaylı çerçevesiz form, ışığı yakalayan zarif bir imza. Gözlüklerinizin sihirli eli.") +
         ' <span class="mute">… daha fazla</span>', "167"),
 }
+
+# İlk hafta (1-9 Ocak 2027) önizlemeleri
+EKRAN.update({
+    "h1-0-profil": profil(["C4-kare.png", "B2-01.png", "A2-01.png", "C1-01.png", "B1-01.png", "A1-kapak.png"]),
+    "h1-1-a1-reels": reels("A1-kapak.png", cap("Yeni yıla net bakın. Gözlük alırken tek bir kural var…") +
+        ' <span style="opacity:.75">daha fazla</span>'),
+    "h1-2-b1-carousel": akis("B1-01.png", cap("Gözünüz kaç yaşında? Yeni yıla eski bir reçeteyle girmeyin.") +
+        ' <span class="mute">… daha fazla</span>', "214", 6, 1),
+    "h1-3-c1-chopard": akis("C1-01.png", cap("İnceliğin yeni hali: Chopard SCHM93S. Çiçek detaylı çerçevesiz form…") +
+        ' <span class="mute">… daha fazla</span>', "167"),
+    "h1-4-a2-reels": reels("A2-01.png", cap("Yarım asırlık bir bakış. Modalar değişti, özen değişmedi…") +
+        ' <span style="opacity:.75">daha fazla</span>'),
+    "h1-5-b2-carousel": akis("B2-01.png", cap("Kar gözü yorar mı? Kışın da güneş gözlüğü için 4 not.") +
+        ' <span class="mute">… daha fazla</span>', "198", 6, 1),
+    "h1-6-c2-tiffany": akis("C4-kare.png", cap("Tiffany & Co. optik koleksiyonu. Zarif metal detaylar…") +
+        ' <span class="mute">… daha fazla</span>', "189"),
+})
 
 for k, v in EKRAN.items():
     (OUT / f"{k}.html").write_text(v, encoding="utf-8")
