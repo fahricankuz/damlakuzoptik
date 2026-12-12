@@ -71,12 +71,12 @@ tfoot td{font-weight:600;border-bottom:0}
     <div>
       <p class="mute" style="font-size:14px;margin-bottom:8px">Google ve Meta · Ocak 2027 · taslak, 12 Aralık</p>
       <h1>Önce ölçüm, sonra <b>az ama net 8 kampanya</b></h1>
-      <p>Son dört ayda reklama giden her 1 TL'ye 0,60 TL net online ciro geldi. Sorun bütçe değil: Google satışları ölçemiyor, para satış getirmeyen öne çıkarmalara ve fiyat savaşındaki markalara gidiyor. Ocak planı 43.000 TL'yi niyeti olan kişiye (arama, sepet, mağaza çevresi) yönlendirir; ölçüm onarılmadan otomatik teklifli kampanya açılmaz.</p>
+      <p>Son dört ayda reklama giden her 1 TL'ye 0,60 TL net online ciro geldi. Son bir ayda hiç online sipariş gelmedi; ölçüm bunu doğru gösteriyor. Para satış getirmeyen öne çıkarmalara ve fiyat savaşındaki markalara gidiyor. Ocak planı 43.000 TL'yi niyeti olan kişiye (arama, sepet, mağaza çevresi) yönlendirir; ölçüm onarılmadan otomatik teklifli kampanya açılmaz.</p>
       <div class="kural"><b>Hiçbir kampanya kurulmadı, hiçbir ayar değiştirilmedi.</b> 1 Ocak'tan sonra “Ajansla ilişkiniz tamamen bitti mi? Başlayabilir miyim?” diye soracağım. Onayınızdan sonra her kampanya duraklatılmış kurulur, yayına alma ayrıca onaylanır. Kuz İstanbul reklamları bu planda yok; Şubat'ta ayrıca planlanacak.</div>
     </div>
     <div class="sayi">
       <div class="kot"><b>19.959 TL</b><span>Meta, son 30 gün harcama (12 Kas – 11 Ara)</span></div>
-      <div class="kot"><b>0</b><span>Meta'nın aynı dönemde saydığı satış (30 sepete ekleme)</span></div>
+      <div class="kot"><b>0</b><span>online sipariş, ikas (14 Kas – 12 Ara); Meta ve Google da 0 sayıyor</span></div>
       <div class="kot"><b>0,60</b><span>net ciro / toplam reklam, Ağu–Kas 2026 (Meta + Google)</span></div>
       <div><b>3,33</b><span>başa baş ROAS (%30 brüt marj)</span></div>
       <div><b>≈2.000 TL</b><span>satış başına en fazla maliyet (ortalama sipariş ≈7.800 TL, iadeler düşülmüş)</span></div>
@@ -94,8 +94,8 @@ tfoot td{font-weight:600;border-bottom:0}
   <h2>Ön koşullar: kampanyalardan önce</h2>
   <div class="iki" style="margin-top:12px">
     <div class="kutu"><h3>Teknik (benim tarafım, onayınızla)</h3><ol>
-      <li><b>Google satın alma dönüşümünü onarmak.</b> Şu an birincil dönüşüm hatalı; Performance Max körlemesine teklif veriyor. GA4 <code>purchase</code> içe aktarımı ve gelişmiş dönüşümler. Onarım bitmeden G1 açılmaz.</li>
-      <li><b>Meta: Purchase olayının doğrulanması.</b> Dönüşüm API'si çalışıyor (sunucu olayları geliyor). Ama piksel 14 Kasım – 12 Aralık arasında hiç Purchase olayı almamış (203 sepete ekleme, 29 ödeme başlatma). Aynı dönemin ikas sipariş sayısıyla karşılaştırılır; sipariş varsa olay düzeltilir, yoksa sorun ölçüm değil satıştır.</li>
+      <li><b>Google satın alma dönüşümünü doğrulamak.</b> 20 Kasım'da durum sütunu “Hatalı yapılandırılmış” görünüyordu. Durum hâlâ öyleyse etiket düzeltilir; ilk siparişte Google'ın saydığı kontrol edilir. Ayrıca sonradan ana dönüşüm yapılan telefon, konum, WhatsApp ve randevu tıklamaları yeniden ikincil yapılır. Bunlar bitmeden G1 açılmaz.</li>
+      <li><b>Meta ölçümü sağlam.</b> Dönüşüm API'si çalışıyor. Pikselin 14 Kasım – 12 Aralık arasındaki 0 Purchase olayı, ikas'taki 0 siparişle uyuşuyor. 203 sepete ekleme ve 29 ödeme başlatma var, ama hiçbiri siparişe dönmemiş. Bu, reklamdan çok site ve fiyat tarafını gösteriyor.</li>
       <li><b>Merchant Center ek feed'i</b> (renk, cinsiyet, başlık düzeltmeleri) yüklenir.</li>
       <li>Her kampanyaya UTM; haftalık rapor ikas siparişleriyle karşılaştırılır.</li></ol></div>
     <div class="kutu"><h3>Şirket tarafı</h3><ol>
