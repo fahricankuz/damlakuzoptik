@@ -83,3 +83,10 @@ Son dört ayda reklama harcanan her 1 TL'ye karşılık 0,60 TL net online ciro 
 6. ikas desteğine sormak: Google Ads entegrasyonunun ödeme ve teşekkür sayfasında etiketi tetikleyip tetiklemediği.
 
 Not: Birincil dönüşümün değişmesi Performance Max'te öğrenme sürecini yeniden başlatır. Bu yüzden Black Friday dönemi bitince yapılması önerilir. Şu an kampanyalar zaten neredeyse hiç satış sinyali almıyor, bu yüzden değişiklik büyük olasılıkla olumlu etki eder.
+
+## 7. Yeniden kontrol (12 Aralık, yalnızca okuma)
+
+- Google Ads denetimi yine C (73/100). Birincil dönüşüm sayısı 1'den **5'e** çıkmış: purchase, randevu_al_button_click, location_button_click, phone_click, whatsapp_clicl. Hiçbiri son 7 günde dönüşüm kaydetmemiş (telefon ve konum tıklamaları dahil).
+- Tıklama tipi dönüşümlerin birincil yapılması, otomatik teklifin satış yerine tıklamaya göre çalışması demektir. Kimin ne zaman değiştirdiği ajansa sorulmalı.
+- Meta: Dönüşüm API'si çalışıyor (sunucu olayları tarayıcı olaylarının yaklaşık iki katı). Piksel 14 Kas – 12 Ara arasında 0 Purchase, 203 AddToCart, 29 InitiateCheckout aldı. Aynı dönemin ikas sipariş sayısıyla karşılaştırılmalı.
+- Düzeltme: 19 Kasım raporundaki "Meta siparişlerin %31'ini görüyor" ifadesi bir ölçüm hatası değil, **atıf** oranıdır (Meta'nın reklamlarına bağladığı sipariş payı). Geri kalan siparişler organik, Google veya doğrudan gelmiş olabilir.

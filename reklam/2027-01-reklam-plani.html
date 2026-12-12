@@ -71,7 +71,7 @@ tfoot td{font-weight:600;border-bottom:0}
     <div>
       <p class="mute" style="font-size:14px;margin-bottom:8px">Google ve Meta · Ocak 2027 · taslak, 12 Aralık</p>
       <h1>Önce ölçüm, sonra <b>az ama net 8 kampanya</b></h1>
-      <p>Son dört ayda reklama giden her 1 TL'ye 0,60 TL net online ciro geldi. Sorun bütçe değil: satışlar doğru ölçülmüyor, para satış getirmeyen öne çıkarmalara ve fiyat savaşındaki markalara gidiyor. Ocak planı 43.000 TL'yi niyeti olan kişiye (arama, sepet, mağaza çevresi) yönlendirir; ölçüm onarılmadan otomatik teklifli kampanya açılmaz.</p>
+      <p>Son dört ayda reklama giden her 1 TL'ye 0,60 TL net online ciro geldi. Sorun bütçe değil: Google satışları ölçemiyor, para satış getirmeyen öne çıkarmalara ve fiyat savaşındaki markalara gidiyor. Ocak planı 43.000 TL'yi niyeti olan kişiye (arama, sepet, mağaza çevresi) yönlendirir; ölçüm onarılmadan otomatik teklifli kampanya açılmaz.</p>
       <div class="kural"><b>Hiçbir kampanya kurulmadı, hiçbir ayar değiştirilmedi.</b> 1 Ocak'tan sonra “Ajansla ilişkiniz tamamen bitti mi? Başlayabilir miyim?” diye soracağım. Onayınızdan sonra her kampanya duraklatılmış kurulur, yayına alma ayrıca onaylanır. Kuz İstanbul reklamları bu planda yok; Şubat'ta ayrıca planlanacak.</div>
     </div>
     <div class="sayi">
@@ -95,7 +95,7 @@ tfoot td{font-weight:600;border-bottom:0}
   <div class="iki" style="margin-top:12px">
     <div class="kutu"><h3>Teknik (benim tarafım, onayınızla)</h3><ol>
       <li><b>Google satın alma dönüşümünü onarmak.</b> Şu an birincil dönüşüm hatalı; Performance Max körlemesine teklif veriyor. GA4 <code>purchase</code> içe aktarımı ve gelişmiş dönüşümler. Onarım bitmeden G1 açılmaz.</li>
-      <li><b>Meta Dönüşüm API'si (ikas entegrasyonu).</b> Meta siparişlerin yalnızca ~%31'ini görüyor. Sunucu tarafı olaylar açık mı kontrol, değilse açılması.</li>
+      <li><b>Meta: Purchase olayının doğrulanması.</b> Dönüşüm API'si çalışıyor (sunucu olayları geliyor). Ama piksel 14 Kasım – 12 Aralık arasında hiç Purchase olayı almamış (203 sepete ekleme, 29 ödeme başlatma). Aynı dönemin ikas sipariş sayısıyla karşılaştırılır; sipariş varsa olay düzeltilir, yoksa sorun ölçüm değil satıştır.</li>
       <li><b>Merchant Center ek feed'i</b> (renk, cinsiyet, başlık düzeltmeleri) yüklenir.</li>
       <li>Her kampanyaya UTM; haftalık rapor ikas siparişleriyle karşılaştırılır.</li></ol></div>
     <div class="kutu"><h3>Şirket tarafı</h3><ol>
