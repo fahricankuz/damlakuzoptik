@@ -123,7 +123,7 @@ Bunları Google Drive'da bir klasöre koyup klasör bağlantısını iletin.
 - [x] ikas telefon numarası düzeltildi
 - [x] Eski Meta reklam hesabının bakiyesi ödendi (API: bakiye 0, hesap kapanış durumunda)
 - [ ] Schema kodunun ikas'a eklenmesi: hazır kod `seo/schema/YAPISTIR-head-kodu.html`
-- [ ] Pixel'in `claude-ajans`'a atanması (12 Aralık API kontrolü: atanmamış; piksel çalışıyor, son tetikleme 11 Aralık)
+- [x] Pixel'in `claude-ajans`'a atanması (12 Aralık, kullanıcı yaptı: İkas Pixel ve eski "Damla Kuz Optik Pikseli" tam erişim. API'nin assigned_users listesi henüz göstermiyor, ekran görüntüsüyle teyit edildi.)
 - [ ] Meta işletme doğrulaması (12 Aralık API kontrolü: not_verified)
 - [ ] Distribütörlerden EAN-13 barkod listesi (hatırlatma: 11 Aralık)
 - [ ] Ajans raporuyla ilgili sorular: `raporlar/2026-12-04-ajans-raporu-degerlendirmesi.md` bölüm 6
