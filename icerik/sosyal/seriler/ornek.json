@@ -281,5 +281,116 @@
     "not": ""
    }
   ]
+ },
+ {
+  "kod": "B5",
+  "kareler": [
+   {
+    "tip": "b_kapak",
+    "no": "05",
+    "baslik": "Orijinal gözlüğün\n**4 işareti**"
+   },
+   {
+    "tip": "b_ic",
+    "n": "1",
+    "baslik": "Sapın içinde\n**model kodu**",
+    "alt": "Model, renk kodu ve ölçüler (cam genişliği, köprü, sap boyu) net ve düzgün basılıdır."
+   },
+   {
+    "tip": "b_ic",
+    "n": "2",
+    "baslik": "Camda\n**ince marka işareti**",
+    "alt": "Pek çok marka, camın köşesine gözle zor seçilen bir logo işler."
+   },
+   {
+    "tip": "b_ic",
+    "n": "3",
+    "baslik": "Kılıf ve bez\n**markaya özel**",
+    "alt": "Orijinal ürün, markanın kılıfı, temizlik bezi ve kitapçığıyla gelir."
+   },
+   {
+    "tip": "b_ic",
+    "n": "4",
+    "baslik": "Faturalı\n**satış**",
+    "alt": "Garantinin güvencesi, gözlüğü aldığınız yerden aldığınız faturadır."
+   },
+   {
+    "tip": "b_son",
+    "baslik": "Orijinali,\n**ustasından.**",
+    "alt": "Gözlüklerinizin sihirli eli · Ataköy Atrium AVM",
+    "dip": ""
+   }
+  ]
+ },
+ {
+  "kod": "B6",
+  "kareler": [
+   {
+    "tip": "b_kapak",
+    "no": "06",
+    "baslik": "Reçeteniz\nnasıl **okunur?**"
+   },
+   {
+    "tip": "b_ic",
+    "n": "1",
+    "baslik": "SPH\n**küre**",
+    "alt": "Eksi (−) değer miyopi, artı (+) değer hipermetropi demektir. Sayı büyüdükçe numara artar."
+   },
+   {
+    "tip": "b_ic",
+    "n": "2",
+    "baslik": "CYL\n**silindir**",
+    "alt": "Astigmatın derecesini gösterir. Bu alan boşsa astigmat yok demektir."
+   },
+   {
+    "tip": "b_ic",
+    "n": "3",
+    "baslik": "AKS\n**eksen**",
+    "alt": "Astigmatın yönüdür; 0 ile 180 derece arasında yazılır."
+   },
+   {
+    "tip": "b_ic",
+    "n": "4",
+    "baslik": "ADD\n**yakın ilavesi**",
+    "alt": "Yakını görmek için eklenen güçtür; çoğunlukla 40 yaşından sonra yazılır."
+   },
+   {
+    "tip": "b_son",
+    "baslik": "Reçetenizi getirin,\n**birlikte okuyalım.**",
+    "alt": "Ailenizin gözlükçüsü · Ataköy Atrium AVM",
+    "dip": "Göz sağlığınızla ilgili şikâyetlerde lütfen göz hekiminize başvurun."
+   }
+  ]
+ },
+ {
+  "kod": "C6",
+  "kareler": [
+   {
+    "tip": "c_kampanya",
+    "no": "05",
+    "renk": "mercan",
+    "klasor": "derigo-2027",
+    "foto": "furla-vfub64.jpg",
+    "marka": "Furla",
+    "model": "VFUB64",
+    "not": "2027"
+   }
+  ]
+ },
+ {
+  "kod": "C7",
+  "kareler": [
+   {
+    "tip": "c_kampanya",
+    "no": "06",
+    "renk": "kum",
+    "klasor": "",
+    "foto": "",
+    "bos": true,
+    "marka": "Dolce & Gabbana",
+    "model": "Dolce & Gabbana",
+    "not": ""
+   }
+  ]
  }
 ]

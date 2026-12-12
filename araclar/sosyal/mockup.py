@@ -187,6 +187,18 @@ EKRAN.update({
         ' <span class="mute">… daha fazla</span>', "176"),
 })
 
+# Üçüncü hafta (18-24 Ocak 2027)
+EKRAN.update({
+    "h3-0-profil": profil(["C7-kare.png", "B6-01.png", "A6-kapak.png", "C6-01.png", "B5-01.png", "A5-kapak.png",
+                           "C5-kare.png", "B4-01.png", "A4-kapak.png", "C2-01.png", "B3-01.png", "A3-kapak.png"]),
+    "h3-1-a5-reels": reels("A5-kapak.png", cap("Aynı numara, farklı kalınlık…") + ' <span style="opacity:.75">daha fazla</span>'),
+    "h3-2-b5-carousel": akis("B5-01.png", cap("Orijinal gözlüğün 4 işareti.") + ' <span class="mute">… daha fazla</span>', "247", 6, 1),
+    "h3-3-c5-furla": akis("C6-01.png", cap("Furla VFUB64. Geometrik asetat, yumuşak bir duruş…") + ' <span class="mute">… daha fazla</span>', "171"),
+    "h3-4-a6-teaser": reels("A6-kapak.png", cap("Yarım asır. Aynı usta. Aynı özen. Yeni bir sayfa…") + ' <span style="opacity:.75">daha fazla</span>'),
+    "h3-5-b6-carousel": akis("B6-01.png", cap("Reçeteniz nasıl okunur? SPH, CYL, AKS, ADD.") + ' <span class="mute">… daha fazla</span>', "263", 6, 1),
+    "h3-6-c6-dolcegabbana": akis("C7-kare.png", cap("Dolce & Gabbana. Roma'dan, cesur hatlarla…") + ' <span class="mute">… daha fazla</span>', "194"),
+})
+
 for k, v in EKRAN.items():
     (OUT / f"{k}.html").write_text(v, encoding="utf-8")
 print(len(EKRAN), "ekran")

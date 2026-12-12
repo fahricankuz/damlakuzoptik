@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- A6 Kuz İstanbul öncesi teaser: yalnızca tipografi ve müzik, yeni isim gösterilmez. window.render(t), 18 sn. -->
+<style>
+@font-face{font-family:M;font-weight:200;src:url('../../fontlar/montserrat-latin-200-normal.woff2')}
+@font-face{font-family:M;font-weight:200;src:url('../../fontlar/montserrat-latin-ext-200-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:300;src:url('../../fontlar/montserrat-latin-300-normal.woff2')}
+@font-face{font-family:M;font-weight:300;src:url('../../fontlar/montserrat-latin-ext-300-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:500;src:url('../../fontlar/montserrat-latin-500-normal.woff2')}
+@font-face{font-family:M;font-weight:500;src:url('../../fontlar/montserrat-latin-ext-500-normal.woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:600;src:url('../../fontlar/montserrat-latin-600-normal.woff2')}
+@font-face{font-family:M;font-weight:600;src:url('../../fontlar/montserrat-latin-ext-600-normal.woff2');unicode-range:U+0100-02AF}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:M,sans-serif;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.cu{position:absolute;left:96px;right:96px;top:860px;color:#f5f5f7;font-size:136px;letter-spacing:-.045em;white-space:nowrap;opacity:0}
+.etk{font-weight:500;font-size:22px;letter-spacing:.28em;text-transform:uppercase}
+</style></head>
+<body>
+<div id="bg" class="abs" style="inset:0;background:#000"></div>
+<div id="c1" class="cu" style="font-weight:200">Yarım asır.</div>
+<div id="c2" class="cu" style="font-weight:300">Aynı usta.</div>
+<div id="c3" class="cu" style="font-weight:300">Aynı özen.</div>
+<div id="c4" class="cu" style="font-weight:600">Yeni bir sayfa.</div>
+<div id="cizgi" class="abs" style="left:96px;top:1040px;height:3px;width:0;background:#F2C200"></div>
+<div id="beyaz" class="abs" style="left:0;right:0;bottom:0;height:0;background:#fff"></div>
+<div id="son" class="abs" style="inset:0;opacity:0">
+  <div class="abs" style="left:96px;top:800px;color:#1d1d1f;font-weight:600;font-size:200px;letter-spacing:-.05em" id="yak">Yakında.</div>
+  <div id="alt" class="abs" style="left:100px;top:1080px;opacity:0">
+    <div class="etk" style="color:#1d1d1f">Fahri Kuz</div>
+    <div style="color:#86868b;font-size:32px;font-weight:300;margin-top:24px">Ataköy Atrium AVM</div>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const expo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const r = (t, a, d, e = expo) => e(cl((t - a) / d));
+const lerp = (a, b, k) => a + (b - a) * k;
+// [id, giriş, çıkış]
+const C = [['c1', 0.6, 3.4], ['c2', 3.6, 6.0], ['c3', 6.2, 8.6], ['c4', 8.8, 12.2]];
+window.render = function (t) {
+  for (const [id, a, b] of C) {
+    const el = $(id), gir = r(t, a, 0.9), cik = r(t, b - 0.35, 0.35, x => x);
+    el.style.opacity = Math.min(r(t, a, 0.5, x => x), 1 - cik);
+    el.style.transform = `translateY(${(1 - gir) * 40 - cik * 20}px) scale(${lerp(1.04, 1, gir)})`;
+    el.style.transformOrigin = '0 50%';
+    el.style.filter = `blur(${(1 - gir) * 10 + cik * 8}px)`;
+  }
+  // altın çizgi "yeni bir sayfa"nın altında uzar, sonra sayfa çevrilir gibi beyaz yukarı açılır
+  const w = r(t, 9.6, 1.2, io);
+  $('cizgi').style.width = `${w * 888}px`;
+  $('cizgi').style.opacity = 1 - r(t, 11.9, 0.3, x => x);
+  const s = r(t, 12.0, 1.0, io);
+  $('beyaz').style.height = `${s * 1920}px`;
+  $('son').style.opacity = t >= 12.6 ? 1 : 0;
+  const y = r(t, 12.9, 1.0);
+  $('yak').style.opacity = r(t, 12.9, 0.5, x => x);
+  $('yak').style.transform = `translateY(${(1 - y) * 50}px)`;
+  $('yak').style.filter = `blur(${(1 - y) * 12}px)`;
+  $('alt').style.opacity = r(t, 14.2, 0.7, x => x);
+};
+window.render(0);
+</script>
+</body></html>

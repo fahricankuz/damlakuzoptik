@@ -48,3 +48,10 @@
 - 2. hafta (11–17 Ocak) sayfası: `hafta2/plan.html`. A3 `a3/A3-iz.mp4` (çizim, `apple/a3-iz.html`, VO 62 kredi), A4 `a4/A4-yuz-taslak.mp4` (`apple/a4-yuz.html`, süperelips yüz/çerçeve; VO 19 Aralık'ta, cümleler 4.1/8.1/12.1 sn), B3/B4 carousel, C3 Police (ornek C2), C4 Jimmy Choo `c4-jimmychoo.mp4`.
 - Sahne videosu: `araclar/sosyal/sahne-video.sh <cerceve.png> <video> <cikti>` (çerçeve iç alanı 708x1062, 186,132). Tiffany yeniden üretildi: `c2-tiffany.mp4` (Sahne 02).
 - ElevenLabs: 42 kredi kaldı; 19 Aralık 11:00 UTC'ye A4 seslendirme hatırlatması kuruldu.
+
+## 12 Aralık (3. hafta)
+- 3. hafta (18–24 Ocak) sayfası: `hafta3/plan.html`. 20 Ocak Çarşamba hikâye günü.
+- A5 `a5/A5-cam-taslak.mp4` (22 sn, yalnızca müzik; `apple/a5-cam.html`, eksi cam kesiti 1.50→1.74). VO 19 Aralık: "Aynı numara, farklı kalınlık. Cam inceldikçe, gözlük hafifler. Yüksek numarada, fark ilk bakışta görünür. Doğru camı, birlikte seçelim." cümle başları 0.6/4.2/8.0/12.8 sn; ses gelince .k data-t değerleri gerçek zamanlara göre düzeltilecek.
+- A6 `a6/A6-teaser.mp4` (18 sn, sessiz tipografi + müzik, `apple/a6-teaser.html`). Yeni isim gösterilmez; Kuz İstanbul tarihi kesinleşmeden yayınlanmaz.
+- B5/B6 carousel, C5 Furla (ornek C6, mercan), C6 Dolce & Gabbana `c6-dolcegabbana.mp4` (kum).
+- 19 Aralık: A4 (≈44) + A5 (≈55) seslendirme ≈100 kredi; yenileme sonrası yeterli.
