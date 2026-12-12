@@ -1,5 +1,7 @@
 # Reklam Taslakları: Ocak 2027
 
+> **12 Aralık güncellemesi:** Bu dosyanın yerini `reklam/2027-01-reklam-plani.html` aldı (8 kampanya, 43.000 TL; L1 Kuz İstanbul teaser'ı çıkarıldı, Şubat'ta ayrı plan). Aşağısı eski taslak olarak duruyor.
+
 **Durum:** Taslak. **Hiçbir kampanya kurulmadı.** Kurulum, 1 Ocak sonrası şirketin "ajansla ilişki bitti, başlayabilirsin" onayından sonra yapılır. Her kampanya **duraklatılmış** kurulur ve yayına alma ayrıca onaylanır.
 **Ocak bütçesi:** 43.000 TL (kış planı, `strateji/01-strateji-ve-butce.md`)
 **Başa baş:** Brüt marj %30 → ROAS ≥ 3,33. Hedef ROAS 4+.

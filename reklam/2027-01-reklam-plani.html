@@ -1,0 +1,225 @@
+<title>Ocak reklam planı</title>
+<meta name="claude:search" content="Bir optik mağazasının Ocak ayı Google ve Meta reklam planı. Her kampanya için amaç, hedefleme, teklif stratejisi, kreatif, bütçe ve başarı ölçütü ayrı kartlarda anlatılıyor. Üstte bütçenin huni aşamalarına dağılımını gösteren harita, altta ön koşullar, takvim ve karar kuralları var. Reklam stratejisi, medya planı, kampanya yapısı.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a media plan the owner reads and decides on
+   IDEA an agency media plan sheet: campaigns placed on the funnel, each with its own spec card
+   PICTURE funnel map: four stages as columns, each campaign a block sized by its budget, Google ink / Meta yellow
+   COLOUR white ground, near-black ink, brand yellow #F2C200 for Meta, ink for Google, soft grey panels
+   TYPE Montserrat throughout (brand face), weights for contrast
+   LAYOUT laptop: title + finding left, key figures right, map full width under; phone: stacked, map columns become rows */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141312,#f2f0ec);--mute:light-dark(#6e6b66,#a5a19a);--card:light-dark(#f4f2ee,#1d1c1a);--line:light-dark(#e2ded7,#2e2c29);--sari:#F2C200;--g:light-dark(#141312,#e9e6e0);--gt:light-dark(#fff,#141312);--kirmizi:light-dark(#b42318,#ff8a7a);--yesil:light-dark(#1f7a3a,#7fd49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.08;letter-spacing:-.025em;font-weight:300;margin:0 0 14px}
+h1 b{font-weight:700}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:0 0 10px}
+h3{font-size:18px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px}
+.mute{color:var(--mute)}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:start}
+.kural{border-left:4px solid var(--sari);padding:10px 16px;background:var(--card);border-radius:0 10px 10px 0;font-size:15px;margin-top:16px}
+.sayi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sayi div{background:var(--card);border-radius:12px;padding:14px 16px}
+.sayi b{display:block;font-size:clamp(24px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.sayi span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
+.sayi .kot b{color:var(--kirmizi)}
+.harita{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.asama{display:flex;flex-direction:column;gap:8px}
+.asama h3{font-size:15px;margin:0}
+.asama p{font-size:13px;color:var(--mute);margin:0 0 4px;line-height:1.4}
+.blok{border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;font-size:14px;line-height:1.3;text-decoration:none;color:inherit}
+.blok.G{background:var(--g);color:var(--gt)}
+.blok.M{background:var(--sari);color:#141312}
+.blok b{font-weight:600}
+.blok em{font-style:normal;font-size:13px;opacity:.8;white-space:nowrap}
+.lej{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:12px}
+.lej i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.kart{border-top:1px solid var(--line);padding-block:28px;display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px}
+.kod{font-weight:700;font-size:44px;letter-spacing:-.03em;line-height:1}
+.kod small{display:block;font-size:13px;font-weight:500;letter-spacing:0;margin-top:8px;color:var(--mute)}
+.etiket{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;margin-top:10px}
+.etiket.G{background:var(--g);color:var(--gt)}.etiket.M{background:var(--sari);color:#141312}
+.butce{font-size:26px;font-weight:600;margin-top:14px;white-space:nowrap}
+.butce span{display:block;font-size:13px;font-weight:400;color:var(--mute)}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:12px 0 0}
+dt{font-weight:600;font-size:14px}
+dd{margin:0;font-size:15px}
+.ornek{background:var(--card);border-radius:10px;padding:10px 14px;font-size:14px;margin-top:4px}
+.kosul{color:var(--kirmizi);font-weight:500}
+.iki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.kutu{background:var(--card);border-radius:14px;padding:20px 22px}
+.kutu ul,.kutu ol{margin:0;padding-left:20px}.kutu li{margin-bottom:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.r,th.r{text-align:right;white-space:nowrap}
+tfoot td{font-weight:600;border-bottom:0}
+.yok li{color:var(--mute)}.yok b{color:var(--ink)}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.harita{grid-template-columns:repeat(2,minmax(0,1fr))}.kart{grid-template-columns:minmax(0,1fr);gap:10px}.iki{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}.harita{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<div class="band"><div class="in">
+  <div class="top">
+    <div>
+      <p class="mute" style="font-size:14px;margin-bottom:8px">Google ve Meta · Ocak 2027 · taslak, 12 Aralık</p>
+      <h1>Önce ölçüm, sonra <b>az ama net 8 kampanya</b></h1>
+      <p>Son dört ayda reklama giden her 1 TL'ye 0,60 TL net online ciro geldi. Sorun bütçe değil: satışlar doğru ölçülmüyor, para satış getirmeyen öne çıkarmalara ve fiyat savaşındaki markalara gidiyor. Ocak planı 43.000 TL'yi niyeti olan kişiye (arama, sepet, mağaza çevresi) yönlendirir; ölçüm onarılmadan otomatik teklifli kampanya açılmaz.</p>
+      <div class="kural"><b>Hiçbir kampanya kurulmadı, hiçbir ayar değiştirilmedi.</b> 1 Ocak'tan sonra “Ajansla ilişkiniz tamamen bitti mi? Başlayabilir miyim?” diye soracağım. Onayınızdan sonra her kampanya duraklatılmış kurulur, yayına alma ayrıca onaylanır. Kuz İstanbul reklamları bu planda yok; Şubat'ta ayrıca planlanacak.</div>
+    </div>
+    <div class="sayi">
+      <div class="kot"><b>19.959 TL</b><span>Meta, son 30 gün harcama (12 Kas – 11 Ara)</span></div>
+      <div class="kot"><b>0</b><span>Meta'nın aynı dönemde saydığı satış (30 sepete ekleme)</span></div>
+      <div class="kot"><b>0,60</b><span>net ciro / toplam reklam, Ağu–Kas 2026 (Meta + Google)</span></div>
+      <div><b>3,33</b><span>başa baş ROAS (%30 brüt marj)</span></div>
+      <div><b>≈2.000 TL</b><span>satış başına en fazla maliyet (ortalama sipariş ≈7.800 TL, iadeler düşülmüş)</span></div>
+      <div><b>≥ 2,5</b><span>Ocak hedefi: net ciro / toplam reklam</span></div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:36px">Bütçe hunide nereye gidiyor</h2>
+  <p class="mute" style="font-size:14px">Blok yüksekliği aylık bütçeyle orantılı. Bloğa tıklayınca ayrıntısına gider.</p>
+  <div class="harita" id="harita"></div>
+  <div class="lej"><span><i style="background:var(--g)"></i>Google</span><span><i style="background:var(--sari)"></i>Meta</span><span>Toplam 43.000 TL (2.000 TL yedek dahil)</span></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="in">
+  <h2>Ön koşullar: kampanyalardan önce</h2>
+  <div class="iki" style="margin-top:12px">
+    <div class="kutu"><h3>Teknik (benim tarafım, onayınızla)</h3><ol>
+      <li><b>Google satın alma dönüşümünü onarmak.</b> Şu an birincil dönüşüm hatalı; Performance Max körlemesine teklif veriyor. GA4 <code>purchase</code> içe aktarımı ve gelişmiş dönüşümler. Onarım bitmeden G1 açılmaz.</li>
+      <li><b>Meta Dönüşüm API'si (ikas entegrasyonu).</b> Meta siparişlerin yalnızca ~%31'ini görüyor. Sunucu tarafı olaylar açık mı kontrol, değilse açılması.</li>
+      <li><b>Merchant Center ek feed'i</b> (renk, cinsiyet, başlık düzeltmeleri) yüklenir.</li>
+      <li>Her kampanyaya UTM; haftalık rapor ikas siparişleriyle karşılaştırılır.</li></ol></div>
+    <div class="kutu"><h3>Şirket tarafı</h3><ol>
+      <li>Ajansın açık kampanyalarının kapatılması (karar sizin). Şu an açık: ASC satış, eski Remarketing, 5 öne çıkarılmış gönderi ve 9 Aralık'ta açılan Local Lead.</li>
+      <li>Distribütör görsellerinin (Luxottica, De Rigo) <b>ücretli reklamda</b> kullanım izni; organik izin reklamı kapsamayabilir.</li>
+      <li>Mağazadan 3–4 gerçek fotoğraf (vitrin, tezgâh, ölçüm anı) M4 için.</li>
+      <li>Meta işletme doğrulaması (sizde).</li></ol></div>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="in">
+  <h2>Kampanyalar tek tek</h2>
+  <p class="mute">Her kartta: ne için var, kime gösterilir, neyle teklif verir, hangi içeriği kullanır, ne kadar harcar, ne zaman başarılı sayılır.</p>
+  <div id="kartlar"></div>
+</div></div>
+
+<div class="band" style="background:var(--card)"><div class="in">
+  <h2>Bilerek yapmadıklarımız</h2>
+  <ul class="yok" style="padding-left:20px;margin:12px 0 0">
+    <li><b>Gönderi öne çıkarma (bağlantı tıklaması).</b> 90 günde 3.670 TL, 0 sepete ekleme. Ucuz tıklama, alıcı değil.</li>
+    <li><b>Audience Network.</b> Gösterimlerin çoğu mobil oyunlarda; hesap verisinde satış 0. Tüm Meta kampanyalarında kapalı.</li>
+    <li><b>Demand Gen, Dinamik Arama, ayrı Ray-Ban/Vogue PMax.</b> Ajans döneminde ~30.000 TL, 0 sipariş. Ray-Ban ve Vogue'da fiyat savaşı var; bu markalar G1'de dışarıda.</li>
+    <li><b>Kuz İstanbul tanıtımı.</b> Şubat'ta ayrı plan.</li>
+  </ul>
+</div></div>
+
+<div class="band"><div class="in">
+  <h2>Takvim ve karar kuralları</h2>
+  <div class="iki" style="margin-top:12px">
+    <div><div class="scroll"><table>
+      <thead><tr><th>Ne zaman</th><th>Ne olur</th></tr></thead>
+      <tbody>
+        <tr><td style="white-space:nowrap">Onay günü</td><td>Ölçüm kontrolleri; tüm kampanyalar duraklatılmış kurulur, size özetlenir</td></tr>
+        <tr><td style="white-space:nowrap">1. hafta</td><td>Onayınızla açılır: G2, G3, G4, M1, M2, M3, M4</td></tr>
+        <tr><td style="white-space:nowrap">Ölçüm onarılınca</td><td>G1 Performance Max açılır (ilk 14 gün hedefsiz öğrenme)</td></tr>
+        <tr><td style="white-space:nowrap">2. hafta</td><td>M3'te en iyi 2 Reels seçilir, M1'e eklenir</td></tr>
+        <tr><td style="white-space:nowrap">3. hafta</td><td>İlk bütçe kaydırma önerisi (yedek 2.000 TL dahil)</td></tr>
+        <tr><td style="white-space:nowrap">Şubat</td><td>Kuz İstanbul planı, Sevgililer Günü hediye kataloğu</td></tr>
+      </tbody></table></div></div>
+    <div class="kutu"><h3>Her pazartesi</h3><ul>
+      <li>Rapor: harcama, ikas net ciro, net ciro / toplam reklam, kampanya ROAS, satış başı maliyet.</li>
+      <li>14 günde ROAS &lt; 1,5 olan kampanya için durdurma <b>önerisi</b>; karar sizin.</li>
+      <li>ROAS &gt; 4 olan kampanya için bütçe artırma <b>önerisi</b>.</li>
+      <li>Kreatif yorulması: sıklık 3'ü geçerse yeni içerik (her hafta 6 yeni organik içerik var).</li>
+      <li>Bütçe dışına çıkan hiçbir adım onaysız atılmaz.</li></ul></div>
+  </div>
+  <p class="mute" style="font-size:13px;margin-top:22px">Rakamlar: Meta Marketing API ve Google Ads API (yalnızca okuma), ikas sipariş dökümü (19 Kasım). Ortalama sipariş ≈7.800 TL = 985.150 TL / 126 sipariş (Tem 2025 – Kas 2026). Hedef maliyetler ilk iki haftanın verisiyle güncellenir.</p>
+</div></div>
+
+<script>
+{
+const K=[
+ {k:"G2",a:"ilgi",ch:"G",ad:"Arama: marka ve model",b:4000,
+  amac:"Belirli bir marka ya da modeli arayan, satın almaya en yakın kişiyi yakalamak.",
+  neden:"“Tom Ford güneş gözlüğü” arayan kişi zaten karar aşamasında. En ucuz satış buradan gelir.",
+  tur:"Arama (duyarlı arama reklamı). Teklif: tıklama başı tavanlı manuel/maks. tıklama; satın alma ölçümü onarılınca hedef satış maliyeti.",
+  hedef:"Türkiye. Reklam grupları marka başına: Chopard, Maybach, Tom Ford, Persol, Prada, Porsche Design, Serengeti, Tiffany, Jimmy Choo. İfade ve tam eşleme; “orijinal”, “fiyat”, “modelleri” kalıpları ve model kodları. Negatif: replika, çakma, ucuz, ikinci el, sahibinden, wikipedia.",
+  kreatif:"Başlıklar: “Orijinal {Marka} Gözlükler” · “2 Yıl Distribütör Garantisi” · “Yarım Asırlık Optik Ustalığı” · “Ataköy Atrium'da Deneyin” · “Ücretsiz Kargo”",
+  basari:"Tıklama oranı ≥ %8, ilk ay satış başı maliyet ≤ 2.000 TL."},
+ {k:"G3",a:"magaza",ch:"G",ad:"Yerel arama",b:8000,
+  amac:"Mağaza çevresinde “optik”, “gözlükçü” arayanı mağazaya getirmek: telefon ve yol tarifi.",
+  neden:"Kışın güneş gözlüğü talebi düşer; numaralı gözlük ve cam ise mağazada satılır. Bütçenin en büyük kalemi bu yüzden burada.",
+  tur:"Arama + konum ve arama öğeleri. Teklif: dönüşümleri maksimize et (arama + yol tarifi), Google İşletme Profili bağlantısı onarılınca; o zamana kadar tavanlı tıklama.",
+  hedef:"Ataköy Atrium çevresi 10 km (Bakırköy, Bahçelievler, Zeytinburnu, Küçükçekmece, Florya). Kelimeler: optik, gözlükçü, optisyen, numaralı gözlük, gözlük camı, gözlük tamiri, lens, “yakınımdaki optik”. Saat: 09:00–22:00.",
+  kreatif:"Başlıklar: “Ataköy Atrium'da Optik” · “Ustasından Ölçüm ve Cam” · “Ailenizin Gözlükçüsü” · “Her Gün 09:00–22:00”",
+  basari:"Arama + yol tarifi sayısı; ilk 2 hafta temel alınır, sonra işlem başı maliyet hedefi konur. Kasada “bizi nereden duydunuz?” notu."},
+ {k:"G4",a:"satin",ch:"G",ad:"Marka koruma",b:1500,
+  amac:"Bizi adıyla arayan kişinin rakip reklama gitmesini önlemek.",
+  neden:"Ajans döneminde 3,5 ayda 8.096 TL'ye çıkmıştı; bu iş çok daha ucuza yapılır.",
+  tur:"Arama, yalnızca tam eşleme, tıklama başı tavan (≈5 TL).",
+  hedef:"damla kuz, damla kuz optik, fahri kuz, fahri kuz optik, kuz optik. Türkiye. (Yeni isim kelimeleri Şubat planında.)",
+  kreatif:"Resmi site başlığı, site bağlantıları: güneş gözlükleri, optik, mağaza, iletişim.",
+  basari:"Gösterim payı ≥ %90, aylık harcama ≤ 1.500 TL."},
+ {k:"G1",a:"satin",ch:"G",ad:"Performance Max: üst lüks",b:6000,kosul:"Satın alma ölçümü onarılmadan açılmaz; açılamazsa bütçesi G3 ve M1'e kayar.",
+  amac:"Feed'deki üst lüks ürünleri Google'ın tüm alanlarında (Alışveriş, YouTube, Gmail, Görüntülü) satmak.",
+  neden:"Rekabetin az, sepet tutarının yüksek olduğu markalar kârlı; Ray-Ban/Vogue'daki fiyat savaşından uzak durulur.",
+  tur:"Performance Max (Merchant Center feed). Teklif: ilk 14 gün dönüşüm değerini maksimize et, sonra hedef ROAS %400.",
+  hedef:"Türkiye. Ürün grupları: Chopard, Maybach, Tom Ford, Persol, Porsche Design, Prada; Ray-Ban ve Vogue hariç. Kitle sinyali: site ziyaretçileri (180 gün), izinli müşteri listesi, “chopard gözlük / tom ford gözlük” arayanlar.",
+  kreatif:"Sahne serisinin kampanya kareleri ve videoları (izin teyidiyle), A2 “Yarım asırlık bir bakış”, ürün görselleri; 1:1, 4:5, 1,91:1.",
+  basari:"14 günde ROAS ≥ 2, 30 günde ≥ 3,33."},
+ {k:"M3",a:"kesif",ch:"M",ad:"Reels izlenme: sıcak kitle",b:4000,
+  amac:"Organik serinin en iyi Reels'lerini İstanbul'da ucuza izletip “videoyu yarıya kadar izleyen” sıcak bir kitle biriktirmek.",
+  neden:"Satış kampanyaları soğuk kitleye pahalı. İçeriğimizi izleyen kişi, sonraki reklamda çok daha kolay alıcıya döner; aynı zamanda hangi içeriğin çalıştığını öğreniriz.",
+  tur:"Video izlenme (ThruPlay). Advantage+ yerleşim, Audience Network kapalı.",
+  hedef:"İstanbul, 30–65+ yaş, geniş ilgi. Ayrı reklam olarak 4 Reels yarışır: A1 Tek kural, A2 Yarım asır, A3 İz bırakmamalı, A5 Cam kalınlığı.",
+  kreatif:"Gözlerinizin Vazgeçilmez Dostu serisi (Saadet anlatıcı sesli, altyazılı).",
+  basari:"%50 izleme oranı ve izlenme başı maliyet; 2. hafta en iyi 2 Reels M1'e taşınır, oluşan kitle M2'de kullanılır."},
+ {k:"M4",a:"magaza",ch:"M",ad:"Yerel mağaza",b:6000,
+  amac:"Atrium çevresinde yaşayan ve çalışanlara mağazayı ve ustayı tanıtmak; yol tarifi.",
+  neden:"Numaralı gözlük ve cam mağazada satılır. Meta, 8 km çapında doğru yaş grubuna en ucuz erişimi sağlar.",
+  tur:"Erişim, sıklık tavanı 7 günde 2. Buton: “Yol Tarifi Al” (harita).",
+  hedef:"Atrium çevresi 8 km, 30–65+ yaş. Fahri Kuz'a en çok ilgi gösteren 55+ grup dahil (eski veride en iyi sepete ekleme oranı).",
+  kreatif:"Göz Notları carousel'leri (B3 ekran konforu, B6 reçete), A3 ayar Reels'i, mağaza fotoğrafları (sizden).",
+  ornek:"Ataköy Atrium AVM. Yarım asırlık ustalıkla göz ölçümü, cam ve çerçeve. Her gün 09:00–22:00.",
+  basari:"8 km içinde benzersiz erişim, yol tarifi tıklaması; mağazada “Instagram'da gördüm” sayısı."},
+ {k:"M1",a:"satin",ch:"M",ad:"Advantage+ satış",b:7000,
+  amac:"Siteden online satış: güneş ve optik çerçeve.",
+  neden:"Mevcut ASC doğru yapı ama kreatif çeşitliliği yok ve eski görsellerle dönüyor. Yeni seri içerikleri burada ilk kez satış için kullanılır.",
+  tur:"Advantage+ satış kampanyası, katalog açık. Olay: Purchase (piksel 1032130095734490 + Dönüşüm API'si). Mevcut müşteri bütçe payı en fazla %20. Audience Network kapalı.",
+  hedef:"Türkiye, geniş (Advantage+). Kitle önerisi: M3 izleyenleri ve site ziyaretçileri.",
+  kreatif:"6–8 içerik: Sahne kareleri ve videoları (Chopard, Tiffany, Police, Furla, Jimmy Choo, D&G, Swarovski; izin teyidiyle), M3'ün kazanan 2 Reels'i, dinamik katalog.",
+  ornek:"Orijinal, 2 yıl distribütör garantili, ücretsiz kargo. Yarım asırlık ustalıkla seçildi. Başlık: “Gözlüklerinizin sihirli eli” · Buton: Şimdi Alışveriş Yap",
+  basari:"14 günde ROAS ≥ 2, 30 günde ≥ 3,33; satış başı maliyet ≤ 2.000 TL."},
+ {k:"M2",a:"satin",ch:"M",ad:"Katalog yeniden pazarlama",b:4500,
+  amac:"Ürüne bakıp almayanı, baktığı ürünle geri getirmek.",
+  neden:"Eski remarketing 23 bin TL'ye 1 satış getirdi: geniş kitle, 30 gün, eski görseller. Daha dar ve sıcak bir pencere hedeflenir.",
+  tur:"Satış, dinamik katalog reklamı.",
+  hedef:"Son 14 gün ürün görüntüleyen + son 30 gün sepete ekleyen; son 30 gün satın alanlar hariç. Ayrı reklam seti: M3'te videoyu %50 izleyenler (son 30 gün).",
+  kreatif:"Beyaz zeminli, Montserrat ürün kartı şablonu: model adı, fiyat, “Orijinal · 2 yıl garanti · ücretsiz kargo”.",
+  ornek:"Gözünüz kaldıysa, {{ürün adı}} sizi bekliyor. Orijinal, 2 yıl garantili, ücretsiz kargo.",
+  basari:"ROAS ≥ 4, haftalık sıklık ≤ 3."},
+];
+const A=[["kesif","Keşif","Bizi henüz tanımayan, doğru yaştaki kişi"],["ilgi","İlgi","Marka ya da model arayan"],["satin","Satın alma","Siteye gelen, sepete ekleyen, adımızla arayan"],["magaza","Mağaza","Atrium çevresinde optik arayan ve yaşayan"]];
+const tl=n=>n.toLocaleString('tr-TR')+' TL';
+document.getElementById('harita').innerHTML=A.map(([id,ad,ac])=>`<div class="asama"><h3>${ad}</h3><p>${ac}</p>${K.filter(x=>x.a===id).map(x=>`<a class="blok ${x.ch}" href="#${x.k}" style="min-height:${Math.round(40+x.b/8000*120)}px"><b>${x.k} · ${x.ad}</b><em>${tl(x.b)}</em></a>`).join('')}</div>`).join('');
+const S={kesif:"Keşif",ilgi:"İlgi",satin:"Satın alma",magaza:"Mağaza"};
+const sira=["G2","G3","G4","G1","M1","M2","M3","M4"];
+document.getElementById('kartlar').innerHTML=sira.map(k=>K.find(x=>x.k===k)).map(x=>`<section class="kart" id="${x.k}">
+<div><div class="kod">${x.k}<small>${x.ad}</small></div><span class="etiket ${x.ch}">${x.ch==="G"?"Google":"Meta"} · ${S[x.a]}</span>
+<div class="butce">${tl(x.b)}<span>aylık · günlük ≈ ${tl(Math.round(x.b/31/5)*5)}</span></div></div>
+<div><h3>${x.amac}</h3><p class="mute" style="font-size:15px">${x.neden}</p>
+${x.kosul?`<p class="kosul" style="font-size:15px">${x.kosul}</p>`:''}
+<dl><dt>Tür ve teklif</dt><dd>${x.tur}</dd><dt>Hedefleme</dt><dd>${x.hedef}</dd><dt>Kreatif</dt><dd>${x.kreatif}</dd>
+${x.ornek?`<dt>Metin</dt><dd><div class="ornek">${x.ornek.replace(/[<>]/g,'')}</div></dd>`:''}
+<dt>Başarı</dt><dd>${x.basari}</dd></dl></div></section>`).join('')+`<section class="kart"><div><div class="kod">Yedek<small>Haftalık en iyiye</small></div><div class="butce">2.000 TL</div></div><div><h3>Üçüncü haftada en iyi çalışan kampanyaya eklenir.</h3><p class="mute" style="font-size:15px">Önerisi pazartesi raporunda yazılır; onayınız olmadan harcanmaz.</p></div></section>`;
+}
+</script>
