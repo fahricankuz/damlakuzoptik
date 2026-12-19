@@ -67,3 +67,16 @@
 ## 12 Aralık (A6 değişti)
 - A6 "Yakında" teaser'ı takvimden çıktı (Kuz İstanbul Şubat'ta ayrıca planlanacak). Taslak saklandı: `kuz-istanbul-subat/teaser.mp4`, kaynak `apple/kuz-istanbul-teaser.html`.
 - Yeni A6 `a6/A6-cocuk-taslak.mp4` "Çocuğun ilk gözlüğü" (22 sn, yalnızca müzik; `apple/a6-cocuk.html`). VO 19 Aralık: "Çocuk gözlüğü, küçük bir yetişkin gözlüğü değildir. Esnek menteşe, darbeye dayanıklı cam ve küçük buruna göre ped. Küçük yüze, doğru oturuş. İlk gözlüğünü, birlikte seçelim." cümle başları 0.6/4.2/8.4/12.8 sn.
+
+## 19 Aralık (seslendirmeler)
+- ElevenLabs kredisi yenilendi (Creator, ≈120 bin). A4–A8 seslendirmeleri Saadet, eleven_v4, tek take, akış 6qjhZ1PKCm2BRBLltPeK: A4 44, A5 67, A6 86, A7 62, A8 65 kredi (toplam 324). Üretim kelime zamanlarını da veriyor; ayrı transkripsiyon gerekmedi.
+- Son videolar: `a4/A4-yuz.mp4` (24 sn), `a5/A5-cam.mp4`, `a6/A6-cocuk.mp4`, `a7/A7-progresif.mp4`, `a8/A8-fotokromik.mp4` (22'şer sn). Taslaklar artık geçersiz.
+- Cümle yerleşimi (kaynak aralığı → video saniyesi):
+  - A4: 4.1 / 8.1 / 12.1.
+  - A5: 0.6 / 4.2 / 8.0 / 12.8.
+  - A6: 0.15 (ilk sahne 3.6'da kapandığı için öne alındı) / 4.2 / 8.6 / 12.8.
+  - A7: "Uzak. Orta. Yakın." 0.6 / "Hepsi tek camda." 4.2 / "Progresif camda geçiş görünmez;" 6.0 / "göz, doğru yeri kendiliğinden bulur." 8.7 (bakış noktası inerken) / "Sırrı, doğru ölçüde." 12.8.
+  - A8: 0.6 / 4.6 (güneş 5.2'de doğuyor) / 8.6 / 12.8.
+- Ekrandaki .k data-t değerleri = yerleşim + kelime başlangıcı − 0,05 sn (A5, A6, A7, A8 HTML'lerinde güncellendi; A4'te seslendirilen metin ekranda .k olarak yok).
+- Ses: cümle kesitleri atrim + adelay ile `vo-yer.wav`, sonra müzik 0.45 + sidechaincompress (threshold 0.03, ratio 6) + loudnorm I=-14. Ham seslendirmeler repoda: `araclar/sosyal/apple/ses/a4..a8.mp3` (ayrıca ElevenLabs akışında).
+- 2., 3. ve 4. hafta sayfaları güncellendi: bütün paylaşımlar "Hazır".
